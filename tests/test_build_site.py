@@ -31,7 +31,7 @@ NOT_RELEASED_PHRASES = {
 }
 
 
-CLAIMBALL_PRICE_EN = "Free to try. One purchase unlocks everything. No ads, no subscription."
+CLAIMBALL_PRICE_EN = "Free to try. One purchase unlocks everything. No ads, no subscription"
 CLAIMBALL_PRICE_KO = "무료로 해 보고, 한 번 결제하면 전부 열려요. 광고도 구독도 없어요."
 
 
@@ -329,6 +329,25 @@ class Built(unittest.TestCase):
             for text in texts:
                 for phrase in NOT_RELEASED_PHRASES.get(lang, ()) + NOT_RELEASED_PHRASES["*"]:
                     self.assertNotIn(phrase, text, (lang, phrase))
+
+    def test_llms_txt_marks_live_games_playable_and_never_as_released(self):
+        llms = self.read("llms.txt")
+        for phrase in ("has been released", "None of the", "Out now", ".."):
+            self.assertNotIn(phrase, llms)
+        status_lines = [line for line in llms.split("\n") if "Status:" in line]
+        self.assertEqual(len(status_lines), len(LIVE))
+        for line in status_lines:
+            self.assertIn("Status: %s." % self.ctx.t("en", "g_live"), line)
+            self.assertNotIn("Coming soon", line)
+
+    def test_live_badge_is_playable_wording_not_a_release_claim(self):
+        release_words = {"en": ("out now", "released"), "ko": ("출시",), "ja": ("配信",), "zh": ("上线",), "de": ("erhältlich",),
+                         "es": ("disponible",), "fr": ("disponible",), "pt": ("disponível",), "id": ("rilis",), "ru": ("вышла",),
+                         "vi": ("phát hành",)}
+        for lang in bs.LANGS:
+            label = self.ctx.t(lang, "g_live").lower()
+            for word in release_words[lang]:
+                self.assertNotIn(word, label, (lang, label))
 
     def test_i18n_keys_match(self):
         for l in bs.LANGS:  # ko has no AI-translation strings; en carries them as the source of the nine translations
