@@ -144,8 +144,8 @@ def main(argv=None):
     if action in ("early", "late", "done", "wait"):
         if action == "wait":
             save_state(a.state, state)
-        log({"early": "12시 전 — 대기", "late": "18시 넘음 — 오늘은 건너뛴다",
-             "done": "오늘 발행 완료", "wait": f"오늘 슬롯 {state['slot']} 전 — 대기"}[action])
+        msg = {"early": "12시 전 — 대기", "late": "18시 넘음 — 오늘은 건너뛴다", "done": "오늘 발행 완료"}
+        log(msg.get(action) or f"오늘 슬롯 {state['slot']} 전 — 대기")
         if a.push:
             push_if_ahead(a.repo)
         return 0

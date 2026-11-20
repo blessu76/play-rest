@@ -55,6 +55,17 @@ class DecideTests(unittest.TestCase):
         self.assertEqual(action, "publish" if new["slot"] <= "12:30" else "wait")
 
 
+class MainTests(unittest.TestCase):
+    def test_early_late_and_wait_exit_zero_without_git(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            state = os.path.join(d, "state.json")
+            for now in ("2026-11-20T11:30", "2026-11-20T18:30"):  # 빈 state 로 창 밖이어도 죽지 않는다
+                self.assertEqual(jp.main(["--now", now, "--state", state, "--repo", d]), 0, now)
+            jp.save_state(state, {"date": "2026-11-20", "slot": "15:00", "done": False})
+            self.assertEqual(jp.main(["--now", "2026-11-20T14:00", "--state", state, "--repo", d]), 0)
+
+
 class StateTests(unittest.TestCase):
     def test_round_trip_and_missing_file(self):
         import tempfile
