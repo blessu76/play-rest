@@ -36,7 +36,18 @@ jobs:
         uses: ./.github/actions/ipe-web-kit
         with:
           ssh-key: ${{ secrets.IPE_WEB_KIT_DEPLOY_KEY }}
+      - name: Window gate (a scheduled run after 18:00 KST skips today; the local publisher owns 12~18)
+        id: gate
+        run: |
+          hour="$(TZ=Asia/Seoul date +%H)"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$((10#$hour))" -ge 18 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "scheduled run after 18:00 KST: not publishing today (no catch-up)"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Build as of today (KST)
+        if: steps.gate.outputs.skip != 'true'
         run: python3 scripts/build_site.py --now "$(TZ=Asia/Seoul date +%F)"
       - name: Commit and push if the build changed
         id: commit
