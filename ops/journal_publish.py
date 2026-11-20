@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""play-rest 저널 로컬 발행기 — 12:00~18:00 KST, 하루 1편. launchd(ops/rest.ipe.play-rest-journal.plist)가 15분마다 부른다.
+"""play-rest 저널 로컬 발행기 — 12:00~18:00 KST, 하루 1편. launchd(ops/rest.ipe.play-rest-journal.plist.template)가 15분마다 부른다.
 
-왜 로컬인가: GitHub 예약 실행(deploy.yml 의 daily, cron 12:05 KST)은 2026-11-13~19 동안 매일 저녁 8시 무렵에 돌았다
-(gh run list 확인). 12~18시 발행을 보장할 수 없어 같은 Mac 의 다른 게임 웹(duskblocks 등)처럼 로컬에서 발행한다.
-GitHub daily 는 그대로 두되, 18:00 KST 이후의 예약 실행은 그날 빌드를 건너뛴다(deploy.yml 의 window gate).
+발행은 이 발행기 한 곳만 한다(GitHub 예약 실행·봇 커밋은 없다 — 예약이 저녁 8시 무렵에 돌아 12~18시를 못 지켰다).
+발행 전용 클론(기본 ~/.ipe/play-publish/repo, PLAY_PUBLISH_DIR 로 바꾼다)에서만 돈다 — 개발 클론에서 돌리지 않는다.
 
 하루 흐름:
   1) 그날의 무작위 슬롯(12:00~17:44 KST, 1분 단위)을 state 에 적는다 — 날마다 시각이 다르다.
-  2) 슬롯이 지난 첫 틱에 `build_site.py --now <오늘>` → 바뀐 것이 없으면 「오늘 나갈 것 없음」(done).
-  3) 바뀌었으면 `scripts/check.sh` 가 GREEN 일 때만 commit(main). 아니면 되돌리고 다음 틱에 재시도.
-  4) push 는 PLAY_PUSH=1 일 때만(기본 꺼짐 — 방장 리뷰·설치 승인 뒤에 켠다). push 가 실패해도 발행은 유지되고,
-     다음 실행이 「앞선 커밋」을 다시 push 한다.
-  5) 18:00 KST 이후에는 그날 몫을 따라잡지 않는다(건너뜀).
-종료 코드: 0 정상(발행·대기·건너뜀·완료) · 4 main 아님/작업 트리 더러움 · 5 pull/build/check 실패(다음 틱에 재시도).
+  2) 슬롯이 지난 첫 틱에: fetch → main 을 origin/main 으로 reset --hard(갈라져 있어도 스스로 회복) → `build_site.py --now <오늘>`
+     → 바뀐 것이 없으면 「오늘 나갈 것 없음」(done).
+  3) 바뀌었으면 `scripts/check.sh` 가 GREEN 일 때만 commit. 아니면 되돌리고 다음 틱에 재시도.
+  4) push 는 PLAY_PUSH=1 일 때만. push 가 거절·실패하면 origin/main 으로 되돌리고 done 으로 표시하지 않는다 → 다음 틱에 처음부터 다시(18시까지).
+     PLAY_PUSH=0 이면 커밋만 하고(다음 실행의 reset 이 지운다) done 을 적는다 — 시험 운전.
+  5) 0~12시와 18시 이후에는 아무것도 하지 않는다(따라잡기 없음).
+종료 코드: 0 정상(발행·대기·건너뜀·완료) · 4 발행 클론이 아님 · 5 fetch/build/check/commit/push 실패(다음 틱에 재시도).
 """
 import argparse
 import datetime as dt
@@ -27,8 +27,8 @@ WINDOW_OPEN = dt.time(12, 0)
 WINDOW_SHUT = dt.time(18, 0)
 SLOT_LAST_MIN = 17 * 60 + 44  # 슬롯은 12:00 ~ 17:44 KST
 GIT_TIMEOUT = 60  # 초. 네트워크가 멎어도 틱이 멈추지 않게 한다.
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-STATE_PATH = os.path.expanduser("~/.ipe/state/play-rest-journal/state.json")
+DEFAULT_REPO = os.path.expanduser("~/.ipe/play-publish/repo")  # 다른 게임 사이트의 ~/.ipe/<사이트>-publish/repo 규칙
+DEFAULT_STATE = os.path.expanduser("~/.ipe/queue/play/slot.json")  # 다른 게임 사이트의 ~/.ipe/queue/<사이트>/slot.json 규칙
 
 
 def log(msg):
@@ -62,9 +62,17 @@ def decide(now, state, rng):
 def load_state(path):
     try:
         with open(path, encoding="utf-8") as f:
-            return json.load(f)
+            st = json.load(f)
     except (OSError, ValueError):
         return {}
+    ok = isinstance(st, dict) and isinstance(st.get("date"), str) and isinstance(st.get("slot"), str)
+    if ok:
+        try:
+            hh, mm = map(int, st["slot"].split(":"))
+            ok = 0 <= hh < 24 and 0 <= mm < 60
+        except ValueError:
+            ok = False
+    return st if ok else {}  # 모양이 깨진 state 는 없는 것으로 본다(오늘 슬롯을 새로 뽑는다)
 
 
 def save_state(path, state):
@@ -80,44 +88,53 @@ def git(repo, *args, timeout=None):
                           env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
 
 
-def push_if_ahead(repo):
-    """main 이 origin 보다 앞서 있으면 push. 실패는 로그만(커밋은 남는다, 다음 실행이 다시 민다)."""
-    ahead = git(repo, "rev-list", "--count", "origin/main..main").stdout.strip()
-    if ahead in ("", "0"):
-        return
+def run_build(repo, day):
+    return subprocess.run([sys.executable, "scripts/build_site.py", "--now", day], cwd=repo, text=True, capture_output=True)
+
+
+def run_check(repo):
+    g = subprocess.run(["bash", "scripts/check.sh"], cwd=repo, text=True, capture_output=True)
+    return (g.returncode == 0 and g.stdout.strip().endswith("GREEN")), (g.stdout + g.stderr)[-2000:]
+
+
+def sync_to_origin(repo):
+    """fetch 뒤 main 을 origin/main 으로 맞춘다(발행 전용 클론이라 로컬 작업은 없다). 성공하면 True.
+    브랜치가 다르거나 로컬 커밋이 갈라져 있어도 여기서 회복한다. kit 등 무시 파일은 건드리지 않는다(clean 에 -x 없음)."""
     try:
-        r = git(repo, "push", "origin", "main", timeout=GIT_TIMEOUT)
-        log("push 완료" if r.returncode == 0 else "push 실패(발행은 유지): " + (r.stderr or r.stdout).strip())
+        r = git(repo, "fetch", "--quiet", "origin", "main", timeout=GIT_TIMEOUT)
     except subprocess.TimeoutExpired:
-        log("push 시간 초과(발행은 유지)")
+        log("fetch 시간 초과 — 다음 틱에 재시도")
+        return False
+    if r.returncode:
+        log("fetch 실패 — 다음 틱에 재시도: " + (r.stderr or r.stdout).strip())
+        return False
+    r = git(repo, "checkout", "--quiet", "-f", "-B", "main", "origin/main")
+    if r.returncode:
+        log("main 으로 맞추기 실패: " + (r.stderr or r.stdout).strip())
+        return False
+    git(repo, "reset", "--hard", "origin/main")
+    git(repo, "clean", "-fd")
+    return True
 
 
 def publish(repo, day, push):
-    """'published' | 'nothing' 이면 그날은 끝. 'error' 면 state 를 done 으로 두지 않는다."""
-    if git(repo, "rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != "main" or \
-            git(repo, "status", "--porcelain").stdout.strip():
-        log("main 브랜치가 아니거나 작업 트리가 깨끗하지 않아 발행하지 않는다")
+    """'published' | 'nothing' 이면 그날은 끝. 'error' 면 done 으로 두지 않는다(다음 틱에 처음부터). 'refuse' 는 발행 클론이 아님."""
+    top = git(repo, "rev-parse", "--show-toplevel").stdout.strip()
+    if not top or os.path.realpath(top) != os.path.realpath(repo):
+        log(f"{repo} 는 git 클론의 최상위가 아니다 — 발행하지 않는다")
         return "refuse"
-    if push:
-        try:
-            r = git(repo, "pull", "--ff-only", "origin", "main", timeout=GIT_TIMEOUT)
-        except subprocess.TimeoutExpired:
-            log("pull 시간 초과 — 발행하지 않는다(다음 틱에 재시도)")
-            return "error"
-        if r.returncode:
-            log("pull 실패 — 발행하지 않는다(다음 틱에 재시도): " + (r.stderr or r.stdout).strip())
-            return "error"
-    b = subprocess.run([sys.executable, "scripts/build_site.py", "--now", day], cwd=repo,
-                       text=True, capture_output=True)
+    if not sync_to_origin(repo):
+        return "error"
+    b = run_build(repo, day)
     if b.returncode:
         log("build 실패: " + (b.stderr or b.stdout).strip())
         return "error"
     if not git(repo, "status", "--porcelain").stdout.strip():
         log(f"{day} 기준 빌드가 이미 최신 — 오늘 나갈 것 없음")
         return "nothing"
-    g = subprocess.run(["bash", "scripts/check.sh"], cwd=repo, text=True, capture_output=True)
-    if g.returncode or not g.stdout.strip().endswith("GREEN"):
-        log("check.sh 가 GREEN 이 아니다 — 생성물을 되돌리고 다음 틱에 재시도:\n" + (g.stdout + g.stderr)[-2000:])
+    green, out = run_check(repo)
+    if not green:
+        log("check.sh 가 GREEN 이 아니다 — 생성물을 되돌리고 다음 틱에 재시도:\n" + out)
         git(repo, "reset", "--hard", "HEAD")
         git(repo, "clean", "-fd")
         return "error"
@@ -125,18 +142,31 @@ def publish(repo, day, push):
     c = git(repo, "commit", "-m", f"build: journal as of {day} (local publish)")
     if c.returncode:
         log("commit 실패: " + (c.stderr or c.stdout).strip())
+        sync_to_origin(repo)
         return "error"
     log(f"{day} 저널 발행 커밋: " + git(repo, "rev-parse", "--short", "HEAD").stdout.strip())
+    if push:
+        try:
+            r = git(repo, "push", "origin", "main", timeout=GIT_TIMEOUT)
+            ok, err = r.returncode == 0, (r.stderr or r.stdout).strip()
+        except subprocess.TimeoutExpired:
+            ok, err = False, "시간 초과"
+        if not ok:
+            log("push 실패 — origin/main 으로 되돌리고 done 으로 표시하지 않는다(다음 틱에 재시도): " + err)
+            sync_to_origin(repo)
+            return "error"
+        log("push 완료")
     return "published"
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--now", help="테스트용 기준 시각(KST) 'YYYY-MM-DDTHH:MM' — 생략하면 지금")
-    ap.add_argument("--state", default=STATE_PATH, help="state 파일(기본 ~/.ipe/state/play-rest-journal/state.json)")
-    ap.add_argument("--repo", default=REPO, help="발행할 클론(main 이 체크아웃된 곳)")
+    ap.add_argument("--state", default=os.environ.get("PLAY_STATE") or DEFAULT_STATE, help="state 파일(기본 ~/.ipe/queue/play/slot.json)")
+    ap.add_argument("--repo", default=os.environ.get("PLAY_PUBLISH_DIR") or DEFAULT_REPO, help="발행 전용 클론(기본 ~/.ipe/play-publish/repo)")
     ap.add_argument("--push", action="store_true", default=os.environ.get("PLAY_PUSH") == "1",
                     help="발행 뒤 origin main 에 push (기본: PLAY_PUSH=1 일 때만)")
+    ap.add_argument("--no-push", dest="push", action="store_false", help="push 하지 않는다(PLAY_PUSH 무시)")
     a = ap.parse_args(argv)
     now = dt.datetime.strptime(a.now, "%Y-%m-%dT%H:%M").replace(tzinfo=KST) if a.now else dt.datetime.now(KST)
     state = load_state(a.state)
@@ -146,8 +176,6 @@ def main(argv=None):
             save_state(a.state, state)
         msg = {"early": "12시 전 — 대기", "late": "18시 넘음 — 오늘은 건너뛴다", "done": "오늘 발행 완료"}
         log(msg.get(action) or f"오늘 슬롯 {state['slot']} 전 — 대기")
-        if a.push:
-            push_if_ahead(a.repo)
         return 0
     save_state(a.state, state)  # 슬롯을 정한 상태를 먼저 남긴다
     status = publish(a.repo, now.date().isoformat(), a.push)
@@ -157,8 +185,6 @@ def main(argv=None):
         return 4
     state["done"] = True
     save_state(a.state, state)
-    if a.push:
-        push_if_ahead(a.repo)
     return 0
 
 
