@@ -13,8 +13,10 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "sunmeld": "https://sunmeld.ipe.rest", "tottertop": "https://tottertop.ipe.rest",
          "mossgarden": "https://mossgarden.ipe.rest", "duskblocks": "https://duskblocks.ipe.rest",
          "bottledmarbles": "https://bottledmarbles.ipe.rest",
-         "blushlab": "https://blushlab.ipe.rest"}
-NOT_LIVE = ()
+         "petalrampart": "https://petalrampart.ipe.rest", "blushlab": "https://blushlab.ipe.rest"}
+PETAL_SITE = next(g["site"] for g in json.loads((REPO / "content/games.json").read_text(encoding="utf-8"))["games"]
+                  if g["id"] == "petalrampart")
+NOT_LIVE = () if PETAL_SITE["live"] else ("petalrampart",)
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
 NOT_RELEASED_PHRASES = {
     "*": ("None is released", "None of them is released", "none is released"),
@@ -98,12 +100,13 @@ class Built(unittest.TestCase):
         self.assertIn("<h1>When the round ends, that&#x27;s enough for today.</h1>", self.read("index.html"))
         self.assertIn("<h1>한 판이 끝나면, 오늘은 여기까지</h1>", self.read("ko/index.html"))
 
-    def test_ten_games_listed_and_live_ones_link_to_their_own_sites_and_no_stores(self):
+    def test_games_listed_and_live_ones_link_to_their_own_sites_and_no_stores(self):
         self.assertEqual([g["id"] for g in self.ctx.games], list(GAMES))
         for lang_dir in ("", "ko/"):
             h = self.read(lang_dir + "index.html")
             for gid in LIVE:
-                self.assertIn('href="%s"' % GAMES[gid], h, (lang_dir, gid))
+                href = GAMES[gid] + "/" + lang_dir if gid == "petalrampart" and lang_dir else GAMES[gid]
+                self.assertIn('href="%s"' % href, h, (lang_dir, gid))
             for store in ("apps.apple.com", "play.google.com", "itunes.apple.com", "testflight.apple.com"):
                 self.assertNotIn(store, h.lower())
 
@@ -180,10 +183,9 @@ class Built(unittest.TestCase):
         self.assertEqual(games["mossgarden"]["pricing"]["en"], "In-app purchases; price not set.")
         self.assertEqual(games["inkisle"]["pricing"]["en"], "Before release · pricing not set")
 
-    def test_ten_cards_have_full_copy_in_all_12_languages(self):
+    def test_cards_have_full_copy_in_all_12_languages(self):
         for g in self.ctx.games:
             gid = g["id"]
-            self.assertEqual(set(g["site"]), {"url", "live"}, gid)
             self.assertEqual(g["site"]["url"], GAMES[gid])
             self.assertEqual(g["site"]["live"], gid not in NOT_LIVE, gid)
             for lang in bs.LANGS:
@@ -205,8 +207,9 @@ class Built(unittest.TestCase):
                 lang_dir = "" if lang == "en" else lang + "/"
                 card = html.unescape(self.read(lang_dir + "index.html")).partition('id="%s"' % g["id"])[2].split("</article>")[0]
                 self.assertNotIn("in development", card.lower(), (lang_dir, g["id"]))
-                self.assertNotIn('class="badge pre"', card, (lang_dir, g["id"]))
-                self.assertIn('<span class="badge">%s</span>' % self.ctx.t(lang, "g_live"), card, (lang_dir, g["id"]))
+                if not g.get("testflight"):
+                    self.assertNotIn('class="badge pre"', card, (lang_dir, g["id"]))
+                    self.assertIn('<span class="badge">%s</span>' % self.ctx.t(lang, "g_live"), card, (lang_dir, g["id"]))
 
     def test_live_games_compare_status_is_live_in_table_and_cards_in_every_language(self):
         for lang in bs.LANGS:
@@ -221,12 +224,16 @@ class Built(unittest.TestCase):
                     continue
                 live_word = self.ctx.t(lang, "g_live")
                 card_status = cards[g["name"][lang]].partition("<dt>%s</dt><dd>" % self.ctx.t(lang, "row_status"))[2].split("</dd>")[0]
+                if g.get("testflight"):
+                    self.assertEqual(cells[i], "TestFlight")
+                    self.assertEqual(card_status, "TestFlight")
+                    continue
                 for text in (cells[i], card_status):
                     self.assertIn(live_word, text, (lang_dir, g["id"]))
                     self.assertNotIn("in development", text.lower(), (lang_dir, g["id"]))
                     self.assertNotIn(g["compare"]["status"][lang], text, (lang_dir, g["id"]))
 
-    def test_each_language_lists_all_ten_games_and_only_live_sites_get_a_visit_link(self):
+    def test_each_language_lists_all_games_and_only_live_sites_get_a_visit_link(self):
         for lang in bs.LANGS:
             lang_dir = "" if lang == "en" else lang + "/"
             h = self.read(lang_dir + "index.html")
@@ -238,7 +245,8 @@ class Built(unittest.TestCase):
                 self.assertIn("<h3>%s</h3>" % g["name"][lang], card, (lang_dir, gid))
                 self.assertIn('class="tagline"', card, (lang_dir, gid))
                 if g["site"]["live"]:
-                    self.assertIn('<a class="btn" href="%s" rel="noopener" data-game="%s" data-placement="card">' % (GAMES[gid], gid),
+                    href = GAMES[gid] + "/" + lang_dir if g["site"].get("localized") and lang_dir else GAMES[gid]
+                    self.assertIn('<a class="btn" href="%s" rel="noopener" data-game="%s" data-placement="card">' % (href, gid),
                                   card, (lang_dir, gid))
                 else:
                     self.assertNotIn('class="btn"', card, (lang_dir, gid))
@@ -296,13 +304,39 @@ class Built(unittest.TestCase):
         for lang_dir in ("", "ko/"):
             graph = jsonld(self.read(lang_dir + "index.html"))[0]["@graph"]
             games = [n for n in graph if n["@type"] == "VideoGame"]
-            self.assertEqual(len(games), 10)
-            self.assertEqual(sorted(n["url"] for n in games), sorted(GAMES.values()))
+            self.assertEqual(len(games), len(GAMES))
+            self.assertEqual(sorted(n["url"] for n in games if "url" in n), sorted(GAMES[gid] for gid in LIVE))
             for n in games:
                 for bad in ("offers", "aggregateRating", "datePublished", "review"):
                     self.assertNotIn(bad, n)
                 self.assertEqual(n["creator"], {"@id": bs.ORG_ID})
             self.assertEqual({n["@type"] for n in graph} - {"VideoGame"}, {"Organization", "WebSite"})
+
+    def test_petal_rampart_card_hides_site_and_policies_before_site_opens(self):
+        g = next(g for g in self.ctx.games if g["id"] == "petalrampart")
+        hidden_game = {**g, "site": {**g["site"], "live": False}}
+        for lang in self.ctx.langs:
+            card = bs.game_card(self.ctx, lang, hidden_game)
+            with self.subTest(lang=lang):
+                self.assertIn('<span class="badge">TestFlight</span>', card)
+                self.assertIn(f'<span class="badge pre">{bs.esc(self.LIVE_BADGE[lang])}</span>', card)
+                self.assertRegex(card, r"petalrampart\.png\?v=[0-9a-f]{8}")
+                self.assertNotIn("<a ", card)
+                self.assertNotIn("url", bs.game_ld(hidden_game, lang))
+
+    def test_petal_rampart_card_links_to_localized_site_and_policies_after_site_opens(self):
+        g = next(g for g in self.ctx.games if g["id"] == "petalrampart")
+        live_game = {**g, "site": {**g["site"], "live": True}}
+        site = GAMES["petalrampart"]
+        for lang in self.ctx.langs:
+            card = bs.game_card(self.ctx, lang, live_game)
+            base = site + bs.path_home(lang)
+            with self.subTest(lang=lang):
+                self.assertIn('<span class="badge">TestFlight</span>', card)
+                self.assertIn(f'<span class="badge pre">{bs.esc(self.LIVE_BADGE[lang])}</span>', card)
+                self.assertIn(f'href="{site if lang == "en" else base}"', card)
+                for page in ("privacy", "terms"):
+                    self.assertIn(f'href="{base}{page}/"', card)
 
     def test_cache_busting_and_assets_exist(self):
         h = self.read("index.html")
@@ -363,11 +397,12 @@ class Built(unittest.TestCase):
                      "none of the"):
             self.assertNotIn(word, head, word)
         self.assertIn("testflight", head)
-        self.assertIn("all %d games are coming soon" % len(LIVE), head)
+        self.assertIn("all %d games are coming soon" % len(GAMES), head)
         status_lines = [line for line in llms.split("\n") if "Status:" in line]
-        self.assertEqual(len(status_lines), len(LIVE))
+        self.assertEqual(len(status_lines), len(GAMES))
         for line in status_lines:
-            self.assertIn("Status: Coming soon.", line)
+            expected = "TestFlight" if "Petal Rampart" in line else "Coming soon"
+            self.assertIn(f"Status: {expected}.", line)
 
     def test_home_and_lead_copy_makes_no_play_claim(self):
         for lang in bs.LANGS:

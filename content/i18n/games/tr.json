@@ -422,5 +422,47 @@
       "languages": "—",
       "status": "Yakında. Geliştirme aşamasında"
     }
+  },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone ve iPad",
+  "pricing": "App Store fiyatı yerel para biriminde gösterir. Oyunda reklam yoktur.",
+  "tagline": "Tarla farelerinden fillere, hayvanlar toprak yoldan bahçene doğru ilerliyor. Yol kenarına kuleler yerleştir, eş kuleleri birleştir ve bütün çiçekleri koru.",
+  "pros": [
+   {
+    "h": "Yol kenarını savun",
+    "p": "Kuleleri hayvanların yürüdüğü yolun yanındaki karelere koy. Her kareye uygun kuleyi seçmek stratejinin parçası."
+   },
+   {
+    "h": "Birleştirerek yükselt",
+    "p": "Aynı tür ve seviyedeki iki kuleyi birleştirip bir üst seviyeye çık. En yüksek seviye 7."
+   },
+   {
+    "h": "Savunulacak bahçeler",
+    "p": "Üç temel bahçe ücretsiz. Birini savunduğunda sıradaki açılır."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Herkese açık indirme mi arıyorsun?",
+    "p": "iOS sürümü TestFlight üzerinden dahili testte."
+   },
+   {
+    "h": "Çok oyunculu oyun mu arıyorsun?",
+    "p": "Bahçe savunması tek kişilik bir oyun."
+   }
+  ],
+  "compare": {
+   "oneline": "Bahçede kule savunması",
+   "style": "Üç kule",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek oyuncu",
+   "platform": "iPhone ve iPad",
+   "offline": "—",
+   "pricing": "App Store fiyatı yerel para biriminde gösterir. Oyunda reklam yoktur.",
+   "languages": "12",
+   "status": "TestFlight"
   }
+ }
 }

@@ -1370,6 +1370,176 @@
    }
   },
   {
+   "id": "petalrampart",
+   "name": {
+    "en": "Petal Rampart",
+    "ko": "꽃밭 수비대"
+   },
+   "sub": {
+    "en": "꽃밭 수비대",
+    "ko": "Petal Rampart"
+   },
+   "site": {
+    "url": "https://petalrampart.ipe.rest",
+    "live": false,
+    "localized": true
+   },
+   "icon": "petalrampart.png",
+   "icon_version": "605c5425",
+   "accent": [
+    "#2f6b45",
+    "#8cb395"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "genre": [
+    "Tower defense"
+   ],
+   "testflight": true,
+   "status": {
+    "en": "TestFlight",
+    "ko": "TestFlight"
+   },
+   "platform": {
+    "en": "iPhone and iPad",
+    "ko": "iPhone·iPad"
+   },
+   "pricing": {
+    "en": "The App Store shows the price in your local currency. There are no ads.",
+    "ko": "가격은 App Store가 각 나라 통화로 표시합니다. 광고는 없습니다."
+   },
+   "tagline": {
+    "en": "From field mice to elephants, herds of animals march down the dirt path toward your garden. Place towers by the path, merge matching ones to grow them, and keep every flower standing.",
+    "ko": "들쥐부터 코끼리까지, 동물 무리가 흙길을 따라 정원으로 몰려옵니다. 길가에 타워를 놓고 같은 것끼리 합쳐 키워서 꽃밭을 끝까지 지켜 내세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Defend from the path",
+      "ko": "길가에 놓는 수비"
+     },
+     "p": {
+      "en": "Towers go on the tiles beside the dirt path the animals walk. Where you put what is the whole plan.",
+      "ko": "동물이 지나는 흙길 옆 칸에 타워를 놓습니다. 어디에 무엇을 둘지가 곧 작전입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Merge to grow",
+      "ko": "같은 것끼리 합체"
+     },
+     "p": {
+      "en": "Merge two towers of the same kind and level to get one a level higher, up to level 7.",
+      "ko": "같은 종류·같은 단계의 타워를 합치면 한 단계 위로. 최대 7단계까지 키울 수 있습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Gardens to defend",
+      "ko": "지켜야 할 정원"
+     },
+     "p": {
+      "en": "The three base gardens are free. Defend one and the next one opens.",
+      "ko": "기본 정원 세 곳은 무료입니다. 앞 정원을 지켜 내면 다음 정원이 열립니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Looking for a public download?",
+      "ko": "공개 다운로드를 찾는 분"
+     },
+     "p": {
+      "en": "The iOS build is in internal TestFlight.",
+      "ko": "iOS 내부 TestFlight 단계입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Looking for multiplayer?",
+      "ko": "멀티플레이를 찾는 분"
+     },
+     "p": {
+      "en": "The garden defense is a single-player game.",
+      "ko": "정원 수비는 혼자 플레이합니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://petalrampart.ipe.rest/privacy/",
+    "ko": "https://petalrampart.ipe.rest/ko/privacy/",
+    "ja": "https://petalrampart.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://petalrampart.ipe.rest/zh-Hant/privacy/",
+    "es": "https://petalrampart.ipe.rest/es/privacy/",
+    "pt-BR": "https://petalrampart.ipe.rest/pt-BR/privacy/",
+    "fr": "https://petalrampart.ipe.rest/fr/privacy/",
+    "de": "https://petalrampart.ipe.rest/de/privacy/",
+    "id": "https://petalrampart.ipe.rest/id/privacy/",
+    "th": "https://petalrampart.ipe.rest/th/privacy/",
+    "vi": "https://petalrampart.ipe.rest/vi/privacy/",
+    "tr": "https://petalrampart.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://petalrampart.ipe.rest/terms/",
+    "ko": "https://petalrampart.ipe.rest/ko/terms/",
+    "ja": "https://petalrampart.ipe.rest/ja/terms/",
+    "zh-Hant": "https://petalrampart.ipe.rest/zh-Hant/terms/",
+    "es": "https://petalrampart.ipe.rest/es/terms/",
+    "pt-BR": "https://petalrampart.ipe.rest/pt-BR/terms/",
+    "fr": "https://petalrampart.ipe.rest/fr/terms/",
+    "de": "https://petalrampart.ipe.rest/de/terms/",
+    "id": "https://petalrampart.ipe.rest/id/terms/",
+    "th": "https://petalrampart.ipe.rest/th/terms/",
+    "vi": "https://petalrampart.ipe.rest/vi/terms/",
+    "tr": "https://petalrampart.ipe.rest/tr/terms/"
+   },
+   "journal": null,
+   "compare": {
+    "oneline": {
+     "en": "꽃밭 수비대 · a garden tower defense",
+     "ko": "Petal Rampart · 정원 타워 디펜스"
+    },
+    "style": {
+     "en": "Three towers",
+     "ko": "세 가지 타워"
+    },
+    "length": {
+     "en": "—",
+     "ko": "—"
+    },
+    "difficulty": {
+     "en": "—",
+     "ko": "—"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iPhone and iPad",
+     "ko": "iPhone·iPad"
+    },
+    "offline": {
+     "en": "—",
+     "ko": "—"
+    },
+    "pricing": {
+     "en": "The App Store shows the price in your local currency. There are no ads.",
+     "ko": "가격은 App Store가 각 나라 통화로 표시합니다. 광고는 없습니다."
+    },
+    "languages": {
+     "en": "12",
+     "ko": "12"
+    },
+    "status": {
+     "en": "TestFlight",
+     "ko": "TestFlight"
+    }
+   }
+  },
+  {
    "id": "blushlab",
    "name": {
     "en": "Blushlab",

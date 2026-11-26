@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Bientôt disponible. En développement"
   }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone et iPad",
+  "pricing": "L’App Store affiche le prix dans votre monnaie locale. Il n’y a pas de publicité.",
+  "tagline": "Du mulot à l’éléphant, les animaux suivent le chemin de terre vers votre jardin. Placez des tours au bord du chemin, fusionnez celles qui se ressemblent et protégez chaque fleur.",
+  "pros": [
+   {
+    "h": "Défendez le chemin",
+    "p": "Placez les tours sur les cases au bord du chemin de terre. À vous de choisir quelle tour va où."
+   },
+   {
+    "h": "Fusionnez pour progresser",
+    "p": "Combinez deux tours du même type et de même niveau pour gagner un niveau, jusqu’au niveau 7."
+   },
+   {
+    "h": "Des jardins à défendre",
+    "p": "Les trois jardins de base sont gratuits. Défendez-en un pour ouvrir le suivant."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Vous cherchez un téléchargement public ?",
+    "p": "La version iOS est en test interne sur TestFlight."
+   },
+   {
+    "h": "Vous cherchez un mode multijoueur ?",
+    "p": "La défense du jardin se joue en solo."
+   }
+  ],
+  "compare": {
+   "oneline": "Un jeu de défense de tours au jardin",
+   "style": "Trois tours",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Solo",
+   "platform": "iPhone et iPad",
+   "offline": "—",
+   "pricing": "L’App Store affiche le prix dans votre monnaie locale. Il n’y a pas de publicité.",
+   "languages": "12",
+   "status": "TestFlight"
+  }
  }
 }

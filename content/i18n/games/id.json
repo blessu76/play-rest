@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Segera hadir. Dalam pengembangan"
   }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone dan iPad",
+  "pricing": "App Store menampilkan harga dalam mata uang setempat. Tidak ada iklan.",
+  "tagline": "Dari tikus ladang hingga gajah, hewan-hewan menyusuri jalan tanah menuju tamanmu. Pasang menara di tepi jalan, gabungkan menara yang sama, dan lindungi semua bunga.",
+  "pros": [
+   {
+    "h": "Jaga tepi jalan",
+    "p": "Letakkan menara di petak di samping jalan tanah. Tentukan menara mana yang cocok untuk tiap petak."
+   },
+   {
+    "h": "Gabungkan agar lebih kuat",
+    "p": "Gabungkan dua menara dengan jenis dan level yang sama untuk naik satu level, hingga level 7."
+   },
+   {
+    "h": "Taman yang dijaga",
+    "p": "Tiga taman dasar gratis. Pertahankan satu taman untuk membuka taman berikutnya."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Mencari unduhan publik?",
+    "p": "Versi iOS masih dalam uji internal di TestFlight."
+   },
+   {
+    "h": "Mencari gim multipemain?",
+    "p": "Pertahanan taman ini dimainkan sendiri."
+   }
+  ],
+  "compare": {
+   "oneline": "Pertahanan menara di taman",
+   "style": "Tiga menara",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Solo",
+   "platform": "iPhone dan iPad",
+   "offline": "—",
+   "pricing": "App Store menampilkan harga dalam mata uang setempat. Tidak ada iklan.",
+   "languages": "12",
+   "status": "TestFlight"
+  }
  }
 }

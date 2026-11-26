@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Em breve. Em desenvolvimento"
   }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone e iPad",
+  "pricing": "A App Store mostra o preço na sua moeda local. O jogo não tem anúncios.",
+  "tagline": "De ratos do campo a elefantes, os animais avançam pela trilha de terra até o jardim. Coloque torres ao lado do caminho, junte as iguais e proteja cada flor.",
+  "pros": [
+   {
+    "h": "Defenda o caminho",
+    "p": "Coloque as torres nas casas ao lado da trilha. Escolher o que vai em cada ponto faz parte da estratégia."
+   },
+   {
+    "h": "Combine para evoluir",
+    "p": "Junte duas torres do mesmo tipo e nível para subir um nível, até o nível 7."
+   },
+   {
+    "h": "Jardins para defender",
+    "p": "Os três jardins base são gratuitos. Defenda um para abrir o seguinte."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Quer baixar a versão pública?",
+    "p": "A versão para iOS está em teste interno no TestFlight."
+   },
+   {
+    "h": "Quer jogar com outras pessoas?",
+    "p": "A defesa do jardim é para um jogador."
+   }
+  ],
+  "compare": {
+   "oneline": "Defesa de torres no jardim",
+   "style": "Três torres",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Solo",
+   "platform": "iPhone e iPad",
+   "offline": "—",
+   "pricing": "A App Store mostra o preço na sua moeda local. O jogo não tem anúncios.",
+   "languages": "12",
+   "status": "TestFlight"
+  }
  }
 }

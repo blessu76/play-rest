@@ -4,7 +4,7 @@
 Sources
   content/i18n/<lang>.json          UI strings and home copy (same keys in every language, see KEYS; AI-translated languages
                                     also MT_KEYS: the AI-translation notice, the link to the English original, "Journal (in English)")
-  content/games.json                the games (ten as of 2026-11-19): facts, links and the en/ko card copy (text keyed by
+  content/games.json                the games: facts, links and the en/ko card copy (text keyed by
                                     language; a link with no entry for a language falls back to the English one). Every game has
                                     site {"url", "live"}: the game's own site (an ipe.rest subdomain, never a store) -- the card
                                     shows the link only while live is true, so a site that is not up yet keeps its url in the data
@@ -118,15 +118,15 @@ HOME_CARDS = 3
 EXCERPT_MAX = 200
 # order = how soon you can touch the game (hub-0009, Davy 2026-11-13): TestFlight builds in progress first, then in development
 GAME_IDS = ("iltonggi", "inkisle", "patchland", "claimball", "sunmeld", "tottertop", "mossgarden", "duskblocks", "bottledmarbles",
-            "blushlab")
+            "petalrampart", "blushlab")
 # the "which one fits" lines (choose_N in i18n) belong to a game, not to a position in the list
 CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_3", "claimball": "choose_4", "patchland": "choose_5",
               "tottertop": "choose_6", "mossgarden": "choose_7", "duskblocks": "choose_8", "bottledmarbles": "choose_9",
-              "blushlab": "choose_10"}
+              "blushlab": "choose_10", "petalrampart": "choose_11"}
 # which games keep which principle (docs ch.2). Sunmeld has no public round length, so it is not listed under principle 1.
 # Tottertop (a round is about a minute) and Moss Garden (a short drop-in tending) keep principle 1; the two TestFlight games
 # (Dusk Blocks, Bottled Marbles) and Blushlab (in development) are not listed under 1/2/3 yet (unverified). Principle 4 (say
-# what's true, including what isn't) is kept by all ten: every card says where its release stands.
+# what's true, including what isn't) is kept by all games: every card says where its release stands.
 PRINCIPLE_GAMES = {1: ("iltonggi", "inkisle", "claimball", "patchland", "tottertop", "mossgarden"),
                    2: ("iltonggi", "inkisle", "sunmeld", "claimball", "patchland", "tottertop", "mossgarden"),
                    3: ("iltonggi", "inkisle", "sunmeld", "claimball"),
@@ -152,7 +152,7 @@ KEYS = (
     "games_h games_lead g_likes g_nots g_visit g_terms g_blog g_status g_prerelease g_live "
     "compare_h compare_lead compare_note compare_game row_oneline row_style row_length row_difficulty row_players "
     "row_platform row_offline row_pricing row_languages row_status "
-    "choose_h choose_lead choose_1 choose_2 choose_3 choose_4 choose_5 choose_6 choose_7 choose_8 choose_9 choose_10 choose_go "
+    "choose_h choose_lead choose_1 choose_2 choose_3 choose_4 choose_5 choose_6 choose_7 choose_8 choose_9 choose_10 choose_11 choose_go "
     "made_h made_lead made_now made_feed made_read ipe_h ipe_p ipe_studio ipe_music ipe_contact "
     "footer_line footer_code footer_tm footer_site footer_about footer_terms nf_h nf_p "
     "journal_h journal_lead journal_all journal_empty journal_desc journal_rss journal_back journal_feed_title"
@@ -520,8 +520,9 @@ def load_games(root):
             for i, it in enumerate(items):
                 _bilingual(it.get("h"), "%s %s[%d].h" % (tag, key, i), errs)
                 _bilingual(it.get("p"), "%s %s[%d].p" % (tag, key, i), errs)
-        if g.get("terms") is not None:
-            _bilingual(g["terms"], "%s terms" % tag, errs)
+        for policy in ("privacy", "terms"):
+            if g.get(policy) is not None:
+                _bilingual(g[policy], f"{tag} {policy}", errs)
         j = g.get("journal") or {}  # optional: a game with no journal yet (journal null) gets no journal link and no "making of" row
         if g.get("journal") is not None:
             for k in ("label", "url", "feed"):
@@ -531,7 +532,7 @@ def load_games(root):
             _bilingual(c.get(row), "%s compare.%s" % (tag, row), errs)
         if not g.get("platforms") or not g.get("genre"):
             errs.append("%s: platforms and genre are needed for JSON-LD" % tag)
-        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("terms",) if g.get(k) for x in g[k].values()] + \
+        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("privacy", "terms") if g.get(k) for x in g[k].values()] + \
                [x for k in ("url", "feed") for x in (j.get(k) or {}).values()]
         for u in urls:
             if not str(u).startswith("https://%s.ipe.rest" % g.get("id")):
@@ -601,8 +602,9 @@ EN_LINK = ' hreflang="%s"' % SOURCE_LANG  # an <a> whose target is the English p
 def loc_link(ctx, links, lang):
     """(href, attrs, mark) of a game link: the language's own page, else the English one -- which is then said openly: hreflang="en"
     and, in the AI-translated languages, the same "(in English)" mark the portal's own journal link carries (en_mark)"""
-    if links.get(SRC_OF.get(lang, lang)):
-        return links[SRC_OF.get(lang, lang)], "", ""
+    link = links.get(lang) or links.get(SRC_OF.get(lang, lang))
+    if link:
+        return link, "", ""
     mark = ctx.t(lang, "en_mark") if lang in MT_LANGS else ""
     return links[SOURCE_LANG], EN_LINK, (mark if mark.startswith("（") else " " + mark) if mark else ""
 
@@ -747,10 +749,11 @@ def website_ld(lang):
 
 def game_ld(g, lang):
     # confirmed facts only: no offers, no ratings, no release date (none of the games is out)
-    return {"@type": "VideoGame", "@id": SITE + "/#" + g["id"], "name": g["name"]["en"], "url": g["site"]["url"],
+    site_link = {"url": g["site"]["url"]} if g["site"]["live"] else {}
+    return {"@type": "VideoGame", "@id": SITE + "/#" + g["id"], "name": g["name"]["en"], **site_link,
             "description": g["tagline"][lang], "inLanguage": lang, "genre": g["genre"],
             "applicationCategory": "GameApplication", "gamePlatform": g["platforms"],
-            "image": SITE + "/assets/games/" + g["icon"], "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}
+            "image": SITE + game_icon(g), "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}
 
 
 def num(n):
@@ -758,6 +761,17 @@ def num(n):
 
 
 # ---------------------------------------------------------------- page builders
+def game_status(ctx, g, lang):
+    if g["site"]["live"] and not g.get("testflight"):
+        return ctx.t(lang, "g_live")
+    return g["status"][lang]
+
+
+def game_icon(g):
+    path = "/assets/games/" + g["icon"]
+    return path + "?v=" + g["icon_version"] if g.get("icon_version") else path
+
+
 def game_card(ctx, lang, g):
     t = lambda k: ctx.t(lang, k)  # noqa: E731
     pros = "".join("<li><strong>%s</strong> %s</li>" % (esc(x["h"][lang]), esc(x["p"][lang])) for x in g["pros"])
@@ -766,24 +780,34 @@ def game_card(ctx, lang, g):
     # the visit button renders only while site.live is true: the url is always in the data, so a site that is not up yet
     # needs no change besides flipping the flag when it goes live
     links = []
-    if g["site"]["live"]:
+    live = g["site"]["live"]
+    if live:
+        site_href = g["site"]["url"]
+        if g["site"].get("localized") and lang != "en":
+            site_href += f"/{lang}/"
         links.append('<a class="btn" href="%s" rel="noopener" data-game="%s" data-placement="card">%s: %s <span aria-hidden="true">→</span></a>' % (
-            esc(g["site"]["url"]), esc(g["id"]), esc(t("g_visit")), esc(g["name"][lang])))
+            esc(site_href), esc(g["id"]), esc(t("g_visit")), esc(g["name"][lang])))
     if j:
         h, a, m = loc_link(ctx, j["url"], lang)
         links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc("%s: %s%s" % (j["label"][lang], t("g_blog"), m))))
-    if g.get("terms"):
-        h, a, m = loc_link(ctx, g["terms"], lang)
-        links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t("g_terms") + m)))
+    if live:
+        for policy, label in (("privacy", "nav_privacy"), ("terms", "g_terms")):
+            if g.get(policy):
+                h, a, m = loc_link(ctx, g[policy], lang)
+                links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t(label) + m)))
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
-    live = g["site"]["live"]
-    status = t("g_live") if live else g["status"][lang]
-    pre = "" if live or g["status"]["en"] == "Coming soon" else '<span class="badge pre">%s</span> ' % esc(t("g_prerelease"))
-    return ('<article class="game" id="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="/assets/games/%s" width="64" height="64" alt="">'
+    status = game_status(ctx, g, lang)
+    prerelease = ""
+    if g.get("testflight"):
+        prerelease = t("g_live")
+    elif not live and g["status"]["en"] != "Coming soon":
+        prerelease = t("g_prerelease")
+    pre = '<span class="badge pre">%s</span> ' % esc(prerelease) if prerelease else ""
+    return ('<article class="game" id="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
             '<div><h3>%s</h3>%s<p class="meta"><span class="badge">%s</span> %s<span class="plat">%s</span></p></div></header>'
             '<p class="tagline">%s</p><p class="price mono">%s</p>'
             '<div class="cols"><div><h4>%s</h4><ol>%s</ol></div><div><h4>%s</h4><ol>%s</ol></div></div>%s</article>') % (
-        g["id"], g["accent"][0], g["accent"][1], esc(g["icon"]), esc(g["name"][lang]),
+        g["id"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
         ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(status),
         pre, esc(g["platform"][lang]),
         esc(g["tagline"][lang]), esc(g["pricing"][lang]), esc(t("g_likes")), pros, esc(t("g_nots")), cons,
@@ -792,7 +816,7 @@ def game_card(ctx, lang, g):
 
 def compare_cell(ctx, g, row, lang):
     if row == "status" and g["site"]["live"]:
-        return ctx.t(lang, "g_live")
+        return game_status(ctx, g, lang)
     return g["compare"][row][lang]
 
 
@@ -815,13 +839,13 @@ def build_home(ctx, lang):
     t = lambda k: ctx.t(lang, k)  # noqa: E731
     cards = list(ctx.games)
     by_id = {g["id"]: g for g in cards}
-    strip = "".join('<li><a href="#%s"><img src="/assets/games/%s" width="64" height="64" alt="%s"></a></li>' % (
-        g["id"], esc(g["icon"]), esc(g["name"].get(lang) or g["name"]["en"])) for g in cards)
+    strip = "".join('<li><a href="#%s"><img src="%s" width="64" height="64" alt="%s"></a></li>' % (
+        g["id"], esc(game_icon(g)), esc(g["name"].get(lang) or g["name"]["en"])) for g in cards)
     hero = ('<section class="hero"><div class="wrap"><p class="code mono">%s</p><h1>%s</h1><p class="hero-sub">%s</p>'
             '<ul class="strip" aria-label="%s">%s</ul></div></section>') % (esc(t("hero_code")), esc(t("hero_h1")), esc(t("hero_sub")), esc(t("hero_strip_aria")), strip)
     principles = ""
     for n in range(1, 6):
-        kept = "".join('<li><img src="/assets/games/%s" width="24" height="24" alt="">%s</li>' % (esc(by_id[i]["icon"]), esc(by_id[i]["name"][lang])) for i in PRINCIPLE_GAMES[n])
+        kept = "".join('<li><img src="%s" width="24" height="24" alt="">%s</li>' % (esc(game_icon(by_id[i])), esc(by_id[i]["name"][lang])) for i in PRINCIPLE_GAMES[n])
         principles += ('<li class="principle"><span class="pn mono">%s</span><div><h3>%s</h3><p>%s</p><p class="kept"><span class="mono">%s</span></p><ul class="chips">%s</ul></div></li>') % (
             num(n), esc(t("p%d_h" % n)), esc(t("p%d_p" % n)), esc(t("phil_kept")), kept)
     phil = ('<section class="sec" id="philosophy"><div class="wrap"><h2><span class="sn mono">01</span>%s</h2><p class="rest">%s</p>'
@@ -1023,16 +1047,16 @@ def build_llms(ctx):
     en = ctx.i18n["en"]
     ngames = len(ctx.games)
     rows = ["# ipe() Games", "", "> %s" % ctx.t("en", "home_desc"), "",
-            "play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It collects %d games in one place and links to each game's own "
-            "official site. All %d games are coming soon: each has its own introduction site, and most are at the iOS TestFlight stage. None has had a full release yet: no store page or release date is set for any of them. This portal has no accounts "
-            "or ads, collects only basic visit statistics through Google Analytics, and has no terms of its own: the footer links to the common ipe() terms, and each game's site has its own terms. It has a journal with notes on turn-based games, "
+            "play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It collects %d games in one place and links to their official sites as they open. "
+            "All %d games are coming soon, and most are at the iOS TestFlight stage. None has had a full release yet: no store page or release date is set for any of them. This portal has no accounts "
+            "or ads, collects only basic visit statistics through Google Analytics, and has no terms of its own: the footer links to the common ipe() terms. It has a journal with notes on turn-based games, "
             "killing-time games and how ipe() makes games." % (ngames, ngames), "",
             "## The games", ""]
     for g in ctx.games:
         # a site that is not up yet (site.live false) is listed without a link until the flag flips
         if g["site"]["live"]:
             rows.append("- [%s](%s): %s Status: %s. Platform: %s. Pricing: %s." % (
-                g["name"]["en"], g["site"]["url"], g["tagline"]["en"], ctx.t("en", "g_live"), g["platform"]["en"], g["pricing"]["en"].rstrip(".")))
+                g["name"]["en"], g["site"]["url"], g["tagline"]["en"], game_status(ctx, g, "en"), g["platform"]["en"], g["pricing"]["en"].rstrip(".")))
         else:
             rows.append("- %s: %s Status: %s. Platform: %s. Pricing: %s. (Site not up yet.)" % (
                 g["name"]["en"], g["tagline"]["en"], g["status"]["en"], g["platform"]["en"], g["pricing"]["en"].rstrip(".")))

@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Próximamente. En desarrollo"
   }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone y iPad",
+  "pricing": "App Store muestra el precio en tu moneda local. No hay anuncios.",
+  "tagline": "Desde ratones de campo hasta elefantes, los animales recorren el camino de tierra hacia tu jardín. Coloca torres junto al camino, fusiona las iguales y protege hasta la última flor.",
+  "pros": [
+   {
+    "h": "Defiende el camino",
+    "p": "Coloca torres en las casillas junto al camino de tierra. Elegir qué torre va en cada sitio es parte del plan."
+   },
+   {
+    "h": "Fusiona y mejora",
+    "p": "Combina dos torres del mismo tipo y nivel para subir un nivel, hasta el nivel 7."
+   },
+   {
+    "h": "Jardines que defender",
+    "p": "Los tres jardines base son gratuitos. Defiende uno para abrir el siguiente."
+   }
+  ],
+  "cons": [
+   {
+    "h": "¿Buscas una descarga pública?",
+    "p": "La versión para iOS está en pruebas internas de TestFlight."
+   },
+   {
+    "h": "¿Buscas multijugador?",
+    "p": "La defensa del jardín es para un solo jugador."
+   }
+  ],
+  "compare": {
+   "oneline": "Defensa de torres en un jardín",
+   "style": "Tres torres",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Un jugador",
+   "platform": "iPhone y iPad",
+   "offline": "—",
+   "pricing": "App Store muestra el precio en tu moneda local. No hay anuncios.",
+   "languages": "12",
+   "status": "TestFlight"
+  }
  }
 }

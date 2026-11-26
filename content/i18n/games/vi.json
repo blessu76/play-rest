@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Sắp ra mắt. Đang phát triển"
   }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone và iPad",
+  "pricing": "App Store hiển thị giá bằng tiền địa phương. Trò chơi không có quảng cáo.",
+  "tagline": "Từ chuột đồng đến voi, các loài thú men theo đường đất về phía khu vườn. Hãy đặt tháp ven đường, gộp các tháp giống nhau và bảo vệ từng bông hoa.",
+  "pros": [
+   {
+    "h": "Phòng thủ ven đường",
+    "p": "Đặt tháp ở các ô cạnh đường đất. Chọn tháp phù hợp cho từng ô là phần quan trọng của chiến thuật."
+   },
+   {
+    "h": "Gộp để nâng cấp",
+    "p": "Gộp hai tháp cùng loại và cùng cấp để tăng một cấp, tối đa cấp 7."
+   },
+   {
+    "h": "Những khu vườn cần bảo vệ",
+    "p": "Ba vườn cơ bản đều miễn phí. Bảo vệ một vườn để mở vườn kế tiếp."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Bạn tìm bản tải xuống công khai?",
+    "p": "Bản iOS đang được thử nghiệm nội bộ qua TestFlight."
+   },
+   {
+    "h": "Bạn muốn chơi cùng người khác?",
+    "p": "Đây là trò phòng thủ vườn dành cho một người."
+   }
+  ],
+  "compare": {
+   "oneline": "Trò chơi thủ tháp trong vườn",
+   "style": "Ba loại tháp",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Một người",
+   "platform": "iPhone và iPad",
+   "offline": "—",
+   "pricing": "App Store hiển thị giá bằng tiền địa phương. Trò chơi không có quảng cáo.",
+   "languages": "12",
+   "status": "TestFlight"
+  }
  }
 }

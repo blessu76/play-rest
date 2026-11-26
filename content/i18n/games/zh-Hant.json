@@ -422,5 +422,47 @@
       "languages": "—",
       "status": "即將推出。開發中"
     }
+  },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone・iPad",
+  "pricing": "App Store 以當地貨幣顯示價格。遊戲沒有廣告。",
+  "tagline": "從田鼠到大象，野生動物沿著小徑朝花圃而來。把塔放在路旁，合併相同的塔，守住每一朵花。",
+  "pros": [
+   {
+    "h": "沿路布防",
+    "p": "在動物通過的小路旁放置塔。每一格放什麼，都會改變戰局。"
+   },
+   {
+    "h": "合併升級",
+    "p": "合併兩座同種類、同等級的塔，就能升一級，最高升到 7 級。"
+   },
+   {
+    "h": "要守護的花園",
+    "p": "三座基本花園都可免費遊玩。守住一座，就會開啟下一座。"
+   }
+  ],
+  "cons": [
+   {
+    "h": "想下載正式版本？",
+    "p": "iOS 版目前在內部 TestFlight 測試。"
+   },
+   {
+    "h": "想和朋友一起玩？",
+    "p": "這是單人花園防禦遊戲。"
+   }
+  ],
+  "compare": {
+   "oneline": "守護花圃的塔防遊戲",
+   "style": "三種防禦塔",
+   "length": "—",
+   "difficulty": "—",
+   "players": "單人",
+   "platform": "iPhone・iPad",
+   "offline": "—",
+   "pricing": "App Store 以當地貨幣顯示價格。遊戲沒有廣告。",
+   "languages": "12",
+   "status": "TestFlight"
   }
+ }
 }

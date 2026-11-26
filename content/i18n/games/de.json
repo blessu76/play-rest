@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Demnächst. In Entwicklung"
   }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone und iPad",
+  "pricing": "Der App Store zeigt den Preis in deiner Landeswährung an. Das Spiel enthält keine Werbung.",
+  "tagline": "Von Feldmäusen bis Elefanten ziehen Tiere auf dem Feldweg zu deinem Garten. Stell Türme am Weg auf, verbinde gleiche Türme und beschütze jede Blume.",
+  "pros": [
+   {
+    "h": "Am Weg verteidigen",
+    "p": "Platziere Türme auf den Feldern neben dem Feldweg. Welche Türme wo stehen, bestimmt deine Strategie."
+   },
+   {
+    "h": "Durch Verbinden aufsteigen",
+    "p": "Zwei Türme desselben Typs und derselben Stufe ergeben einen um eine Stufe stärkeren Turm. Die höchste Stufe ist 7."
+   },
+   {
+    "h": "Gärten zum Verteidigen",
+    "p": "Die drei Grundgärten sind kostenlos. Verteidige einen Garten, um den nächsten zu öffnen."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Suchst du einen öffentlichen Download?",
+    "p": "Die iOS-Version wird intern über TestFlight getestet."
+   },
+   {
+    "h": "Suchst du ein Mehrspielerspiel?",
+    "p": "Du verteidigst den Garten allein."
+   }
+  ],
+  "compare": {
+   "oneline": "Tower Defense im Garten",
+   "style": "Drei Türme",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Solo",
+   "platform": "iPhone und iPad",
+   "offline": "—",
+   "pricing": "Der App Store zeigt den Preis in deiner Landeswährung an. Das Spiel enthält keine Werbung.",
+   "languages": "12",
+   "status": "TestFlight"
+  }
  }
 }
