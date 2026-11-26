@@ -381,6 +381,48 @@
    "status": "Demnächst. TestFlight-Build in Arbeit"
   }
  },
+ "mongsil": {
+  "status": "iOS-Beta über TestFlight",
+  "platform": "iOS · Android",
+  "pricing": "In-App-Käufe. Keine Werbung.",
+  "tagline": "Füttere Mongsil, spiele mit ihm und bring es ins Bett. Das kleine Haustier schläft ein, wenn es Pflege braucht.",
+  "pros": [
+   {
+    "h": "Pflege in deinem eigenen Tempo.",
+    "p": "Wenn Mongsil in deiner Abwesenheit Pflege braucht, schläft es ein."
+   },
+   {
+    "h": "Lerne Mongsil kennen.",
+    "p": "Wie du dich um Mongsil kümmerst, prägt seinen Charakter. Die gemeinsame Zeit wird festgehalten."
+   },
+   {
+    "h": "Spiele ohne Konto.",
+    "p": "Die Grundpflege funktioniert offline. Dein Fortschritt wird auf deinem Gerät gespeichert."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn du auf die Veröffentlichung im Store wartest.",
+    "p": "Die iOS-Version ist als Beta über TestFlight verfügbar. Die Veröffentlichung in den Stores wird vorbereitet."
+   },
+   {
+    "h": "Wenn du mit anderen spielen möchtest.",
+    "p": "Mongsil ist ein Spiel für eine Person, die ein Haustier pflegt."
+   }
+  ],
+  "compare": {
+   "oneline": "Ein kleines Haustier pflegen",
+   "style": "Haustierpflege-Simulation",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Eine Person",
+   "platform": "iOS · Android",
+   "offline": "Grundpflege offline möglich",
+   "pricing": "In-App-Käufe. Keine Werbung.",
+   "languages": "—",
+   "status": "iOS-Beta über TestFlight"
+  }
+ },
  "blushlab": {
   "status": "Demnächst",
   "platform": "iOS und Android, in Entwicklung",

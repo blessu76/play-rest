@@ -1374,6 +1374,156 @@
    }
   },
   {
+   "id": "mongsil",
+   "name": {
+    "en": "Mongsil",
+    "ko": "몽실이 키우기"
+   },
+   "sub": {
+    "en": "Mongsil",
+    "ko": "몽실이 키우기 · Mongsil"
+   },
+   "site": {
+    "url": "https://mongsil.ipe.rest",
+    "live": true
+   },
+   "bundle": "rest.ipe.mongsil",
+   "icon": "mongsil.png",
+   "accent": [
+    "#93495d",
+    "#eeaebe"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Simulation"
+   ],
+   "beta": true,
+   "status": {
+    "en": "iOS TestFlight beta",
+    "ko": "iOS TestFlight 베타"
+   },
+   "platform": {
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
+   },
+   "pricing": {
+    "en": "In-app purchases. No ads.",
+    "ko": "인앱 구매가 있고 광고는 없습니다."
+   },
+   "tagline": {
+    "en": "Feed, play with, and tuck in Mongsil, a little pet that falls asleep when it needs care.",
+    "ko": "몽실이에게 밥을 주고, 함께 놀고, 잠자리를 챙겨 주세요. 돌봄이 필요하면 몽실이는 잠이 듭니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Care at your own pace.",
+      "ko": "내 속도로 돌봅니다."
+     },
+     "p": {
+      "en": "If Mongsil needs care while you’re away, it falls asleep.",
+      "ko": "자리를 비운 사이 돌봄이 필요해지면 몽실이는 잠이 듭니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Get to know Mongsil.",
+      "ko": "몽실이를 알아갑니다."
+     },
+     "p": {
+      "en": "Your care shapes Mongsil’s personality. The time you spend together becomes a record.",
+      "ko": "어떻게 돌보느냐에 따라 몽실이의 성격이 달라지고 함께한 시간이 기록으로 남습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Play without an account.",
+      "ko": "계정 없이 즐깁니다."
+     },
+     "p": {
+      "en": "Basic care works offline and progress is saved on your device.",
+      "ko": "기본 돌봄은 오프라인에서도 할 수 있고 진행 상황은 기기에 저장됩니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want a store release.",
+      "ko": "스토어에서 받고 싶은 분께."
+     },
+     "p": {
+      "en": "The iOS version is in beta on TestFlight. Store releases are in preparation.",
+      "ko": "iOS 빌드는 TestFlight에서 베타 테스트 중이며 스토어 출시는 준비 중입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want multiplayer.",
+      "ko": "여럿이 함께 놀고 싶은 분께."
+     },
+     "p": {
+      "en": "Mongsil is a single-player pet care game.",
+      "ko": "몽실이 키우기는 혼자서 펫을 돌보는 게임입니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://mongsil.ipe.rest/en/privacy/",
+    "ko": "https://mongsil.ipe.rest/privacy/"
+   },
+   "terms": {
+    "en": "https://mongsil.ipe.rest/en/terms/",
+    "ko": "https://mongsil.ipe.rest/terms/"
+   },
+   "journal": null,
+   "compare": {
+    "oneline": {
+     "en": "Care for a little pet",
+     "ko": "작은 펫을 돌보기"
+    },
+    "style": {
+     "en": "Pet care simulation",
+     "ko": "펫 돌봄 시뮬레이션"
+    },
+    "length": {
+     "en": "—",
+     "ko": "—"
+    },
+    "difficulty": {
+     "en": "—",
+     "ko": "—"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
+    },
+    "offline": {
+     "en": "Basic care works offline",
+     "ko": "기본 돌봄은 오프라인에서 가능"
+    },
+    "pricing": {
+     "en": "In-app purchases. No ads.",
+     "ko": "인앱 구매가 있고 광고는 없습니다."
+    },
+    "languages": {
+     "en": "—",
+     "ko": "—"
+    },
+    "status": {
+     "en": "iOS TestFlight beta",
+     "ko": "iOS TestFlight 베타"
+    }
+   }
+  },
+  {
    "id": "blushlab",
    "name": {
     "en": "Blushlab",

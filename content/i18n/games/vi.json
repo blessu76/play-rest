@@ -381,6 +381,48 @@
    "status": "Sắp ra mắt. Bản TestFlight đang hoàn thiện"
   }
  },
+ "mongsil": {
+  "status": "Bản beta iOS trên TestFlight",
+  "platform": "iOS · Android",
+  "pricing": "Có giao dịch mua trong ứng dụng. Không quảng cáo.",
+  "tagline": "Cho Mongsil ăn, chơi cùng và dỗ bé ngủ. Bé sẽ ngủ thiếp đi khi cần được chăm sóc.",
+  "pros": [
+   {
+    "h": "Chăm sóc theo nhịp của bạn.",
+    "p": "Nếu cần được chăm sóc khi bạn vắng mặt, Mongsil sẽ ngủ thiếp đi."
+   },
+   {
+    "h": "Làm quen với Mongsil.",
+    "p": "Cách bạn chăm sóc định hình tính cách của Mongsil. Trò chơi lưu lại thời gian hai bạn ở bên nhau."
+   },
+   {
+    "h": "Chơi mà không cần tài khoản.",
+    "p": "Bạn có thể chăm sóc cơ bản khi không có mạng. Tiến độ được lưu trên thiết bị."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn đang đợi bản trên cửa hàng.",
+    "p": "Bản iOS đang thử nghiệm beta trên TestFlight. Bản phát hành trên cửa hàng đang được chuẩn bị."
+   },
+   {
+    "h": "Nếu bạn muốn chơi cùng người khác.",
+    "p": "Mongsil là trò chơi chăm sóc thú cưng dành cho một người."
+   }
+  ],
+  "compare": {
+   "oneline": "Chăm sóc một bé thú cưng",
+   "style": "Mô phỏng chăm sóc thú cưng",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Một người",
+   "platform": "iOS · Android",
+   "offline": "Chăm sóc cơ bản khi không có mạng",
+   "pricing": "Có giao dịch mua trong ứng dụng. Không quảng cáo.",
+   "languages": "—",
+   "status": "Bản beta iOS trên TestFlight"
+  }
+ },
  "blushlab": {
   "status": "Sắp ra mắt",
   "platform": "iOS và Android, đang phát triển",

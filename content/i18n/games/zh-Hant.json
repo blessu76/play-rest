@@ -381,6 +381,48 @@
       "status": "即將推出。TestFlight 版準備中"
     }
   },
+  "mongsil": {
+    "status": "iOS TestFlight 測試版",
+    "platform": "iOS · Android",
+    "pricing": "有應用程式內購買，無廣告。",
+    "tagline": "餵 Mongsil 吃飯、陪牠玩，再哄牠睡覺。需要照顧時，Mongsil 就會睡著。",
+    "pros": [
+      {
+        "h": "按自己的步調照顧牠。",
+        "p": "你不在時，如果需要照顧，Mongsil 就會睡著。"
+      },
+      {
+        "h": "慢慢認識 Mongsil。",
+        "p": "你照顧牠的方式會塑造牠的個性，也會留下你們相處的紀錄。"
+      },
+      {
+        "h": "不用建立帳號。",
+        "p": "基本照顧可以離線進行，進度會儲存在裝置上。"
+      }
+    ],
+    "cons": [
+      {
+        "h": "如果你在等商店版。",
+        "p": "iOS 版正在 TestFlight 上進行測試，商店版仍在準備中。"
+      },
+      {
+        "h": "如果你想和朋友一起玩。",
+        "p": "Mongsil 是單人寵物照顧遊戲。"
+      }
+    ],
+    "compare": {
+      "oneline": "照顧一隻小寵物",
+      "style": "寵物照顧模擬遊戲",
+      "length": "—",
+      "difficulty": "—",
+      "players": "單人",
+      "platform": "iOS · Android",
+      "offline": "基本照顧可離線進行",
+      "pricing": "有應用程式內購買，無廣告。",
+      "languages": "—",
+      "status": "iOS TestFlight 測試版"
+    }
+  },
   "blushlab": {
     "status": "即將推出",
     "platform": "iOS 與 Android 準備中",

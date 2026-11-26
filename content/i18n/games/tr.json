@@ -381,6 +381,48 @@
       "status": "Yakında. TestFlight sürümü tamamlanıyor"
     }
   },
+  "mongsil": {
+    "status": "TestFlight’ta iOS beta",
+    "platform": "iOS · Android",
+    "pricing": "Uygulama içi satın alımlar var. Reklam yok.",
+    "tagline": "Mongsil’i besleyin, onunla oynayın ve onu yatırın. Bu küçük evcil hayvan ilgiye ihtiyacı olduğunda uykuya dalar.",
+    "pros": [
+      {
+        "h": "Kendi hızınızda ilgilenin.",
+        "p": "Siz yokken Mongsil’in ilgiye ihtiyacı olursa uykuya dalar."
+      },
+      {
+        "h": "Mongsil’i tanıyın.",
+        "p": "Bakım biçiminiz onun kişiliğini şekillendirir ve birlikte geçirdiğiniz zaman kayda geçer."
+      },
+      {
+        "h": "Hesap açmadan oynayın.",
+        "p": "Temel bakım çevrimdışı çalışır. İlerlemeniz cihazınıza kaydedilir."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Mağaza sürümünü bekliyorsanız.",
+        "p": "iOS sürümü TestFlight’ta beta aşamasında. Mağaza sürümleri hazırlanıyor."
+      },
+      {
+        "h": "Arkadaşlarınızla oynamak istiyorsanız.",
+        "p": "Mongsil tek kişilik bir evcil hayvan bakım oyunudur."
+      }
+    ],
+    "compare": {
+      "oneline": "Küçük bir evcil hayvana bakmak",
+      "style": "Evcil hayvan bakım simülasyonu",
+      "length": "—",
+      "difficulty": "—",
+      "players": "Tek kişi",
+      "platform": "iOS · Android",
+      "offline": "Temel bakım çevrimdışı çalışır",
+      "pricing": "Uygulama içi satın alımlar var. Reklam yok.",
+      "languages": "—",
+      "status": "TestFlight’ta iOS beta"
+    }
+  },
   "blushlab": {
     "status": "Yakında",
     "platform": "iOS ve Android, geliştirme aşamasında",

@@ -381,6 +381,48 @@
    "status": "Em breve. Versão TestFlight em andamento"
   }
  },
+ "mongsil": {
+  "status": "Beta para iOS no TestFlight",
+  "platform": "iOS · Android",
+  "pricing": "Compras no app. Sem anúncios.",
+  "tagline": "Alimente Mongsil, brinque com ele e coloque-o para dormir. O bichinho adormece quando precisa de cuidados.",
+  "pros": [
+   {
+    "h": "Cuide dele no seu ritmo.",
+    "p": "Se Mongsil precisar de cuidados enquanto você estiver fora, ele adormece."
+   },
+   {
+    "h": "Conheça Mongsil.",
+    "p": "Seus cuidados moldam a personalidade dele e deixam um registro do tempo que passaram juntos."
+   },
+   {
+    "h": "Jogue sem conta.",
+    "p": "Os cuidados básicos funcionam offline e o progresso é salvo no seu dispositivo."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Se estiver esperando o lançamento nas lojas.",
+    "p": "A versão para iOS está em beta no TestFlight. O lançamento nas lojas está em preparação."
+   },
+   {
+    "h": "Se procura um jogo multijogador.",
+    "p": "Mongsil é um jogo de cuidar de um bichinho para uma só pessoa."
+   }
+  ],
+  "compare": {
+   "oneline": "Cuidar de um bichinho",
+   "style": "Simulação de cuidados com um bichinho",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Uma pessoa",
+   "platform": "iOS · Android",
+   "offline": "Cuidados básicos offline",
+   "pricing": "Compras no app. Sem anúncios.",
+   "languages": "—",
+   "status": "Beta para iOS no TestFlight"
+  }
+ },
  "blushlab": {
   "status": "Em breve",
   "platform": "iOS e Android, em desenvolvimento",

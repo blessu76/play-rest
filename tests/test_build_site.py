@@ -13,6 +13,7 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "sunmeld": "https://sunmeld.ipe.rest", "tottertop": "https://tottertop.ipe.rest",
          "mossgarden": "https://mossgarden.ipe.rest", "duskblocks": "https://duskblocks.ipe.rest",
          "bottledmarbles": "https://bottledmarbles.ipe.rest",
+         "mongsil": "https://mongsil.ipe.rest",
          "blushlab": "https://blushlab.ipe.rest"}
 NOT_LIVE = ()
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
@@ -98,7 +99,7 @@ class Built(unittest.TestCase):
         self.assertIn("<h1>When the round ends, that&#x27;s enough for today.</h1>", self.read("index.html"))
         self.assertIn("<h1>한 판이 끝나면, 오늘은 여기까지</h1>", self.read("ko/index.html"))
 
-    def test_ten_games_listed_and_live_ones_link_to_their_own_sites_and_no_stores(self):
+    def test_games_listed_and_live_ones_link_to_their_own_sites_and_no_stores(self):
         self.assertEqual([g["id"] for g in self.ctx.games], list(GAMES))
         for lang_dir in ("", "ko/"):
             h = self.read(lang_dir + "index.html")
@@ -130,6 +131,22 @@ class Built(unittest.TestCase):
         self.assertNotIn("inkisle.ipe.rest/terms", h)
         self.assertNotIn("inkisle.ipe.rest/en/terms", h)
         self.assertNotIn('href="/terms/"', h)
+
+    def test_mongsil_card_links_to_site_and_localized_policies_with_testflight_status(self):
+        g = next(game for game in self.ctx.games if game["id"] == "mongsil")
+        for lang in bs.LANGS:
+            with self.subTest(lang=lang):
+                prefix = "" if lang == "en" else lang + "/"
+                h = self.read(prefix + "index.html")
+                card = h.split('id="mongsil"', 1)[1].split("</article>", 1)[0]
+                self.assertIn('<span class="badge">%s</span>' % bs.esc(g["status"][lang]), card)
+                self.assertIn("TestFlight", g["status"][lang])
+                self.assertIn('src="/assets/games/mongsil.png"', card)
+                policy_prefix = "" if lang == "ko" else "en/"
+                for policy in ("privacy", "terms"):
+                    self.assertIn('href="%s/%s%s/"' % (GAMES["mongsil"], policy_prefix, policy), card)
+                if lang not in ("en", "ko"):
+                    self.assertEqual(card.count('hreflang="en"'), 2)
 
     def test_claimball_card_follows_the_brief(self):
         g = {x["id"]: x for x in self.ctx.games}["claimball"]
@@ -180,7 +197,7 @@ class Built(unittest.TestCase):
         self.assertEqual(games["mossgarden"]["pricing"]["en"], "In-app purchases; price not set.")
         self.assertEqual(games["inkisle"]["pricing"]["en"], "Before release · pricing not set")
 
-    def test_ten_cards_have_full_copy_in_all_12_languages(self):
+    def test_cards_have_full_copy_in_all_12_languages(self):
         for g in self.ctx.games:
             gid = g["id"]
             self.assertEqual(set(g["site"]), {"url", "live"}, gid)
@@ -199,7 +216,7 @@ class Built(unittest.TestCase):
 
     def test_live_cards_never_say_in_development(self):
         for g in self.ctx.games:
-            if not g["site"]["live"]:
+            if not g["site"]["live"] or g.get("beta"):
                 continue
             for lang in bs.LANGS:
                 lang_dir = "" if lang == "en" else lang + "/"
@@ -219,14 +236,15 @@ class Built(unittest.TestCase):
             for i, g in enumerate(self.ctx.games):
                 if not g["site"]["live"]:
                     continue
-                live_word = self.ctx.t(lang, "g_live")
+                live_word = g["status"][lang] if g.get("beta") else self.ctx.t(lang, "g_live")
                 card_status = cards[g["name"][lang]].partition("<dt>%s</dt><dd>" % self.ctx.t(lang, "row_status"))[2].split("</dd>")[0]
                 for text in (cells[i], card_status):
                     self.assertIn(live_word, text, (lang_dir, g["id"]))
                     self.assertNotIn("in development", text.lower(), (lang_dir, g["id"]))
-                    self.assertNotIn(g["compare"]["status"][lang], text, (lang_dir, g["id"]))
+                    if not g.get("beta"):
+                        self.assertNotIn(g["compare"]["status"][lang], text, (lang_dir, g["id"]))
 
-    def test_each_language_lists_all_ten_games_and_only_live_sites_get_a_visit_link(self):
+    def test_each_language_lists_all_games_and_only_live_sites_get_a_visit_link(self):
         for lang in bs.LANGS:
             lang_dir = "" if lang == "en" else lang + "/"
             h = self.read(lang_dir + "index.html")
@@ -296,7 +314,7 @@ class Built(unittest.TestCase):
         for lang_dir in ("", "ko/"):
             graph = jsonld(self.read(lang_dir + "index.html"))[0]["@graph"]
             games = [n for n in graph if n["@type"] == "VideoGame"]
-            self.assertEqual(len(games), 10)
+            self.assertEqual(len(games), len(GAMES))
             self.assertEqual(sorted(n["url"] for n in games), sorted(GAMES.values()))
             for n in games:
                 for bad in ("offers", "aggregateRating", "datePublished", "review"):
@@ -367,7 +385,8 @@ class Built(unittest.TestCase):
         status_lines = [line for line in llms.split("\n") if "Status:" in line]
         self.assertEqual(len(status_lines), len(LIVE))
         for line in status_lines:
-            self.assertIn("Status: Coming soon.", line)
+            expected = "iOS TestFlight beta" if line.startswith("- [Mongsil](") else "Coming soon"
+            self.assertIn("Status: %s." % expected, line)
 
     def test_home_and_lead_copy_makes_no_play_claim(self):
         for lang in bs.LANGS:

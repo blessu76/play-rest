@@ -381,6 +381,48 @@
    "status": "近日公開。TestFlightビルド進行中"
   }
  },
+ "mongsil": {
+  "status": "iOS TestFlight ベータ版",
+  "platform": "iOS · Android",
+  "pricing": "アプリ内課金あり、広告なし。",
+  "tagline": "Mongsilにごはんをあげ、一緒に遊び、寝かしつけましょう。お世話が必要になると、Mongsilは眠ります。",
+  "pros": [
+   {
+    "h": "自分のペースでお世話。",
+    "p": "離れている間にお世話が必要になると、Mongsilは眠ります。"
+   },
+   {
+    "h": "Mongsilを知っていく。",
+    "p": "お世話の仕方でMongsilの性格が変わり、一緒に過ごした時間が記録に残ります。"
+   },
+   {
+    "h": "アカウント不要。",
+    "p": "基本のお世話はオフラインででき、進み具合は端末に保存されます。"
+   }
+  ],
+  "cons": [
+   {
+    "h": "ストア版を待っている方へ。",
+    "p": "iOS版はTestFlightでベータテスト中です。ストアでの配信は準備中です。"
+   },
+   {
+    "h": "みんなで遊びたい方へ。",
+    "p": "Mongsilは一人でペットをお世話するゲームです。"
+   }
+  ],
+  "compare": {
+   "oneline": "小さなペットのお世話",
+   "style": "ペット育成シミュレーション",
+   "length": "—",
+   "difficulty": "—",
+   "players": "1人",
+   "platform": "iOS · Android",
+   "offline": "基本のお世話はオフラインで可能",
+   "pricing": "アプリ内課金あり、広告なし。",
+   "languages": "—",
+   "status": "iOS TestFlight ベータ版"
+  }
+ },
  "blushlab": {
   "status": "近日公開",
   "platform": "iOS・Android 準備中",

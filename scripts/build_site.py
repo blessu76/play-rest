@@ -118,7 +118,7 @@ HOME_CARDS = 3
 EXCERPT_MAX = 200
 # order = how soon you can touch the game (hub-0009, Davy 2026-11-13): TestFlight builds in progress first, then in development
 GAME_IDS = ("iltonggi", "inkisle", "patchland", "claimball", "sunmeld", "tottertop", "mossgarden", "duskblocks", "bottledmarbles",
-            "blushlab")
+            "mongsil", "blushlab")
 # the "which one fits" lines (choose_N in i18n) belong to a game, not to a position in the list
 CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_3", "claimball": "choose_4", "patchland": "choose_5",
               "tottertop": "choose_6", "mossgarden": "choose_7", "duskblocks": "choose_8", "bottledmarbles": "choose_9",
@@ -126,7 +126,7 @@ CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_
 # which games keep which principle (docs ch.2). Sunmeld has no public round length, so it is not listed under principle 1.
 # Tottertop (a round is about a minute) and Moss Garden (a short drop-in tending) keep principle 1; the two TestFlight games
 # (Dusk Blocks, Bottled Marbles) and Blushlab (in development) are not listed under 1/2/3 yet (unverified). Principle 4 (say
-# what's true, including what isn't) is kept by all ten: every card says where its release stands.
+# what's true, including what isn't) is kept by every game: every card says where its release stands.
 PRINCIPLE_GAMES = {1: ("iltonggi", "inkisle", "claimball", "patchland", "tottertop", "mossgarden"),
                    2: ("iltonggi", "inkisle", "sunmeld", "claimball", "patchland", "tottertop", "mossgarden"),
                    3: ("iltonggi", "inkisle", "sunmeld", "claimball"),
@@ -520,8 +520,11 @@ def load_games(root):
             for i, it in enumerate(items):
                 _bilingual(it.get("h"), "%s %s[%d].h" % (tag, key, i), errs)
                 _bilingual(it.get("p"), "%s %s[%d].p" % (tag, key, i), errs)
-        if g.get("terms") is not None:
-            _bilingual(g["terms"], "%s terms" % tag, errs)
+        if not isinstance(g.get("beta", False), bool):
+            errs.append("%s: beta must be a boolean" % tag)
+        for key in ("privacy", "terms"):
+            if g.get(key) is not None:
+                _bilingual(g[key], "%s %s" % (tag, key), errs)
         j = g.get("journal") or {}  # optional: a game with no journal yet (journal null) gets no journal link and no "making of" row
         if g.get("journal") is not None:
             for k in ("label", "url", "feed"):
@@ -531,7 +534,7 @@ def load_games(root):
             _bilingual(c.get(row), "%s compare.%s" % (tag, row), errs)
         if not g.get("platforms") or not g.get("genre"):
             errs.append("%s: platforms and genre are needed for JSON-LD" % tag)
-        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("terms",) if g.get(k) for x in g[k].values()] + \
+        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("privacy", "terms") if isinstance(g.get(k), dict) for x in g[k].values()] + \
                [x for k in ("url", "feed") for x in (j.get(k) or {}).values()]
         for u in urls:
             if not str(u).startswith("https://%s.ipe.rest" % g.get("id")):
@@ -758,6 +761,12 @@ def num(n):
 
 
 # ---------------------------------------------------------------- page builders
+def game_status(ctx, lang, g):
+    if g["site"]["live"] and not g.get("beta"):
+        return ctx.t(lang, "g_live")
+    return g["status"][lang]
+
+
 def game_card(ctx, lang, g):
     t = lambda k: ctx.t(lang, k)  # noqa: E731
     pros = "".join("<li><strong>%s</strong> %s</li>" % (esc(x["h"][lang]), esc(x["p"][lang])) for x in g["pros"])
@@ -772,12 +781,13 @@ def game_card(ctx, lang, g):
     if j:
         h, a, m = loc_link(ctx, j["url"], lang)
         links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc("%s: %s%s" % (j["label"][lang], t("g_blog"), m))))
-    if g.get("terms"):
-        h, a, m = loc_link(ctx, g["terms"], lang)
-        links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t("g_terms") + m)))
+    for key, label in (("privacy", "nav_privacy"), ("terms", "g_terms")):
+        if g.get(key):
+            h, a, m = loc_link(ctx, g[key], lang)
+            links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t(label) + m)))
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
     live = g["site"]["live"]
-    status = t("g_live") if live else g["status"][lang]
+    status = game_status(ctx, lang, g)
     pre = "" if live or g["status"]["en"] == "Coming soon" else '<span class="badge pre">%s</span> ' % esc(t("g_prerelease"))
     return ('<article class="game" id="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="/assets/games/%s" width="64" height="64" alt="">'
             '<div><h3>%s</h3>%s<p class="meta"><span class="badge">%s</span> %s<span class="plat">%s</span></p></div></header>'
@@ -792,7 +802,7 @@ def game_card(ctx, lang, g):
 
 def compare_cell(ctx, g, row, lang):
     if row == "status" and g["site"]["live"]:
-        return ctx.t(lang, "g_live")
+        return game_status(ctx, lang, g)
     return g["compare"][row][lang]
 
 
@@ -831,7 +841,8 @@ def build_home(ctx, lang):
     cmp_ = ('<section class="sec" id="compare"><div class="wrap"><h2><span class="sn mono">03</span>%s</h2><p class="lead">%s</p>%s<p class="note">%s</p></div></section>') % (
         esc(t("compare_h")), esc(t("compare_lead")), compare_html(ctx, lang), esc(t("compare_note")))
     choose_items = "".join('<li><span>%s</span><a class="btn ghost" href="#%s">%s <span aria-hidden="true">→</span></a></li>' % (
-        esc(t(CHOOSE_KEY[g["id"]])), g["id"], esc(g["name"][lang])) for g in ctx.games)
+        esc(t(CHOOSE_KEY[g["id"]]) if g["id"] in CHOOSE_KEY else g["compare"]["oneline"][lang]),
+        g["id"], esc(g["name"][lang])) for g in ctx.games)
     choose = ('<section class="sec tint" id="choose"><div class="wrap"><h2><span class="sn mono">04</span>%s</h2><p class="lead">%s</p><ul class="choose">%s</ul></div></section>') % (
         esc(t("choose_h")), esc(t("choose_lead")), choose_items)
     made_items = ""
@@ -1032,7 +1043,7 @@ def build_llms(ctx):
         # a site that is not up yet (site.live false) is listed without a link until the flag flips
         if g["site"]["live"]:
             rows.append("- [%s](%s): %s Status: %s. Platform: %s. Pricing: %s." % (
-                g["name"]["en"], g["site"]["url"], g["tagline"]["en"], ctx.t("en", "g_live"), g["platform"]["en"], g["pricing"]["en"].rstrip(".")))
+                g["name"]["en"], g["site"]["url"], g["tagline"]["en"], game_status(ctx, "en", g), g["platform"]["en"], g["pricing"]["en"].rstrip(".")))
         else:
             rows.append("- %s: %s Status: %s. Platform: %s. Pricing: %s. (Site not up yet.)" % (
                 g["name"]["en"], g["tagline"]["en"], g["status"]["en"], g["platform"]["en"], g["pricing"]["en"].rstrip(".")))

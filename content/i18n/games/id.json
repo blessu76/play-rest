@@ -381,6 +381,48 @@
    "status": "Segera hadir. Versi TestFlight dalam proses"
   }
  },
+ "mongsil": {
+  "status": "Beta iOS di TestFlight",
+  "platform": "iOS · Android",
+  "pricing": "Pembelian dalam aplikasi. Tanpa iklan.",
+  "tagline": "Beri Mongsil makan, ajak bermain, dan tidurkan. Hewan kecil ini akan tertidur saat membutuhkan perhatian.",
+  "pros": [
+   {
+    "h": "Rawat sesuai ritmemu.",
+    "p": "Jika Mongsil membutuhkan perhatian saat kamu sedang pergi, ia akan tertidur."
+   },
+   {
+    "h": "Kenali Mongsil.",
+    "p": "Cara kamu merawatnya membentuk kepribadiannya. Waktu yang kalian habiskan bersama akan tercatat."
+   },
+   {
+    "h": "Main tanpa akun.",
+    "p": "Perawatan dasar bisa dilakukan secara offline dan progres disimpan di perangkatmu."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika menunggu rilis di toko aplikasi.",
+    "p": "Versi iOS sedang diuji dalam beta di TestFlight. Rilis di toko aplikasi masih disiapkan."
+   },
+   {
+    "h": "Jika ingin bermain bersama.",
+    "p": "Mongsil adalah gim merawat hewan peliharaan untuk satu pemain."
+   }
+  ],
+  "compare": {
+   "oneline": "Merawat hewan peliharaan kecil",
+   "style": "Simulasi merawat hewan peliharaan",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Satu pemain",
+   "platform": "iOS · Android",
+   "offline": "Perawatan dasar bisa dilakukan secara offline",
+   "pricing": "Pembelian dalam aplikasi. Tanpa iklan.",
+   "languages": "—",
+   "status": "Beta iOS di TestFlight"
+  }
+ },
  "blushlab": {
   "status": "Segera hadir",
   "platform": "iOS dan Android, dalam pengembangan",
