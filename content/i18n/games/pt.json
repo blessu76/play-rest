@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Em breve. Em desenvolvimento"
   }
+ },
+ "stampost": {
+  "status": "Em breve",
+  "platform": "iOS (TestFlight interno) · Android · Web",
+  "pricing": "Preço a anunciar",
+  "tagline": "Combine carimbos e envie cartas.",
+  "pros": [
+   {
+    "h": "Separe por carimbo",
+    "p": "Toque no carimbo do primeiro envelope."
+   },
+   {
+    "h": "Rodadas de 45 segundos",
+    "p": "Envie juntos os envelopes seguidos com a mesma marca para ganhar mais pontos."
+   },
+   {
+    "h": "Posso jogar offline?",
+    "p": "O jogo para celular funciona offline e não tem anúncios."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Decisões rápidas",
+    "p": "O correio fecha se a fila passar de seis cartas."
+   },
+   {
+    "h": "Toques errados",
+    "p": "Um toque errado tira 2 pontos. Sua pontuação nunca fica abaixo de 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Combine carimbos e envie cartas.",
+   "style": "Triagem de cartas",
+   "length": "Rodadas de 45 segundos",
+   "difficulty": "Decisões rápidas",
+   "players": "Um jogador",
+   "platform": "iOS (TestFlight interno) · Android · Web",
+   "offline": "Sim, no app",
+   "pricing": "Preço a anunciar",
+   "languages": "12 idiomas",
+   "status": "Em breve"
+  }
  }
 }

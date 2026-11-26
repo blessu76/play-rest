@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Segera hadir. Dalam pengembangan"
   }
+ },
+ "stampost": {
+  "status": "Segera hadir",
+  "platform": "iOS (TestFlight internal) · Android · Web",
+  "pricing": "Harga akan diumumkan",
+  "tagline": "Cocokkan cap, kirim surat.",
+  "pros": [
+   {
+    "h": "Pilah berdasarkan cap",
+    "p": "Ketuk cap yang cocok dengan amplop terdepan."
+   },
+   {
+    "h": "45 detik per ronde",
+    "p": "Kirim amplop bercap sama yang berurutan untuk mendapat lebih banyak poin."
+   },
+   {
+    "h": "Bisakah saya bermain offline?",
+    "p": "Game seluler ini dapat dimainkan secara offline dan tanpa iklan."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Keputusan cepat",
+    "p": "Kantor pos tutup jika antrean melebihi enam surat."
+   },
+   {
+    "h": "Salah ketuk",
+    "p": "Salah ketuk mengurangi 2 poin. Skormu tidak pernah turun di bawah 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Cocokkan cap, kirim surat.",
+   "style": "Penyortiran surat",
+   "length": "45 detik per ronde",
+   "difficulty": "Keputusan cepat",
+   "players": "Satu pemain",
+   "platform": "iOS (TestFlight internal) · Android · Web",
+   "offline": "Ya, di aplikasi",
+   "pricing": "Harga akan diumumkan",
+   "languages": "12 bahasa",
+   "status": "Segera hadir"
+  }
  }
 }

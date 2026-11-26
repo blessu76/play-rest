@@ -422,5 +422,47 @@
       "languages": "—",
       "status": "即將推出。開發中"
     }
+  },
+  "stampost": {
+    "status": "即將推出",
+    "platform": "iOS (內部 TestFlight) · Android · Web",
+    "pricing": "價格日後公布",
+    "tagline": "蓋上相同印章，一次寄出。",
+    "pros": [
+      {
+        "h": "依印章分類",
+        "p": "點選與隊首信封相同的印章。"
+      },
+      {
+        "h": "每局 45 秒",
+        "p": "一次寄出連續相同的信封，獲得更多分數。"
+      },
+      {
+        "h": "可以離線遊玩嗎？",
+        "p": "手機版支援離線遊玩，也沒有廣告。"
+      }
+    ],
+    "cons": [
+      {
+        "h": "快速判斷",
+        "p": "排隊的信件超過 6 封時，郵局就會關門。狂熱期間只會略過放不下的信件。"
+      },
+      {
+        "h": "按錯印章",
+        "p": "點錯會扣 2 分。分數不會低於 0。"
+      }
+    ],
+    "compare": {
+      "oneline": "蓋上相同印章，一次寄出。",
+      "style": "郵件分類",
+      "length": "每局 45 秒",
+      "difficulty": "快速判斷",
+      "players": "單人",
+      "platform": "iOS (內部 TestFlight) · Android · Web",
+      "offline": "App 支援",
+      "pricing": "價格日後公布",
+      "languages": "12 種語言",
+      "status": "即將推出"
+    }
   }
 }

@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Demnächst. In Entwicklung"
   }
+ },
+ "stampost": {
+  "status": "Demnächst",
+  "platform": "iOS (interner TestFlight) · Android · Web",
+  "pricing": "Preis wird noch bekannt gegeben",
+  "tagline": "Stempel zuordnen. Briefe verschicken.",
+  "pros": [
+   {
+    "h": "Nach Stempel sortieren",
+    "p": "Tippe auf den Stempel des vordersten Umschlags."
+   },
+   {
+    "h": "45 Sekunden pro Runde",
+    "p": "Verschicke aufeinanderfolgende Umschläge mit gleichem Zeichen zusammen für mehr Punkte."
+   },
+   {
+    "h": "Kann ich offline spielen?",
+    "p": "Das Handyspiel funktioniert offline und ist werbefrei."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Schnelle Entscheidungen",
+    "p": "Die Post schließt, sobald mehr als sechs Briefe warten."
+   },
+   {
+    "h": "Falsche Eingaben",
+    "p": "Ein falscher Tipp kostet 2 Punkte. Dein Punktestand fällt nie unter 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Stempel zuordnen. Briefe verschicken.",
+   "style": "Post sortieren",
+   "length": "45 Sekunden pro Runde",
+   "difficulty": "Schnelle Entscheidungen",
+   "players": "Eine Person",
+   "platform": "iOS (interner TestFlight) · Android · Web",
+   "offline": "Ja, in der App",
+   "pricing": "Preis wird noch bekannt gegeben",
+   "languages": "12 Sprachen",
+   "status": "Demnächst"
+  }
  }
 }

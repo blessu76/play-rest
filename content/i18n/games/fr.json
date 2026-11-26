@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Bientôt disponible. En développement"
   }
+ },
+ "stampost": {
+  "status": "Bientôt disponible",
+  "platform": "iOS (TestFlight interne) · Android · Web",
+  "pricing": "Prix à annoncer",
+  "tagline": "Le bon tampon, et le courrier part.",
+  "pros": [
+   {
+    "h": "Tri par tampon",
+    "p": "Touchez le tampon de la première enveloppe."
+   },
+   {
+    "h": "Parties de 45 secondes",
+    "p": "Envoyez en lot les enveloppes identiques qui se suivent pour gagner plus de points."
+   },
+   {
+    "h": "Puis-je jouer hors connexion ?",
+    "p": "Le jeu mobile fonctionne hors connexion et sans publicité."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Décisions rapides",
+    "p": "Le bureau de poste ferme si la file dépasse six lettres."
+   },
+   {
+    "h": "Erreurs de tampon",
+    "p": "Une erreur coûte 2 points. Votre score ne descend jamais sous 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Le bon tampon, et le courrier part.",
+   "style": "Tri du courrier",
+   "length": "Parties de 45 secondes",
+   "difficulty": "Décisions rapides",
+   "players": "Un joueur",
+   "platform": "iOS (TestFlight interne) · Android · Web",
+   "offline": "Oui, dans l’application",
+   "pricing": "Prix à annoncer",
+   "languages": "12 langues",
+   "status": "Bientôt disponible"
+  }
  }
 }

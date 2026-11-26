@@ -4,7 +4,7 @@
 Sources
   content/i18n/<lang>.json          UI strings and home copy (same keys in every language, see KEYS; AI-translated languages
                                     also MT_KEYS: the AI-translation notice, the link to the English original, "Journal (in English)")
-  content/games.json                the games (ten as of 2026-11-19): facts, links and the en/ko card copy (text keyed by
+  content/games.json                game facts, links and the en/ko card copy (text keyed by
                                     language; a link with no entry for a language falls back to the English one). Every game has
                                     site {"url", "live"}: the game's own site (an ipe.rest subdomain, never a store) -- the card
                                     shows the link only while live is true, so a site that is not up yet keeps its url in the data
@@ -118,15 +118,15 @@ HOME_CARDS = 3
 EXCERPT_MAX = 200
 # order = how soon you can touch the game (hub-0009, Davy 2026-11-13): TestFlight builds in progress first, then in development
 GAME_IDS = ("iltonggi", "inkisle", "patchland", "claimball", "sunmeld", "tottertop", "mossgarden", "duskblocks", "bottledmarbles",
-            "blushlab")
+            "blushlab", "stampost")
 # the "which one fits" lines (choose_N in i18n) belong to a game, not to a position in the list
 CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_3", "claimball": "choose_4", "patchland": "choose_5",
               "tottertop": "choose_6", "mossgarden": "choose_7", "duskblocks": "choose_8", "bottledmarbles": "choose_9",
-              "blushlab": "choose_10"}
+              "blushlab": "choose_10", "stampost": "choose_11"}
 # which games keep which principle (docs ch.2). Sunmeld has no public round length, so it is not listed under principle 1.
 # Tottertop (a round is about a minute) and Moss Garden (a short drop-in tending) keep principle 1; the two TestFlight games
 # (Dusk Blocks, Bottled Marbles) and Blushlab (in development) are not listed under 1/2/3 yet (unverified). Principle 4 (say
-# what's true, including what isn't) is kept by all ten: every card says where its release stands.
+# what's true, including what isn't) is kept by every game: each card says where its release stands.
 PRINCIPLE_GAMES = {1: ("iltonggi", "inkisle", "claimball", "patchland", "tottertop", "mossgarden"),
                    2: ("iltonggi", "inkisle", "sunmeld", "claimball", "patchland", "tottertop", "mossgarden"),
                    3: ("iltonggi", "inkisle", "sunmeld", "claimball"),
@@ -152,7 +152,7 @@ KEYS = (
     "games_h games_lead g_likes g_nots g_visit g_terms g_blog g_status g_prerelease g_live "
     "compare_h compare_lead compare_note compare_game row_oneline row_style row_length row_difficulty row_players "
     "row_platform row_offline row_pricing row_languages row_status "
-    "choose_h choose_lead choose_1 choose_2 choose_3 choose_4 choose_5 choose_6 choose_7 choose_8 choose_9 choose_10 choose_go "
+    "choose_h choose_lead choose_1 choose_2 choose_3 choose_4 choose_5 choose_6 choose_7 choose_8 choose_9 choose_10 choose_11 choose_go "
     "made_h made_lead made_now made_feed made_read ipe_h ipe_p ipe_studio ipe_music ipe_contact "
     "footer_line footer_code footer_tm footer_site footer_about footer_terms nf_h nf_p "
     "journal_h journal_lead journal_all journal_empty journal_desc journal_rss journal_back journal_feed_title"
@@ -520,8 +520,10 @@ def load_games(root):
             for i, it in enumerate(items):
                 _bilingual(it.get("h"), "%s %s[%d].h" % (tag, key, i), errs)
                 _bilingual(it.get("p"), "%s %s[%d].p" % (tag, key, i), errs)
-        if g.get("terms") is not None:
-            _bilingual(g["terms"], "%s terms" % tag, errs)
+        policies = ("privacy", "terms")
+        for key in policies:
+            if g.get(key) is not None:
+                _bilingual(g[key], "%s %s" % (tag, key), errs)
         j = g.get("journal") or {}  # optional: a game with no journal yet (journal null) gets no journal link and no "making of" row
         if g.get("journal") is not None:
             for k in ("label", "url", "feed"):
@@ -531,10 +533,10 @@ def load_games(root):
             _bilingual(c.get(row), "%s compare.%s" % (tag, row), errs)
         if not g.get("platforms") or not g.get("genre"):
             errs.append("%s: platforms and genre are needed for JSON-LD" % tag)
-        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("terms",) if g.get(k) for x in g[k].values()] + \
+        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in policies if isinstance(g.get(k), dict) for x in g[k].values()] + \
                [x for k in ("url", "feed") for x in (j.get(k) or {}).values()]
         for u in urls:
-            if not str(u).startswith("https://%s.ipe.rest" % g.get("id")):
+            if not re.match(r"^https://%s\.ipe\.rest(?:/|\Z)" % re.escape(str(g.get("id", ""))), str(u)):
                 errs.append("%s: link %s is not on the game's own site" % (tag, u))
     return raw, errs
 
@@ -601,8 +603,9 @@ EN_LINK = ' hreflang="%s"' % SOURCE_LANG  # an <a> whose target is the English p
 def loc_link(ctx, links, lang):
     """(href, attrs, mark) of a game link: the language's own page, else the English one -- which is then said openly: hreflang="en"
     and, in the AI-translated languages, the same "(in English)" mark the portal's own journal link carries (en_mark)"""
-    if links.get(SRC_OF.get(lang, lang)):
-        return links[SRC_OF.get(lang, lang)], "", ""
+    local_url = links.get(lang) or links.get(SRC_OF.get(lang, lang))
+    if local_url:
+        return local_url, "", ""
     mark = ctx.t(lang, "en_mark") if lang in MT_LANGS else ""
     return links[SOURCE_LANG], EN_LINK, (mark if mark.startswith("（") else " " + mark) if mark else ""
 
@@ -747,10 +750,13 @@ def website_ld(lang):
 
 def game_ld(g, lang):
     # confirmed facts only: no offers, no ratings, no release date (none of the games is out)
-    return {"@type": "VideoGame", "@id": SITE + "/#" + g["id"], "name": g["name"]["en"], "url": g["site"]["url"],
+    data = {"@type": "VideoGame", "@id": SITE + "/#" + g["id"], "name": g["name"]["en"], "url": g["site"]["url"],
             "description": g["tagline"][lang], "inLanguage": lang, "genre": g["genre"],
             "applicationCategory": "GameApplication", "gamePlatform": g["platforms"],
             "image": SITE + "/assets/games/" + g["icon"], "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}
+    if g.get("appId"):
+        data["identifier"] = g["appId"]
+    return data
 
 
 def num(n):
@@ -772,9 +778,10 @@ def game_card(ctx, lang, g):
     if j:
         h, a, m = loc_link(ctx, j["url"], lang)
         links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc("%s: %s%s" % (j["label"][lang], t("g_blog"), m))))
-    if g.get("terms"):
-        h, a, m = loc_link(ctx, g["terms"], lang)
-        links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t("g_terms") + m)))
+    for key, label in (("privacy", "nav_privacy"), ("terms", "g_terms")):
+        if g.get(key):
+            h, a, m = loc_link(ctx, g[key], lang)
+            links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t(label) + m)))
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
     live = g["site"]["live"]
     status = t("g_live") if live else g["status"][lang]

@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Sắp ra mắt. Đang phát triển"
   }
+ },
+ "stampost": {
+  "status": "Sắp ra mắt",
+  "platform": "iOS (TestFlight nội bộ) · Android · Web",
+  "pricing": "Giá sẽ được công bố sau",
+  "tagline": "Ghép đúng dấu, gửi thư ngay.",
+  "pros": [
+   {
+    "h": "Phân loại theo dấu",
+    "p": "Chạm con dấu trùng với phong bì đầu hàng."
+   },
+   {
+    "h": "45 giây mỗi lượt",
+    "p": "Gửi cùng lúc các phong bì liền nhau có cùng dấu để nhận thêm điểm."
+   },
+   {
+    "h": "Tôi có thể chơi ngoại tuyến không?",
+    "p": "Trò chơi trên điện thoại chơi được ngoại tuyến và không có quảng cáo."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Quyết định nhanh",
+    "p": "Bưu điện đóng cửa nếu hàng chờ vượt quá sáu lá thư."
+   },
+   {
+    "h": "Chạm nhầm",
+    "p": "Chạm sai bị trừ 2 điểm. Điểm của bạn không bao giờ xuống dưới 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Ghép đúng dấu, gửi thư ngay.",
+   "style": "Phân loại thư",
+   "length": "45 giây mỗi lượt",
+   "difficulty": "Quyết định nhanh",
+   "players": "Một người chơi",
+   "platform": "iOS (TestFlight nội bộ) · Android · Web",
+   "offline": "Có, trên ứng dụng",
+   "pricing": "Giá sẽ được công bố sau",
+   "languages": "12 ngôn ngữ",
+   "status": "Sắp ra mắt"
+  }
  }
 }

@@ -1512,6 +1512,174 @@
      "ko": "출시 예정. 개발 중"
     }
    }
+  },
+  {
+   "id": "stampost",
+   "name": {
+    "en": "Stampost",
+    "ko": "도장 우체국"
+   },
+   "sub": {
+    "en": "Mail Sort Rush",
+    "ko": "도장 우체국"
+   },
+   "site": {
+    "url": "https://stampost.ipe.rest",
+    "live": true
+   },
+   "appId": "rest.ipe.stampost",
+   "icon": "stampost.png",
+   "accent": [
+    "#c13b36",
+    "#e8a94b"
+   ],
+   "platforms": [
+    "iOS",
+    "Android",
+    "Web"
+   ],
+   "genre": "Arcade",
+   "status": {
+    "en": "Coming soon",
+    "ko": "곧 출시"
+   },
+   "platform": {
+    "en": "iOS (internal TestFlight) · Android · Web",
+    "ko": "iOS (내부 TestFlight) · Android · Web"
+   },
+   "pricing": {
+    "en": "Pricing to be announced",
+    "ko": "가격 추후 안내"
+   },
+   "tagline": {
+    "en": "Match stamps. Send mail.",
+    "ko": "같은 도장끼리, 한 번에 배달."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Sorting by stamp",
+      "ko": "도장으로 분류"
+     },
+     "p": {
+      "en": "Match the stamp on the first envelope.",
+      "ko": "맨 앞 봉투와 같은 도장을 누르세요."
+     }
+    },
+    {
+     "h": {
+      "en": "45-second rounds",
+      "ko": "한 판 45초"
+     },
+     "p": {
+      "en": "Send consecutive matches in one batch for more points.",
+      "ko": "앞에서부터 이어진 같은 봉투를 한 번에 보내면 점수가 더 올라요."
+     }
+    },
+    {
+     "h": {
+      "en": "Can I play offline?",
+      "ko": "오프라인에서도 플레이할 수 있나요?"
+     },
+     "p": {
+      "en": "The mobile game works offline and has no ads.",
+      "ko": "모바일 게임은 오프라인으로 플레이할 수 있고 광고가 없습니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Quick decisions",
+      "ko": "빠른 판단"
+     },
+     "p": {
+      "en": "The post office closes when the queue would exceed six letters.",
+      "ko": "대기줄이 6장을 넘으면 우체국이 닫힙니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Wrong taps",
+      "ko": "잘못 누르면"
+     },
+     "p": {
+      "en": "A wrong tap costs 2 points. Your score never drops below 0.",
+      "ko": "잘못 누르면 2점이 깎입니다. 점수는 0점 아래로 내려가지 않아요."
+     }
+    }
+   ],
+   "compare": {
+    "oneline": {
+     "en": "Match stamps. Send mail.",
+     "ko": "같은 도장끼리, 한 번에 배달."
+    },
+    "style": {
+     "en": "Mail sorting",
+     "ko": "우편 분류"
+    },
+    "length": {
+     "en": "45-second rounds",
+     "ko": "한 판 45초"
+    },
+    "difficulty": {
+     "en": "Quick decisions",
+     "ko": "빠른 판단"
+    },
+    "players": {
+     "en": "One player",
+     "ko": "1인"
+    },
+    "platform": {
+     "en": "iOS (internal TestFlight) · Android · Web",
+     "ko": "iOS (내부 TestFlight) · Android · Web"
+    },
+    "offline": {
+     "en": "Yes, in the app",
+     "ko": "앱에서 가능"
+    },
+    "pricing": {
+     "en": "Pricing to be announced",
+     "ko": "가격 추후 안내"
+    },
+    "languages": {
+     "en": "12 languages",
+     "ko": "12개 언어"
+    },
+    "status": {
+     "en": "Coming soon",
+     "ko": "곧 출시"
+    }
+   },
+   "privacy": {
+    "en": "https://stampost.ipe.rest/privacy/",
+    "ko": "https://stampost.ipe.rest/ko/privacy/",
+    "ja": "https://stampost.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://stampost.ipe.rest/zh-Hant/privacy/",
+    "es": "https://stampost.ipe.rest/es/privacy/",
+    "pt-BR": "https://stampost.ipe.rest/pt-BR/privacy/",
+    "fr": "https://stampost.ipe.rest/fr/privacy/",
+    "de": "https://stampost.ipe.rest/de/privacy/",
+    "id": "https://stampost.ipe.rest/id/privacy/",
+    "th": "https://stampost.ipe.rest/th/privacy/",
+    "vi": "https://stampost.ipe.rest/vi/privacy/",
+    "tr": "https://stampost.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://stampost.ipe.rest/terms/",
+    "ko": "https://stampost.ipe.rest/ko/terms/",
+    "ja": "https://stampost.ipe.rest/ja/terms/",
+    "zh-Hant": "https://stampost.ipe.rest/zh-Hant/terms/",
+    "es": "https://stampost.ipe.rest/es/terms/",
+    "pt-BR": "https://stampost.ipe.rest/pt-BR/terms/",
+    "fr": "https://stampost.ipe.rest/fr/terms/",
+    "de": "https://stampost.ipe.rest/de/terms/",
+    "id": "https://stampost.ipe.rest/id/terms/",
+    "th": "https://stampost.ipe.rest/th/terms/",
+    "vi": "https://stampost.ipe.rest/vi/terms/",
+    "tr": "https://stampost.ipe.rest/tr/terms/"
+   },
+   "journal": null
   }
  ]
 }

@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Próximamente. En desarrollo"
   }
+ },
+ "stampost": {
+  "status": "Próximamente",
+  "platform": "iOS (TestFlight interno) · Android · Web",
+  "pricing": "Precio por anunciar",
+  "tagline": "Combina sellos y envía cartas.",
+  "pros": [
+   {
+    "h": "Clasifica por sello",
+    "p": "Toca el sello del primer sobre."
+   },
+   {
+    "h": "Partidas de 45 segundos",
+    "p": "Envía juntos los sobres seguidos con el mismo sello para ganar más puntos."
+   },
+   {
+    "h": "¿Puedo jugar sin conexión?",
+    "p": "El juego para móviles funciona sin conexión y no tiene anuncios."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Decisiones rápidas",
+    "p": "La oficina de correos cierra si la fila supera las seis cartas."
+   },
+   {
+    "h": "Toques incorrectos",
+    "p": "Un toque equivocado resta 2 puntos. Tu puntuación nunca baja de 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Combina sellos y envía cartas.",
+   "style": "Clasificación de correo",
+   "length": "Partidas de 45 segundos",
+   "difficulty": "Decisiones rápidas",
+   "players": "Un jugador",
+   "platform": "iOS (TestFlight interno) · Android · Web",
+   "offline": "Sí, en la app",
+   "pricing": "Precio por anunciar",
+   "languages": "12 idiomas",
+   "status": "Próximamente"
+  }
  }
 }

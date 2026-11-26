@@ -422,5 +422,47 @@
       "languages": "—",
       "status": "Yakında. Geliştirme aşamasında"
     }
+  },
+  "stampost": {
+    "status": "Çok yakında",
+    "platform": "iOS (dahili TestFlight) · Android · Web",
+    "pricing": "Fiyat daha sonra açıklanacak",
+    "tagline": "Damgaları eşleştir, mektupları gönder.",
+    "pros": [
+      {
+        "h": "Damgaya göre ayır",
+        "p": "En öndeki zarfla eşleşen damgaya dokun."
+      },
+      {
+        "h": "Her tur 45 saniye",
+        "p": "Arka arkaya gelen aynı damgalı zarfları birlikte göndererek daha çok puan kazan."
+      },
+      {
+        "h": "Çevrimdışı oynayabilir miyim?",
+        "p": "Mobil oyun çevrimdışı çalışır ve reklam içermez."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Hızlı kararlar",
+        "p": "Sıra altı mektubu aşarsa postane kapanır."
+      },
+      {
+        "h": "Yanlış dokunuşlar",
+        "p": "Yanlış dokunuş 2 puan kaybettirir. Puanın asla 0’ın altına düşmez."
+      }
+    ],
+    "compare": {
+      "oneline": "Damgaları eşleştir, mektupları gönder.",
+      "style": "Posta ayırma",
+      "length": "Her tur 45 saniye",
+      "difficulty": "Hızlı kararlar",
+      "players": "Tek oyuncu",
+      "platform": "iOS (dahili TestFlight) · Android · Web",
+      "offline": "Evet, uygulamada",
+      "pricing": "Fiyat daha sonra açıklanacak",
+      "languages": "12 dil",
+      "status": "Çok yakında"
+    }
   }
 }
