@@ -1465,6 +1465,10 @@
      }
     }
    ],
+   "privacy": {
+    "en": "https://blushlab.ipe.rest/privacy/",
+    "ko": "https://blushlab.ipe.rest/ko/privacy/"
+   },
    "terms": {
     "en": "https://blushlab.ipe.rest/terms/",
     "ko": "https://blushlab.ipe.rest/ko/terms/"
