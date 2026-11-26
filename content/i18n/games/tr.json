@@ -383,7 +383,7 @@
   },
   "mongsil": {
     "status": "TestFlight’ta iOS beta",
-    "platform": "iOS · Android",
+    "platform": "iOS TestFlight mevcut, Android sonra",
     "pricing": "Uygulama içi satın alımlar var. Reklam yok.",
     "tagline": "Mongsil’i besleyin, onunla oynayın ve onu yatırın. Bu küçük evcil hayvan ilgiye ihtiyacı olduğunda uykuya dalar.",
     "pros": [
@@ -416,7 +416,7 @@
       "length": "—",
       "difficulty": "—",
       "players": "Tek kişi",
-      "platform": "iOS · Android",
+      "platform": "iOS TestFlight mevcut, Android sonra",
       "offline": "Temel bakım çevrimdışı çalışır",
       "pricing": "Uygulama içi satın alımlar var. Reklam yok.",
       "languages": "—",

@@ -148,6 +148,27 @@ class Built(unittest.TestCase):
                 if lang not in ("en", "ko"):
                     self.assertEqual(card.count('hreflang="en"'), 2)
 
+    def test_beta_flag_shows_own_status_badge_and_testflight_platform_not_live_word(self):
+        # beta=true keeps the game's own status ("iOS TestFlight beta") on a live site instead of the generic live word
+        live_g = {"site": {"live": True}, "status": {"en": "iOS TestFlight beta"}}
+        self.assertEqual(bs.game_status(self.ctx, "en", dict(live_g, beta=True)), "iOS TestFlight beta")
+        self.assertEqual(bs.game_status(self.ctx, "en", live_g), self.ctx.t("en", "g_live"))
+        beta = [g for g in self.ctx.games if g.get("beta")]
+        self.assertEqual([g["id"] for g in beta], ["mongsil"])
+        for g in beta:
+            for lang in bs.LANGS:
+                with self.subTest(game=g["id"], lang=lang):
+                    card = self.read(("" if lang == "en" else lang + "/") + "index.html").split('id="%s"' % g["id"], 1)[1].split("</article>", 1)[0]
+                    self.assertIn('<span class="badge">%s</span>' % bs.esc(g["status"][lang]), card)
+                    self.assertNotIn('<span class="badge">%s</span>' % bs.esc(self.ctx.t(lang, "g_live")), card)
+                    # only the iOS TestFlight build exists: the platform line must say so, like the other TestFlight games
+                    self.assertIn("TestFlight", g["platform"][lang])
+                    self.assertIn("TestFlight", g["compare"]["platform"][lang])
+                    self.assertIn(bs.esc(g["platform"][lang]), card)
+        head = self.read("llms.txt").partition("## The games")[0]
+        self.assertIn("Mongsil is in an iOS TestFlight beta, and the other %d games are coming soon." % (len(self.ctx.games) - 1), head)
+        self.assertNotIn("All %d games are coming soon" % len(self.ctx.games), head)
+
     def test_claimball_card_follows_the_brief(self):
         g = {x["id"]: x for x in self.ctx.games}["claimball"]
         blob = json.dumps(g, ensure_ascii=False)
@@ -381,7 +402,8 @@ class Built(unittest.TestCase):
                      "none of the"):
             self.assertNotIn(word, head, word)
         self.assertIn("testflight", head)
-        self.assertIn("all %d games are coming soon" % len(LIVE), head)
+        beta = [g for g in self.ctx.games if g.get("beta")]
+        self.assertIn("the other %d games are coming soon" % (len(LIVE) - len(beta)), head)
         status_lines = [line for line in llms.split("\n") if "Status:" in line]
         self.assertEqual(len(status_lines), len(LIVE))
         for line in status_lines:

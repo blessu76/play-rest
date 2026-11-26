@@ -383,7 +383,7 @@
  },
  "mongsil": {
   "status": "iOS TestFlight ベータ版",
-  "platform": "iOS · Android",
+  "platform": "iOS TestFlight配信中、Androidは後日",
   "pricing": "アプリ内課金あり、広告なし。",
   "tagline": "Mongsilにごはんをあげ、一緒に遊び、寝かしつけましょう。お世話が必要になると、Mongsilは眠ります。",
   "pros": [
@@ -416,7 +416,7 @@
    "length": "—",
    "difficulty": "—",
    "players": "1人",
-   "platform": "iOS · Android",
+   "platform": "iOS TestFlight配信中、Androidは後日",
    "offline": "基本のお世話はオフラインで可能",
    "pricing": "アプリ内課金あり、広告なし。",
    "languages": "—",

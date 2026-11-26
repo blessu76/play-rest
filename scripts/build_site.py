@@ -1033,11 +1033,18 @@ def build_robots():
 def build_llms(ctx):
     en = ctx.i18n["en"]
     ngames = len(ctx.games)
+    # a game flagged beta (an open iOS TestFlight beta) is not "coming soon": the summary names it and counts the rest
+    beta = [g["name"]["en"] for g in ctx.games if g.get("beta")]
+    if beta:
+        stage = "%s %s in an iOS TestFlight beta, and the other %d games are coming soon. Each has its own introduction site, and most are at the iOS TestFlight stage." % (
+            " and ".join(beta), "is" if len(beta) == 1 else "are", ngames - len(beta))
+    else:
+        stage = "All %d games are coming soon: each has its own introduction site, and most are at the iOS TestFlight stage." % ngames
     rows = ["# ipe() Games", "", "> %s" % ctx.t("en", "home_desc"), "",
             "play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It collects %d games in one place and links to each game's own "
-            "official site. All %d games are coming soon: each has its own introduction site, and most are at the iOS TestFlight stage. None has had a full release yet: no store page or release date is set for any of them. This portal has no accounts "
+            "official site. %s None has had a full release yet: no store page or release date is set for any of them. This portal has no accounts "
             "or ads, collects only basic visit statistics through Google Analytics, and has no terms of its own: the footer links to the common ipe() terms, and each game's site has its own terms. It has a journal with notes on turn-based games, "
-            "killing-time games and how ipe() makes games." % (ngames, ngames), "",
+            "killing-time games and how ipe() makes games." % (ngames, stage), "",
             "## The games", ""]
     for g in ctx.games:
         # a site that is not up yet (site.live false) is listed without a link until the flag flips

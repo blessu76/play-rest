@@ -1406,8 +1406,8 @@
     "ko": "iOS TestFlight 베타"
    },
    "platform": {
-    "en": "iOS · Android",
-    "ko": "iOS · Android"
+    "en": "iOS TestFlight now, Android later",
+    "ko": "iOS TestFlight 먼저, Android는 그 다음"
    },
    "pricing": {
     "en": "In-app purchases. No ads.",
@@ -1502,8 +1502,8 @@
      "ko": "혼자"
     },
     "platform": {
-     "en": "iOS · Android",
-     "ko": "iOS · Android"
+     "en": "iOS TestFlight now, Android later",
+     "ko": "iOS TestFlight 먼저, Android는 그 다음"
     },
     "offline": {
      "en": "Basic care works offline",
