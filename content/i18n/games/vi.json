@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Sắp ra mắt. Đang phát triển"
   }
+ },
+ "shoopa": {
+  "status": "Sắp ra mắt",
+  "platform": "iOS TestFlight và đang thử nghiệm trên Android",
+  "pricing": "Chơi miễn phí, không quảng cáo. Có một gói mua tùy chọn trong ứng dụng để đổi giao diện khối.",
+  "tagline": "Chạm vào khối khi đường theo hướng mũi tên đã thông. Tìm đúng thứ tự để dọn sạch bàn, từng khối một.",
+  "pros": [
+   {
+    "h": "Tìm đường thông",
+    "p": "Khối có thể rời bàn khi tất cả ô theo hướng mũi tên đến mép bàn đều trống."
+   },
+   {
+    "h": "Nối chuỗi trong 0,9 giây",
+    "p": "Gỡ khối tiếp theo trong vòng 0,9 giây để nối chuỗi. Chạm vào khối bị chắn sẽ làm đứt chuỗi."
+   },
+   {
+    "h": "Ba trái tim, hai gợi ý",
+    "p": "Chạm vào khối bị chắn sẽ mất một trái tim. Bạn có thể chơi lại bàn đó miễn phí."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn muốn chơi trên trình duyệt.",
+    "p": "Bản web đang được chuẩn bị. Hiện bạn có thể chơi qua bản thử nghiệm trên iOS và Android."
+   },
+   {
+    "h": "Nếu bạn muốn một danh sách tính năng đã hoàn tất.",
+    "p": "Nó vẫn đang trong giai đoạn thử nghiệm, nên các tính năng có thể thay đổi trước khi phát hành."
+   }
+  ],
+  "compare": {
+   "oneline": "Giải đố gỡ khối mũi tên",
+   "style": "Giải đố chạm mũi tên",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Một người chơi",
+   "platform": "iOS TestFlight và đang thử nghiệm trên Android",
+   "offline": "—",
+   "pricing": "Chơi miễn phí, không quảng cáo. Có một gói mua tùy chọn trong ứng dụng để đổi giao diện khối.",
+   "languages": "—",
+   "status": "Sắp ra mắt. TestFlight và đang thử nghiệm trên Android"
+  }
  }
 }

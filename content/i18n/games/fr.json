@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Bientôt disponible. En développement"
   }
+ },
+ "shoopa": {
+  "status": "Bientôt disponible",
+  "platform": "iOS TestFlight et tests sur Android",
+  "pricing": "Gratuit, sans publicité. Un achat intégré facultatif change l'apparence des blocs.",
+  "tagline": "Touchez un bloc quand sa flèche indique un passage libre. Trouvez le bon ordre et videz le plateau, un bloc à la fois.",
+  "pros": [
+   {
+    "h": "Trouvez un passage libre",
+    "p": "Un bloc peut sortir si le chemin indiqué par sa flèche est dégagé jusqu’au bord."
+   },
+   {
+    "h": "Enchaînez en 0,9 seconde",
+    "p": "Retirez un autre bloc dans les 0,9 seconde qui suivent pour poursuivre le combo. Toucher un bloc coincé interrompt le combo."
+   },
+   {
+    "h": "Trois cœurs et deux indices",
+    "p": "Toucher un bloc coincé coûte un cœur. Vous pouvez rejouer le même plateau gratuitement."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si vous voulez jouer dans un navigateur.",
+    "p": "La version web est en préparation. Pour l'instant, on y joue sur les versions de test iOS et Android."
+   },
+   {
+    "h": "Si vous voulez une liste de fonctionnalités terminée.",
+    "p": "C'est encore en test, donc les fonctionnalités peuvent changer avant la sortie."
+   }
+  ],
+  "compare": {
+   "oneline": "Puzzle de blocs fléchés",
+   "style": "Puzzle de flèches",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Solo",
+   "platform": "iOS TestFlight et tests sur Android",
+   "offline": "—",
+   "pricing": "Gratuit, sans publicité. Un achat intégré facultatif change l'apparence des blocs.",
+   "languages": "—",
+   "status": "Bientôt disponible. TestFlight et tests sur Android"
+  }
  }
 }

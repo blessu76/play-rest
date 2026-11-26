@@ -422,5 +422,47 @@
       "languages": "—",
       "status": "Yakında. Geliştirme aşamasında"
     }
+  },
+  "shoopa": {
+    "status": "Yakında",
+    "platform": "iOS TestFlight ve Android testi",
+    "pricing": "Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
+    "tagline": "Okun gösterdiği yol açıldığında bloğa dokun. Doğru sırayı bul ve tahtayı blok blok boşalt.",
+    "pros": [
+      {
+        "h": "Açık bir yol bul",
+        "p": "Ok yönünde tahtanın kenarına kadar hiçbir blok yoksa o blok çıkabilir."
+      },
+      {
+        "h": "Komboyu 0,9 saniyede sürdür",
+        "p": "Komboyu sürdürmek için bir sonraki bloğu 0,9 saniye içinde çıkar. Yolu kapalı bir bloğa dokunmak komboyu bozar."
+      },
+      {
+        "h": "Üç kalp, iki ipucu",
+        "p": "Yolu kapalı bir oka dokununca bir kalp kaybedersin. Aynı tahtayı ücretsiz yeniden deneyebilirsin."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Tarayıcıda oynamak isteyenler için.",
+        "p": "Web sürümü hazırlanıyor. Şimdilik iOS ve Android test sürümlerinde oynanabiliyor."
+      },
+      {
+        "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
+        "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
+      }
+    ],
+    "compare": {
+      "oneline": "Ok bloklarını çıkarma bulmacası",
+      "style": "Ok dokunma bulmacası",
+      "length": "—",
+      "difficulty": "—",
+      "players": "Tek oyunculu",
+      "platform": "iOS TestFlight ve Android testi",
+      "offline": "—",
+      "pricing": "Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
+      "languages": "—",
+      "status": "Yakında. TestFlight ve Android testi"
+    }
   }
 }

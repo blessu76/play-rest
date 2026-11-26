@@ -12,7 +12,7 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "patchland": "https://patchland.ipe.rest", "claimball": "https://claimball.ipe.rest",
          "sunmeld": "https://sunmeld.ipe.rest", "tottertop": "https://tottertop.ipe.rest",
          "mossgarden": "https://mossgarden.ipe.rest", "duskblocks": "https://duskblocks.ipe.rest",
-         "bottledmarbles": "https://bottledmarbles.ipe.rest",
+         "bottledmarbles": "https://bottledmarbles.ipe.rest", "shoopa": "https://shoopa.ipe.rest",
          "blushlab": "https://blushlab.ipe.rest"}
 NOT_LIVE = ()
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
@@ -98,7 +98,7 @@ class Built(unittest.TestCase):
         self.assertIn("<h1>When the round ends, that&#x27;s enough for today.</h1>", self.read("index.html"))
         self.assertIn("<h1>한 판이 끝나면, 오늘은 여기까지</h1>", self.read("ko/index.html"))
 
-    def test_ten_games_listed_and_live_ones_link_to_their_own_sites_and_no_stores(self):
+    def test_games_listed_and_live_ones_link_to_their_own_sites_and_no_stores(self):
         self.assertEqual([g["id"] for g in self.ctx.games], list(GAMES))
         for lang_dir in ("", "ko/"):
             h = self.read(lang_dir + "index.html")
@@ -124,12 +124,23 @@ class Built(unittest.TestCase):
 
     def test_terms_links_only_for_games_that_have_terms(self):
         h = self.read("index.html")
-        for gid in ("iltonggi", "sunmeld", "claimball", "patchland", "tottertop", "duskblocks", "bottledmarbles", "blushlab"):
+        for gid in ("iltonggi", "sunmeld", "claimball", "patchland", "tottertop", "duskblocks", "bottledmarbles", "shoopa", "blushlab"):
             self.assertRegex(h, r'href="https://%s\.ipe\.rest/(en/)?terms/"' % gid)
         self.assertNotIn("mossgarden.ipe.rest/terms", h)  # mossgarden and inkisle have no terms page yet (404 on 2026-11-19)
         self.assertNotIn("inkisle.ipe.rest/terms", h)
         self.assertNotIn("inkisle.ipe.rest/en/terms", h)
         self.assertNotIn('href="/terms/"', h)
+
+    def test_shoopa_card_shows_testing_and_links_to_local_policies(self):
+        for lang in bs.LANGS:
+            lang_dir = "" if lang == "en" else lang + "/"
+            with self.subTest(lang):
+                card = self.read(lang_dir + "index.html").split('id="shoopa"')[1].split("</article>")[0]
+                self.assertIn('src="/assets/games/shoopa.png"', card)
+                self.assertIn("TestFlight", card)
+                self.assertIn("Android", card)
+                for policy in ("privacy", "terms"):
+                    self.assertIn('href="https://shoopa.ipe.rest/%s%s/"' % (lang_dir, policy), card)
 
     def test_claimball_card_follows_the_brief(self):
         g = {x["id"]: x for x in self.ctx.games}["claimball"]
@@ -180,7 +191,7 @@ class Built(unittest.TestCase):
         self.assertEqual(games["mossgarden"]["pricing"]["en"], "In-app purchases; price not set.")
         self.assertEqual(games["inkisle"]["pricing"]["en"], "Before release · pricing not set")
 
-    def test_ten_cards_have_full_copy_in_all_12_languages(self):
+    def test_cards_have_full_copy_in_all_12_languages(self):
         for g in self.ctx.games:
             gid = g["id"]
             self.assertEqual(set(g["site"]), {"url", "live"}, gid)
@@ -226,7 +237,7 @@ class Built(unittest.TestCase):
                     self.assertNotIn("in development", text.lower(), (lang_dir, g["id"]))
                     self.assertNotIn(g["compare"]["status"][lang], text, (lang_dir, g["id"]))
 
-    def test_each_language_lists_all_ten_games_and_only_live_sites_get_a_visit_link(self):
+    def test_each_language_lists_all_games_and_only_live_sites_get_a_visit_link(self):
         for lang in bs.LANGS:
             lang_dir = "" if lang == "en" else lang + "/"
             h = self.read(lang_dir + "index.html")
@@ -296,7 +307,7 @@ class Built(unittest.TestCase):
         for lang_dir in ("", "ko/"):
             graph = jsonld(self.read(lang_dir + "index.html"))[0]["@graph"]
             games = [n for n in graph if n["@type"] == "VideoGame"]
-            self.assertEqual(len(games), 10)
+            self.assertEqual(len(games), len(GAMES))
             self.assertEqual(sorted(n["url"] for n in games), sorted(GAMES.values()))
             for n in games:
                 for bad in ("offers", "aggregateRating", "datePublished", "review"):

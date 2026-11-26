@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Segera hadir. Dalam pengembangan"
   }
+ },
+ "shoopa": {
+  "status": "Segera hadir",
+  "platform": "iOS TestFlight dan pengujian Android",
+  "pricing": "Gratis dimainkan, tanpa iklan. Ada pembelian opsional dalam aplikasi untuk mengganti tampilan balok.",
+  "tagline": "Ketuk balok saat jalur panahnya terbuka. Temukan urutan yang tepat dan kosongkan papan, satu balok demi satu.",
+  "pros": [
+   {
+    "h": "Cari jalur yang terbuka",
+    "p": "Balok bisa keluar jika semua kotak di arah panah hingga tepi papan kosong."
+   },
+   {
+    "h": "Sambung kombo dalam 0,9 detik",
+    "p": "Keluarkan balok berikutnya dalam 0,9 detik untuk melanjutkan kombo. Mengetuk balok yang terhalang akan memutus kombo."
+   },
+   {
+    "h": "Tiga hati, dua petunjuk",
+    "p": "Mengetuk balok yang terhalang mengurangi satu hati. Kamu bisa mengulang papan yang sama secara gratis."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika ingin bermain di peramban.",
+    "p": "Versi web sedang disiapkan. Untuk saat ini, game bisa dimainkan lewat versi uji iOS dan Android."
+   },
+   {
+    "h": "Jika Anda ingin daftar fitur yang sudah jadi.",
+    "p": "Masih dalam pengujian, jadi fitur bisa berubah sebelum rilis."
+   }
+  ],
+  "compare": {
+   "oneline": "Teka-teki blok panah",
+   "style": "Teka-teki ketuk panah",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Satu pemain",
+   "platform": "iOS TestFlight dan pengujian Android",
+   "offline": "—",
+   "pricing": "Gratis dimainkan, tanpa iklan. Ada pembelian opsional dalam aplikasi untuk mengganti tampilan balok.",
+   "languages": "—",
+   "status": "Segera hadir. TestFlight dan pengujian Android"
+  }
  }
 }

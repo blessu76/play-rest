@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Demnächst. In Entwicklung"
   }
+ },
+ "shoopa": {
+  "status": "Demnächst",
+  "platform": "iOS TestFlight und Android-Tests",
+  "pricing": "Kostenlos spielbar, keine Werbung. Ein optionaler In-App-Kauf ändert das Aussehen der Blöcke.",
+  "tagline": "Tippe einen Pfeilblock an, sobald sein Weg frei ist. Finde die richtige Reihenfolge und räume das Brett Stück für Stück leer.",
+  "pros": [
+   {
+    "h": "Finde einen freien Weg",
+    "p": "Ein Block kann das Brett verlassen, wenn in Pfeilrichtung bis zum Rand alle Felder frei sind."
+   },
+   {
+    "h": "Kombos in 0,9 Sekunden",
+    "p": "Entferne den nächsten Block innerhalb von 0,9 Sekunden, um die Kombo fortzusetzen. Tippst du auf einen blockierten Block, endet die Kombo."
+   },
+   {
+    "h": "Drei Herzen, zwei Hinweise",
+    "p": "Tippst du einen blockierten Pfeil an, verlierst du ein Herz. Du kannst dasselbe Brett kostenlos erneut spielen."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn Sie im Browser spielen möchten.",
+    "p": "Eine Web-Version ist in Arbeit. Bis dahin läuft es über die Testversionen für iOS und Android."
+   },
+   {
+    "h": "Wenn Sie eine fertige Funktionsliste wollen.",
+    "p": "Es wird noch getestet, daher können sich Funktionen vor dem Release ändern."
+   }
+  ],
+  "compare": {
+   "oneline": "Puzzle mit Pfeilblöcken",
+   "style": "Pfeil-Tipppuzzle",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Einzelspieler",
+   "platform": "iOS TestFlight und Android-Tests",
+   "offline": "—",
+   "pricing": "Kostenlos spielbar, keine Werbung. Ein optionaler In-App-Kauf ändert das Aussehen der Blöcke.",
+   "languages": "—",
+   "status": "Demnächst. TestFlight und Android-Tests"
+  }
  }
 }

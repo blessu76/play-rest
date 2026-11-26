@@ -1370,6 +1370,174 @@
    }
   },
   {
+   "id": "shoopa",
+   "name": {
+    "en": "Shoopa",
+    "ko": "쏙쏙 빼기"
+   },
+   "sub": {
+    "en": "Shoopa",
+    "ko": "쏙쏙 빼기 · Shoopa"
+   },
+   "site": {
+    "url": "https://shoopa.ipe.rest",
+    "live": true
+   },
+   "icon": "shoopa.png",
+   "accent": [
+    "#3a78ff",
+    "#ffbf2e"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Puzzle"
+   ],
+   "status": {
+    "en": "Coming soon",
+    "ko": "출시 예정"
+   },
+   "platform": {
+    "en": "iOS TestFlight and Android testing",
+    "ko": "iOS TestFlight · Android 테스트 중"
+   },
+   "pricing": {
+    "en": "Free to play, no ads. An optional in-app purchase changes block skins.",
+    "ko": "무료로 플레이하고 광고는 없어요. 블록 스킨을 바꾸는 선택 구매가 있어요."
+   },
+   "tagline": {
+    "en": "Tap an arrow block when its path is open. Work out the right order and clear the board, one block at a time.",
+    "ko": "화살표가 가리키는 길이 비면 탭해서 블록을 빼세요. 차례를 찾아 판을 모두 비우는 퍼즐입니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Find an open path",
+      "ko": "길이 열린 블록"
+     },
+     "p": {
+      "en": "A block can leave when every space in front of its arrow is clear to the edge.",
+      "ko": "화살표 앞에서 판 끝까지 비어 있으면 블록을 뺄 수 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "Keep the combo going",
+      "ko": "0.9초 콤보"
+     },
+     "p": {
+      "en": "Remove another block within 0.9 seconds to keep the combo going. A blocked tap breaks the combo.",
+      "ko": "블록을 뺀 뒤 0.9초 안에 다음 블록을 빼면 콤보가 이어져요. 막힌 블록을 탭하면 콤보가 끊겨요."
+     }
+    },
+    {
+     "h": {
+      "en": "Three hearts, two hints",
+      "ko": "하트 3개, 힌트 2개"
+     },
+     "p": {
+      "en": "Tap a blocked arrow and you lose a heart. You can retry the same board for free.",
+      "ko": "막힌 블록을 탭하면 하트가 하나 줄어요. 같은 판은 무료로 다시 할 수 있어요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want to play in a browser.",
+      "ko": "브라우저에서 하려는 분."
+     },
+     "p": {
+      "en": "Web play is in the works. For now it's on iOS and Android test builds.",
+      "ko": "웹 플레이는 준비 중이에요. 지금은 iOS·Android 테스트 빌드로 할 수 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want a finished feature list.",
+      "ko": "완성된 기능 목록을 원하시는 분."
+     },
+     "p": {
+      "en": "It is still in testing, so features may change before release.",
+      "ko": "아직 테스트 중이라 출시 전 기능이 바뀔 수 있습니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://shoopa.ipe.rest/privacy/",
+    "ko": "https://shoopa.ipe.rest/ko/privacy/",
+    "ja": "https://shoopa.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://shoopa.ipe.rest/zh-Hant/privacy/",
+    "es": "https://shoopa.ipe.rest/es/privacy/",
+    "pt": "https://shoopa.ipe.rest/pt-BR/privacy/",
+    "fr": "https://shoopa.ipe.rest/fr/privacy/",
+    "de": "https://shoopa.ipe.rest/de/privacy/",
+    "id": "https://shoopa.ipe.rest/id/privacy/",
+    "th": "https://shoopa.ipe.rest/th/privacy/",
+    "vi": "https://shoopa.ipe.rest/vi/privacy/",
+    "tr": "https://shoopa.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://shoopa.ipe.rest/terms/",
+    "ko": "https://shoopa.ipe.rest/ko/terms/",
+    "ja": "https://shoopa.ipe.rest/ja/terms/",
+    "zh-Hant": "https://shoopa.ipe.rest/zh-Hant/terms/",
+    "es": "https://shoopa.ipe.rest/es/terms/",
+    "pt": "https://shoopa.ipe.rest/pt-BR/terms/",
+    "fr": "https://shoopa.ipe.rest/fr/terms/",
+    "de": "https://shoopa.ipe.rest/de/terms/",
+    "id": "https://shoopa.ipe.rest/id/terms/",
+    "th": "https://shoopa.ipe.rest/th/terms/",
+    "vi": "https://shoopa.ipe.rest/vi/terms/",
+    "tr": "https://shoopa.ipe.rest/tr/terms/"
+   },
+   "journal": null,
+   "compare": {
+    "oneline": {
+     "en": "Tap-away arrow puzzle",
+     "ko": "화살표 블록을 빼는 퍼즐"
+    },
+    "style": {
+     "en": "Arrow Tap Puzzle",
+     "ko": "화살표 탭 퍼즐"
+    },
+    "length": {
+     "en": "—",
+     "ko": "—"
+    },
+    "difficulty": {
+     "en": "—",
+     "ko": "—"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS TestFlight and Android testing",
+     "ko": "iOS TestFlight · Android 테스트 중"
+    },
+    "offline": {
+     "en": "—",
+     "ko": "—"
+    },
+    "pricing": {
+     "en": "Free to play, no ads. An optional in-app purchase changes block skins.",
+     "ko": "무료로 플레이하고 광고는 없어요. 블록 스킨을 바꾸는 선택 구매가 있어요."
+    },
+    "languages": {
+     "en": "—",
+     "ko": "—"
+    },
+    "status": {
+     "en": "Coming soon. TestFlight and Android testing",
+     "ko": "출시 예정. TestFlight·Android 테스트 중"
+    }
+   }
+  },
+  {
    "id": "blushlab",
    "name": {
     "en": "Blushlab",

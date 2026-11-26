@@ -422,5 +422,47 @@
    "languages": "—",
    "status": "Em breve. Em desenvolvimento"
   }
+ },
+ "shoopa": {
+  "status": "Em breve",
+  "platform": "iOS TestFlight e testes no Android",
+  "pricing": "Grátis, sem anúncios. Uma compra opcional no aplicativo muda o visual dos blocos.",
+  "tagline": "Toque no bloco quando o caminho da seta estiver livre. Descubra a ordem certa e esvazie o tabuleiro, um bloco de cada vez.",
+  "pros": [
+   {
+    "h": "Encontre um caminho livre",
+    "p": "O bloco pode sair quando todas as casas na direção da seta estiverem livres até a borda."
+   },
+   {
+    "h": "Emende jogadas em 0,9 s",
+    "p": "Remova outro bloco em até 0,9 segundo para manter o combo. Tocar em um bloco preso interrompe o combo."
+   },
+   {
+    "h": "Três corações e duas dicas",
+    "p": "Ao tocar em um bloco preso, você perde um coração. Tente o mesmo tabuleiro de novo de graça."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Para quem quer jogar no navegador.",
+    "p": "A versão web está em preparação. Por enquanto, dá para jogar nas versões de teste para iOS e Android."
+   },
+   {
+    "h": "Se você quer uma lista de recursos pronta.",
+    "p": "Ainda está em testes, então os recursos podem mudar antes do lançamento."
+   }
+  ],
+  "compare": {
+   "oneline": "Quebra-cabeça de blocos com setas",
+   "style": "Quebra-cabeça de setas",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Um jogador",
+   "platform": "iOS TestFlight e testes no Android",
+   "offline": "—",
+   "pricing": "Grátis, sem anúncios. Uma compra opcional no aplicativo muda o visual dos blocos.",
+   "languages": "—",
+   "status": "Em breve. TestFlight e testes no Android"
+  }
  }
 }
