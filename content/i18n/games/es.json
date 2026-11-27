@@ -423,6 +423,48 @@
    "status": "Próximamente. En desarrollo"
   }
  },
+ "shoopa": {
+  "status": "Próximamente",
+  "platform": "iOS TestFlight y pruebas en Android",
+  "pricing": "Gratis, sin anuncios. Una compra opcional dentro de la app cambia el aspecto de los bloques.",
+  "tagline": "Toca un bloque cuando su flecha tenga el camino libre. Busca el orden adecuado y despeja el tablero pieza a pieza.",
+  "pros": [
+   {
+    "h": "Encuentra un camino libre",
+    "p": "El bloque puede salir si todas las casillas hacia las que apunta la flecha están libres hasta el borde."
+   },
+   {
+    "h": "Encadena jugadas en 0,9 s",
+    "p": "Retira otro bloque en los 0,9 segundos siguientes para mantener el combo. Si tocas un bloque atascado, el combo se corta."
+   },
+   {
+    "h": "Tres corazones y dos pistas",
+    "p": "Pierdes un corazón si tocas una flecha bloqueada. Puedes volver a intentar el mismo tablero gratis."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si quieres jugar en el navegador.",
+    "p": "La versión web está en preparación. Por ahora se juega en versiones de prueba para iOS y Android."
+   },
+   {
+    "h": "Si quieres una lista de funciones terminada.",
+    "p": "Aún está en pruebas, así que las funciones pueden cambiar antes del lanzamiento."
+   }
+  ],
+  "compare": {
+   "oneline": "Puzle de bloques con flechas",
+   "style": "Puzle de flechas",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Un jugador",
+   "platform": "iOS TestFlight y pruebas en Android",
+   "offline": "—",
+   "pricing": "Gratis, sin anuncios. Una compra opcional dentro de la app cambia el aspecto de los bloques.",
+   "languages": "—",
+   "status": "Próximamente. TestFlight y pruebas en Android"
+  }
+ },
  "todaydate": {
   "status": "Próximamente",
   "platform": "En pruebas con TestFlight para iOS",

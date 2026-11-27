@@ -12,7 +12,7 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "patchland": "https://patchland.ipe.rest", "claimball": "https://claimball.ipe.rest",
          "sunmeld": "https://sunmeld.ipe.rest", "tottertop": "https://tottertop.ipe.rest",
          "mossgarden": "https://mossgarden.ipe.rest", "duskblocks": "https://duskblocks.ipe.rest",
-         "bottledmarbles": "https://bottledmarbles.ipe.rest",
+         "bottledmarbles": "https://bottledmarbles.ipe.rest", "shoopa": "https://shoopa.ipe.rest",
          "blushlab": "https://blushlab.ipe.rest", "todaydate": "https://todaydate.ipe.rest"}
 NOT_LIVE = ()
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
@@ -135,12 +135,23 @@ class Built(unittest.TestCase):
 
     def test_terms_links_only_for_games_that_have_terms(self):
         h = self.read("index.html")
-        for gid in ("iltonggi", "sunmeld", "claimball", "patchland", "tottertop", "duskblocks", "bottledmarbles", "blushlab"):
+        for gid in ("iltonggi", "sunmeld", "claimball", "patchland", "tottertop", "duskblocks", "bottledmarbles", "shoopa", "blushlab"):
             self.assertRegex(h, r'href="https://%s\.ipe\.rest/(en/)?terms/"' % gid)
         self.assertNotIn("mossgarden.ipe.rest/terms", h)  # mossgarden and inkisle have no terms page yet (404 on 2026-11-19)
         self.assertNotIn("inkisle.ipe.rest/terms", h)
         self.assertNotIn("inkisle.ipe.rest/en/terms", h)
         self.assertNotIn('href="/terms/"', h)
+
+    def test_shoopa_card_shows_testing_and_links_to_local_policies(self):
+        for lang in bs.LANGS:
+            lang_dir = "" if lang == "en" else lang + "/"
+            with self.subTest(lang=lang):
+                card = self.read(lang_dir + "index.html").split('id="shoopa"')[1].split("</article>")[0]
+                self.assertIn('src="/assets/games/shoopa.png"', card)
+                self.assertIn("TestFlight", card)
+                self.assertIn("Android", card)
+                for policy in ("privacy", "terms"):
+                    self.assertIn(f'href="https://shoopa.ipe.rest/{lang_dir}{policy}/"', card)
 
     def test_claimball_card_links_to_localized_privacy_policy(self):
         for lang in bs.LANGS:
