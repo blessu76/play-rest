@@ -43,7 +43,7 @@
  "g_prerelease": "Demnächst",
  "g_live": "Demnächst",
  "compare_h": "Im Vergleich",
- "compare_lead": "Nach den offiziellen Websites der Spiele und den aktuellen Plänen. Details können sich vor dem Start ändern. Ein Strich bedeutet, dass die Website dazu nichts sagt.",
+ "compare_lead": "Der Vergleich beruht auf offiziellen Websites, geprüften Spielversionen und aktuellen Plänen. Einzelheiten können sich bis zur Veröffentlichung ändern. Ein Strich oder ein entsprechender Hinweis kennzeichnet Angaben, die noch geprüft werden.",
  "compare_note": "Der Eintrag zur Spielerzahl zeigt den Spielmodus des jeweiligen Spiels.",
  "compare_game": "Spiel",
  "row_oneline": "Kurz gesagt",
@@ -67,7 +67,7 @@
  "made_h": "Wie sie entstehen",
  "made_lead": "In den Entwicklungstagebüchern sehen Sie, wie diese Spiele entstehen.",
  "made_now": "Making-of",
- "made_feed": "RSS",
+ "made_feed": "Abonnieren",
  "made_read": "Zum Making-of",
  "ipe_h": "Über ipe()",
  "ipe_p": "ipe() ist ein kleines KI-natives Studio, das ruhige Dinge für volle Köpfe macht. Der Name ist die Abkürzung für idle process, und das Studio sagt offen, wo es KI einsetzt. Dieses Portal versammelt seine Spiele an einem Ort. Das andere Produkt des Studios ist idle, ruhige Lo-Fi-Musik.",
@@ -100,5 +100,12 @@
  "choose_9": "Ein ruhiges Sortierrätsel mit Murmeln",
  "choose_10": "Ein Make-up-Spiel, an einem Gesicht oder auf Ihrem eigenen Foto",
  "choose_tentrunk": "Packpuzzle fürs Camping",
- "choose_shoopa": "Ein Pfeilrätsel: Reihenfolge finden, Feld leeren"
+ "choose_shoopa": "Wenn du herausfinden möchtest, welcher Pfeil zuerst wegmuss und welchen Weg er freigibt",
+ "choose_mongsil": "Für eine ruhige Pause, in der du dein Haustier fütterst und mit ihm spielst",
+ "choose_petalrampart": "Wenn du überlegen möchtest, wo ein Turm stehen soll und wann du ihn kombinierst",
+ "choose_stampost": "Wenn du in 45 Sekunden Briefe mit gleicher Marke bündeln und deinen Rekord schlagen willst",
+ "choose_strawmaze": "Wenn du einen verschlungenen Weg bauen und möglichst viele Möhren retten willst",
+ "choose_acornvoy": "Wenn du ein Team durch bewachte Wege lotsen und im richtigen Moment beschleunigen willst",
+ "choose_railthump": "Wenn du schnell das Gleis wechseln, Kistenserien bilden und Felsen knapp ausweichen willst",
+ "choose_pongdang": "Wenn du diagonale Sprünge timen und auf mehreren Lotusblüten nacheinander landen willst"
 }

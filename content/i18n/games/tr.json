@@ -200,6 +200,7 @@
         "p": "Her tur kısa ve hafiftir, hızlı oyun anları içindir."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Renkli kâğıt parçalarıyla toprak kapma",
       "style": "Üç mod: Çiz, Yerleştir, Yay",
@@ -242,6 +243,7 @@
         "p": "Bu tek kişilik bir oyundur."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Sallanan kule inşası",
       "style": "Fizik tabanlı istifleme, tek dokunuş",
@@ -284,6 +286,7 @@
         "p": "Bahçede sekiz bitki türü vardır."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Çiy toplayan bir bahçe",
       "style": "Boşta bahçe",
@@ -326,6 +329,7 @@
         "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "8x8'lik tahtada satır temizlemek",
       "style": "Blok bulmacası, üç parça",
@@ -368,6 +372,7 @@
         "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Misketleri cam şişelere ayırmak",
       "style": "Ayırma bulmacası",
@@ -410,6 +415,7 @@
         "p": "Hâlâ geliştirme aşamasında, bu yüzden özellikler yayından önce değişebilir."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Bir yüzde ya da kendi fotoğrafınızda makyaj denemek",
       "style": "Makyaj, iki mod",
@@ -452,6 +458,7 @@
     "p": "iOS sürümü TestFlight’ta test ediliyor."
    }
   ],
+  "journal_label": "Geliştirme günlüğü",
   "compare": {
    "oneline": "Bir buluşmada üç yanıt",
    "style": "Hikâye ve seçimler",
@@ -494,6 +501,7 @@
         "p": "Her gezi bagajı hazırlamakla başlar."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Bagajı doldur. Geceyi kampta geçir.",
       "style": "Kamp eşyası yerleştirme bulmacası",
@@ -509,8 +517,8 @@
   },
   "mongsil": {
     "status": "TestFlight’ta iOS beta",
-    "platform": "iOS TestFlight mevcut, Android sonra",
-    "pricing": "Uygulama içi satın alımlar var. Reklam yok.",
+    "platform": "iOS TestFlight · Android dahili test",
+    "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
     "tagline": "Mongsil’i besleyin, onunla oynayın ve onu yatırın. Bu küçük evcil hayvan ilgiye ihtiyacı olduğunda uykuya dalar.",
     "pros": [
       {
@@ -536,23 +544,24 @@
         "p": "Mongsil tek kişilik bir evcil hayvan bakım oyunudur."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Küçük bir evcil hayvana bakmak",
       "style": "Evcil hayvan bakım simülasyonu",
-      "length": "—",
-      "difficulty": "—",
+      "length": "Arada birkaç dakika",
+      "difficulty": "Mongsil’in ne zaman acıktığını veya yorulduğunu takip et",
       "players": "Tek kişi",
-      "platform": "iOS TestFlight mevcut, Android sonra",
+      "platform": "iOS TestFlight · Android dahili test",
       "offline": "Temel bakım çevrimdışı çalışır",
-      "pricing": "Uygulama içi satın alımlar var. Reklam yok.",
-      "languages": "—",
+      "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
+      "languages": "12",
       "status": "TestFlight’ta iOS beta"
     }
   },
   "petalrampart": {
     "status": "TestFlight",
     "platform": "iPhone ve iPad",
-    "pricing": "App Store fiyatı yerel para biriminde gösterir. Oyunda reklam yoktur.",
+    "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
     "tagline": "Tarla farelerinden fillere, hayvanlar toprak yoldan bahçene doğru ilerliyor. Yol kenarına kuleler yerleştir, eş kuleleri birleştir ve bütün çiçekleri koru.",
     "pros": [
       {
@@ -581,13 +590,13 @@
     "compare": {
       "oneline": "Bahçede kule savunması",
       "style": "Üç kule",
-      "length": "—",
-      "difficulty": "—",
+      "length": "Tur başına bir bahçe",
+      "difficulty": "Hayvan sürülerine göre kule yerleştir ve birleştir",
       "players": "Tek oyuncu",
       "platform": "iPhone ve iPad",
-      "offline": "—",
-      "pricing": "App Store fiyatı yerel para biriminde gösterir. Oyunda reklam yoktur.",
-      "languages": "12",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
+      "languages": "2",
       "status": "TestFlight"
     }
   },
@@ -624,7 +633,7 @@
       "oneline": "Damgaları eşleştir, mektupları gönder.",
       "style": "Posta ayırma",
       "length": "Her tur 45 saniye",
-      "difficulty": "Hızlı kararlar",
+      "difficulty": "Kuyruk dolmadan aynı damgalı mektupları topluca gönder",
       "players": "Tek oyuncu",
       "platform": "iOS (dahili TestFlight) · Android",
       "offline": "Evet, uygulamada",
@@ -636,7 +645,7 @@
   "shoopa": {
     "status": "Yakında",
     "platform": "iOS TestFlight ve Android testi",
-    "pricing": "Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
+    "pricing": "Çıkış planı · Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
     "tagline": "Okun gösterdiği yol açıldığında bloğa dokun. Doğru sırayı bul ve tahtayı blok blok boşalt.",
     "pros": [
       {
@@ -662,16 +671,17 @@
         "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
       }
     ],
+    "journal_label": "Geliştirme günlüğü",
     "compare": {
       "oneline": "Ok bloklarını çıkarma bulmacası",
       "style": "Ok dokunma bulmacası",
-      "length": "—",
-      "difficulty": "—",
+      "length": "Her seferinde bir tahta",
+      "difficulty": "Yolu kapalı bloğa dokunmak bir can götürür",
       "players": "Tek oyunculu",
       "platform": "iOS TestFlight ve Android testi",
-      "offline": "—",
-      "pricing": "Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
-      "languages": "—",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Çıkış planı · Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
+      "languages": "12",
       "status": "Yakında. TestFlight ve Android testi"
     }
   },
@@ -680,18 +690,40 @@
     "platform": "iOS · Android",
     "pricing": "—",
     "tagline": "Havuçlarını korumak için çitler ve korkuluklarla bir labirent kur.",
-    "pros": [],
-    "cons": [],
+    "pros": [
+      {
+        "h": "Yolu kendin kur.",
+        "p": "Çit ve korkuluk yerleştirmek için tarladaki karelere dokun. Kesik çizgi yerde ilerleyen düşmanların yolunu gösterir."
+      },
+      {
+        "h": "Her dalgaya hazırlan.",
+        "p": "Yol uzadıkça savunma düzeneklerinin düşmanlara vurmak için daha çok zamanı olur. Dalga aralarında savunmayı güçlendirebilir veya savaşı iki kat hızlı oynayabilirsin."
+      },
+      {
+        "h": "Havuçları koru.",
+        "p": "Dalgaları atlat. Kazanacağın yıldızları geriye kalan havuç sayısı belirler."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Hemen aksiyon arayanlara.",
+        "p": "Sonraki dalgayı çağırmadan önce neyi nereye kuracağına karar verirsin."
+      },
+      {
+        "h": "Tarlayı tamamen kapatmak isteyenlere.",
+        "p": "Yerdeki yol açık kalmalı, kargalar da labirentin üstünden uçabilir."
+      }
+    ],
     "compare": {
       "oneline": "Havuçlarını korumak için çitler ve korkuluklarla bir labirent kur.",
       "style": "Labirent kurmalı kule savunması",
-      "length": "—",
-      "difficulty": "—",
+      "length": "İlk tarlada 8 dalga",
+      "difficulty": "Yol tasarla ve savunmayı dalga aralarında güçlendir",
       "players": "Tek oyuncu",
       "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "—",
-      "languages": "—",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Daha sonra açıklanacak",
+      "languages": "Daha sonra açıklanacak",
       "status": "Resmî site hazırlanıyor"
     }
   },
@@ -700,18 +732,40 @@
     "platform": "iOS · Android",
     "pricing": "—",
     "tagline": "Sincapları baykuş kulelerinin ötesine gönder ve meşe palamutlarını gün batmadan eve taşı.",
-    "pros": [],
-    "cons": [],
+    "pros": [
+      {
+        "h": "Keşif ekibini yolla.",
+        "p": "Orman ekibini baykuş kulelerinin ötesine göndermek için orman meyveleri harca. Güneş batmadan palamutları ambara getir."
+      },
+      {
+        "h": "Rotayı değiştir.",
+        "p": "Yol ayrımındaki tabelaya dokunarak ekibi başka bir patikaya yönlendir."
+      },
+      {
+        "h": "Davulu çal.",
+        "p": "Davul, tehlikeli bölgeden geçerken ekibi kısa süreliğine hızlandırır."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Kule kurmak isteyenlere.",
+        "p": "Burada keşif ekibini kulelerin koruduğu yoldan geçirirsin."
+      },
+      {
+        "h": "Acele etmeden plan yapmak isteyenlere.",
+        "p": "Yol seçip ekibi gönderirken güneş batmaya devam eder."
+      }
+    ],
     "compare": {
       "oneline": "Sincapları baykuş kulelerinin ötesine gönder ve meşe palamutlarını gün batmadan eve taşı.",
       "style": "Ters kule savunması",
-      "length": "—",
-      "difficulty": "—",
+      "length": "İlk üç bölümün süre sınırları · 75, 85 ve 95 saniye",
+      "difficulty": "Yolu seç ve davulun zamanlamasını ayarla",
       "players": "Tek oyuncu",
       "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "—",
-      "languages": "—",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Daha sonra açıklanacak",
+      "languages": "Daha sonra açıklanacak",
       "status": "Resmî site hazırlanıyor"
     }
   },
@@ -720,18 +774,40 @@
     "platform": "iOS · Android",
     "pricing": "—",
     "tagline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
-    "pros": [],
-    "cons": [],
+    "pros": [
+      {
+        "h": "İki düğme, üç ray.",
+        "p": "Vagonu bir ray kaydırıp kayalardan kaçmak için sola veya sağa dokun."
+      },
+      {
+        "h": "Sandıkları zincirleme kır.",
+        "p": "Bir çarpma aynı sıradaki bitişik sandıkları kırabilir. Seriyi korumak için art arda gelen sıralarda sandık kır."
+      },
+      {
+        "h": "Hedef seç veya rekor peşine düş.",
+        "p": "Süreli sandık, seri ve kaçış görevlerini dene ya da hızlanan sonsuz modda puan topla."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Sıra tabanlı bulmaca arayanlara.",
+        "p": "Sıradaki rayı seçerken vagon ilerlemeye devam eder."
+      },
+      {
+        "h": "Sabit tempo isteyenlere.",
+        "p": "Kayaya çarpmak can götürür ve sonsuz mod gittikçe hızlanır."
+      }
+    ],
     "compare": {
       "oneline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
       "style": "Maden vagonu aksiyonu",
-      "length": "—",
-      "difficulty": "—",
+      "length": "45, 60 veya 75 saniyelik görevler ve sonsuz mod",
+      "difficulty": "Sandık serileri, kıl payı kaçış ve artan hız",
       "players": "Tek oyuncu",
       "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "—",
-      "languages": "—",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Daha sonra açıklanacak",
+      "languages": "Daha sonra açıklanacak",
       "status": "Resmî site hazırlanıyor"
     }
   },
@@ -739,19 +815,41 @@
     "status": "Resmî site hazırlanıyor",
     "platform": "iOS · Android",
     "pricing": "—",
-    "tagline": "Sürüklenen nilüfer yapraklarından atla, çiçekleri topla ve dalgalardan kaç.",
-    "pros": [],
-    "cons": [],
+    "tagline": "Nilüfer yaprakları ve lotus çiçekleri arasında çapraz sıçra. Art arda çiçeklere kon ve dalganın önünde kal.",
+    "pros": [
+      {
+        "h": "İki düğmeyle sıçra.",
+        "p": "Sol veya sağ düğmeye dokunup çaprazdaki nilüfer yaprağına veya lotus çiçeğine sıçra."
+      },
+      {
+        "h": "Sıradaki lotusu açtır.",
+        "p": "Bir çiçeğe konunca sonraki sıradaki yakın tomurcuklar açılır. Havadayken bir sonraki geçerli sıçramayı hazırlayabilirsin."
+      },
+      {
+        "h": "Hedefini seç.",
+        "p": "Süreli görevlerde mesafe katet, art arda çiçeklere kon veya taç yaprak topla. Sonsuz mod ne kadar ilerlediğini kaydeder."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Her sıçramadan sonra düşünmek isteyenlere.",
+        "p": "Kurbağayı izleyen dalga oyun ilerledikçe hızlanır."
+      },
+      {
+        "h": "Her kareye güvenle konmak isteyenlere.",
+        "p": "Suya, tahtanın dışına veya kapalı tomurcuğa sıçramak oyunu bitirir."
+      }
+    ],
     "compare": {
-      "oneline": "Sürüklenen nilüfer yapraklarından atla, çiçekleri topla ve dalgalardan kaç.",
+      "oneline": "Göleti çapraz sıçrayarak geç",
       "style": "Gölette sıçrama oyunu",
-      "length": "—",
-      "difficulty": "—",
+      "length": "35, 45 veya 60 saniyelik görevler ve sonsuz mod",
+      "difficulty": "Dalga hızlanırken çiçekleri birbirine bağla",
       "players": "Tek oyuncu",
       "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "—",
-      "languages": "—",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Daha sonra açıklanacak",
+      "languages": "Daha sonra açıklanacak",
       "status": "Resmî site hazırlanıyor"
     }
   }

@@ -200,6 +200,7 @@
     "p": "Die Partien sind kurz und leicht, gemacht für schnelle Runden."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Land erobern mit Papierflecken",
    "style": "Drei Modi: Ziehen, Setzen, Ausbreiten",
@@ -242,6 +243,7 @@
     "p": "Es ist ein Einzelspieler-Spiel."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Einen schwankenden Turm stapeln",
    "style": "Physik-Stacking, ein Tippen",
@@ -284,6 +286,7 @@
     "p": "Der Garten hat acht Arten von Pflanzen."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Ein Garten, der Tau sammelt",
    "style": "Idle-Garten",
@@ -326,6 +329,7 @@
     "p": "Es wird noch getestet, daher können sich Funktionen vor dem Release ändern."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Reihen abräumen auf einem 8x8-Brett",
    "style": "Blockpuzzle, drei Teile",
@@ -368,6 +372,7 @@
     "p": "Es wird noch getestet, daher können sich Funktionen vor dem Release ändern."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Murmeln in Glasflaschen sortieren",
    "style": "Sortierrätsel",
@@ -410,6 +415,7 @@
     "p": "Es ist noch in Entwicklung, daher können sich Funktionen vor dem Release ändern."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Make-up an einem Gesicht oder am eigenen Foto ausprobieren",
    "style": "Make-up, zwei Modi",
@@ -452,6 +458,7 @@
     "p": "Die iOS-Version wird über TestFlight getestet."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Drei Antworten bei einem Date",
    "style": "Geschichte und Entscheidungen",
@@ -494,6 +501,7 @@
     "p": "Jeder Ausflug beginnt mit dem Packen des Kofferraums."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Pack den Kofferraum. Übernachte auf dem Campingplatz.",
    "style": "Packpuzzle fürs Camping",
@@ -509,8 +517,8 @@
  },
  "mongsil": {
   "status": "iOS-Beta über TestFlight",
-  "platform": "iOS TestFlight jetzt, Android später",
-  "pricing": "In-App-Käufe. Keine Werbung.",
+  "platform": "iOS TestFlight · interner Android-Test",
+  "pricing": "Zum Start geplant · In-App-Käufe. Keine Werbung.",
   "tagline": "Füttere Mongsil, spiele mit ihm und bring es ins Bett. Das kleine Haustier schläft ein, wenn es Pflege braucht.",
   "pros": [
    {
@@ -536,23 +544,24 @@
     "p": "Mongsil ist ein Spiel für eine Person, die ein Haustier pflegt."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Ein kleines Haustier pflegen",
    "style": "Haustierpflege-Simulation",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Ein paar Minuten zwischendurch",
+   "difficulty": "Auf Hunger und Müdigkeit achten",
    "players": "Eine Person",
-   "platform": "iOS TestFlight jetzt, Android später",
+   "platform": "iOS TestFlight · interner Android-Test",
    "offline": "Grundpflege offline möglich",
-   "pricing": "In-App-Käufe. Keine Werbung.",
-   "languages": "—",
+   "pricing": "Zum Start geplant · In-App-Käufe. Keine Werbung.",
+   "languages": "12",
    "status": "iOS-Beta über TestFlight"
   }
  },
  "petalrampart": {
   "status": "TestFlight",
   "platform": "iPhone und iPad",
-  "pricing": "Der App Store zeigt den Preis in deiner Landeswährung an. Das Spiel enthält keine Werbung.",
+  "pricing": "Zum Start geplant · Grundgärten kostenlos, optionales Paket mit saisonalen Gärten",
   "tagline": "Von Feldmäusen bis Elefanten ziehen Tiere auf dem Feldweg zu deinem Garten. Stell Türme am Weg auf, verbinde gleiche Türme und beschütze jede Blume.",
   "pros": [
    {
@@ -581,13 +590,13 @@
   "compare": {
    "oneline": "Tower Defense im Garten",
    "style": "Drei Türme",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Ein Garten pro Runde",
+   "difficulty": "Türme passend zu den Tiergruppen platzieren und kombinieren",
    "players": "Solo",
    "platform": "iPhone und iPad",
-   "offline": "—",
-   "pricing": "Der App Store zeigt den Preis in deiner Landeswährung an. Das Spiel enthält keine Werbung.",
-   "languages": "12",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Zum Start geplant · Grundgärten kostenlos, optionales Paket mit saisonalen Gärten",
+   "languages": "2",
    "status": "TestFlight"
   }
  },
@@ -624,7 +633,7 @@
    "oneline": "Stempel zuordnen. Briefe verschicken.",
    "style": "Post sortieren",
    "length": "45 Sekunden pro Runde",
-   "difficulty": "Schnelle Entscheidungen",
+   "difficulty": "Gleiche Briefmarken bündeln, bevor die Schlange voll ist",
    "players": "Eine Person",
    "platform": "iOS (interner TestFlight) · Android",
    "offline": "Ja, in der App",
@@ -636,7 +645,7 @@
  "shoopa": {
   "status": "Demnächst",
   "platform": "iOS TestFlight und Android-Tests",
-  "pricing": "Kostenlos spielbar, keine Werbung. Ein optionaler In-App-Kauf ändert das Aussehen der Blöcke.",
+  "pricing": "Zum Start geplant · Kostenlos spielbar, keine Werbung. Ein optionaler In-App-Kauf ändert das Aussehen der Blöcke.",
   "tagline": "Tippe einen Pfeilblock an, sobald sein Weg frei ist. Finde die richtige Reihenfolge und räume das Brett Stück für Stück leer.",
   "pros": [
    {
@@ -662,16 +671,17 @@
     "p": "Es wird noch getestet, daher können sich Funktionen vor dem Release ändern."
    }
   ],
+  "journal_label": "Entwicklungstagebuch",
   "compare": {
    "oneline": "Puzzle mit Pfeilblöcken",
    "style": "Pfeil-Tipppuzzle",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Ein Spielfeld nach dem anderen",
+   "difficulty": "Ein Tipp auf einen blockierten Stein kostet ein Herz",
    "players": "Einzelspieler",
    "platform": "iOS TestFlight und Android-Tests",
-   "offline": "—",
-   "pricing": "Kostenlos spielbar, keine Werbung. Ein optionaler In-App-Kauf ändert das Aussehen der Blöcke.",
-   "languages": "—",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Zum Start geplant · Kostenlos spielbar, keine Werbung. Ein optionaler In-App-Kauf ändert das Aussehen der Blöcke.",
+   "languages": "12",
    "status": "Demnächst. TestFlight und Android-Tests"
   }
  },
@@ -680,18 +690,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Baue aus Zäunen und Vogelscheuchen ein Labyrinth, um deine Karotten zu schützen.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Baue deinen eigenen Weg.",
+    "p": "Tippe auf Felder, um Zäune und Vogelscheuchen aufzustellen. Die gestrichelte Linie zeigt den Weg der Gegner am Boden."
+   },
+   {
+    "h": "Bereite dich auf jede Welle vor.",
+    "p": "Ein längerer Weg gibt der Verteidigung mehr Zeit zum Angreifen. Zwischen den Wellen kannst du aufrüsten und den Kampf doppelt so schnell laufen lassen."
+   },
+   {
+    "h": "Rette die Möhren.",
+    "p": "Halte die Wellen auf. Die übrigen Möhren bestimmen, wie viele Sterne du bekommst."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn du sofort zur Action willst.",
+    "p": "Vor der nächsten Welle entscheidest du, was du wo baust."
+   },
+   {
+    "h": "Wenn du das Feld ganz absperren willst.",
+    "p": "Der Bodenweg muss offen bleiben, und Krähen können über das Labyrinth fliegen."
+   }
+  ],
   "compare": {
    "oneline": "Baue aus Zäunen und Vogelscheuchen ein Labyrinth, um deine Karotten zu schützen.",
    "style": "Tower-Defense mit Labyrinthbau",
-   "length": "—",
-   "difficulty": "—",
+   "length": "8 Wellen auf dem ersten Feld",
+   "difficulty": "Wege planen und zwischen den Wellen ausbauen",
    "players": "Einzelspieler",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Wird noch bekannt gegeben",
+   "languages": "Wird noch bekannt gegeben",
    "status": "Offizielle Website in Vorbereitung"
   }
  },
@@ -700,18 +732,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Schicke Eichhörnchen an den Eulentürmen vorbei, damit die Eicheln vor Sonnenuntergang zu Hause sind.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Schick die Expedition los.",
+    "p": "Gib Beeren aus, um Waldtiere an den Eulentürmen vorbeizuschicken. Bring vor Sonnenuntergang Eicheln ins Vorratshaus."
+   },
+   {
+    "h": "Wechsle den Weg.",
+    "p": "Tippe an einer Gabelung auf den Wegweiser, um das Team auf einen anderen Pfad zu schicken."
+   },
+   {
+    "h": "Schlag die Trommel.",
+    "p": "Die Trommel macht das Team kurz schneller, damit es einen gefährlichen Abschnitt durchqueren kann."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn du Türme bauen möchtest.",
+    "p": "Hier schickst du die Expedition durch den von Türmen bewachten Weg."
+   },
+   {
+    "h": "Wenn du in Ruhe planen willst.",
+    "p": "Die Sonne geht weiter unter, während du Wege auswählst und das Team losschickst."
+   }
+  ],
   "compare": {
    "oneline": "Schicke Eichhörnchen an den Eulentürmen vorbei, damit die Eicheln vor Sonnenuntergang zu Hause sind.",
    "style": "Umgekehrte Tower-Defense",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Zeitlimits der ersten drei Level · 75, 85 und 95 Sekunden",
+   "difficulty": "Wege wählen und die Trommel gezielt einsetzen",
    "players": "Einzelspieler",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Wird noch bekannt gegeben",
+   "languages": "Wird noch bekannt gegeben",
    "status": "Offizielle Website in Vorbereitung"
   }
  },
@@ -720,18 +774,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Wechsle zwischen drei Gleisen, zertrümmere Kisten in Serie und weiche Felsen aus, während der Wagen schneller wird.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Zwei Tasten, drei Gleise.",
+    "p": "Tippe links oder rechts, um den Wagen um ein Gleis zu versetzen und Felsen auszuweichen."
+   },
+   {
+    "h": "Zerbrich Kisten in Ketten.",
+    "p": "Benachbarte Kisten derselben Reihe können zusammen zerbrechen. Triff Kisten in aufeinanderfolgenden Reihen, um die Serie zu halten."
+   },
+   {
+    "h": "Wähle ein Ziel oder jag deinen Rekord.",
+    "p": "Spiel Zeitmissionen mit Kisten, Serien und Ausweichmanövern oder sammle Punkte, während der Endlosmodus schneller wird."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn du ein rundenbasiertes Rätsel suchst.",
+    "p": "Der Wagen fährt weiter, während du das nächste Gleis auswählst."
+   },
+   {
+    "h": "Wenn du gleichmäßiges Tempo magst.",
+    "p": "Ein Fels kostet ein Herz, und im Endlosmodus steigt das Tempo weiter."
+   }
+  ],
   "compare": {
    "oneline": "Wechsle zwischen drei Gleisen, zertrümmere Kisten in Serie und weiche Felsen aus, während der Wagen schneller wird.",
    "style": "Action im Grubenwagen",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Missionen mit 45, 60 oder 75 Sekunden und Endlosmodus",
+   "difficulty": "Kistenserien, knappes Ausweichen und steigendes Tempo",
    "players": "Einzelspieler",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Wird noch bekannt gegeben",
+   "languages": "Wird noch bekannt gegeben",
    "status": "Offizielle Website in Vorbereitung"
   }
  },
@@ -739,19 +815,41 @@
   "status": "Offizielle Website in Vorbereitung",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Spring über treibende Seerosenblätter, sammle Blüten und weiche Wellen aus.",
-  "pros": [],
-  "cons": [],
+  "tagline": "Spring diagonal über Seerosenblätter und Lotusblüten. Lande auf mehreren Blüten hintereinander und bleib der Welle voraus.",
+  "pros": [
+   {
+    "h": "Spring mit zwei Tasten.",
+    "p": "Tippe links oder rechts, um diagonal auf ein Seerosenblatt oder eine Lotusblüte zu springen."
+   },
+   {
+    "h": "Lass den nächsten Lotus blühen.",
+    "p": "Landest du auf einer Blüte, öffnen sich nahe Knospen in der nächsten Reihe. Den nächsten gültigen Sprung kannst du schon in der Luft vormerken."
+   },
+   {
+    "h": "Wähle ein Ziel.",
+    "p": "In Zeitmissionen zählen Strecke, Blütenserien oder gesammelte Blütenblätter. Im Endlosmodus zählt, wie weit du kommst."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn du nach jedem Sprung überlegen möchtest.",
+    "p": "Eine Welle verfolgt den Frosch und wird im Laufe des Spiels schneller."
+   },
+   {
+    "h": "Wenn du auf jedem Feld sicher landen möchtest.",
+    "p": "Wasser, der Spielfeldrand und geschlossene Knospen können den Lauf beenden."
+   }
+  ],
   "compare": {
-   "oneline": "Spring über treibende Seerosenblätter, sammle Blüten und weiche Wellen aus.",
+   "oneline": "Diagonale Sprünge über den Teich",
    "style": "Sprungspiel auf dem Teich",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Missionen mit 35, 45 oder 60 Sekunden und Endlosmodus",
+   "difficulty": "Blüten verbinden und der schneller werdenden Welle entkommen",
    "players": "Einzelspieler",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Wird noch bekannt gegeben",
+   "languages": "Wird noch bekannt gegeben",
    "status": "Offizielle Website in Vorbereitung"
   }
  }

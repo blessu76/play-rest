@@ -124,13 +124,15 @@ GAME_IDS = ("iltonggi", "inkisle", "patchland", "claimball", "sunmeld", "tottert
 # the "which one fits" lines (choose_N in i18n) belong to a game, not to a position in the list
 CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_3", "claimball": "choose_4", "patchland": "choose_5",
               "tottertop": "choose_6", "mossgarden": "choose_7", "duskblocks": "choose_8", "bottledmarbles": "choose_9",
-              "blushlab": "choose_10", "tentrunk": "choose_tentrunk", "shoopa": "choose_shoopa"}
+              "blushlab": "choose_10", "tentrunk": "choose_tentrunk", "mongsil": "choose_mongsil",
+              "petalrampart": "choose_petalrampart", "stampost": "choose_stampost", "shoopa": "choose_shoopa",
+              "strawmaze": "choose_strawmaze", "acornvoy": "choose_acornvoy", "railthump": "choose_railthump", "pongdang": "choose_pongdang"}
 # which games keep which principle (docs ch.2). Sunmeld has no public round length, so it is not listed under principle 1.
 # Tottertop (a round is about a minute) and Moss Garden (a short drop-in tending) keep principle 1; the two TestFlight games
 # (Dusk Blocks, Bottled Marbles) and Blushlab (in development) are not listed under 1/2/3 yet (unverified). Principle 4 (say
 # what's true, including what isn't) is kept by every game: every card says where its release stands.
-PRINCIPLE_GAMES = {1: ("iltonggi", "inkisle", "claimball", "patchland", "tottertop", "mossgarden"),
-                   2: ("iltonggi", "inkisle", "sunmeld", "claimball", "patchland", "tottertop", "mossgarden"),
+PRINCIPLE_GAMES = {1: ("iltonggi", "inkisle", "claimball", "patchland", "tottertop", "mossgarden", "stampost"),
+                   2: ("iltonggi", "inkisle", "sunmeld", "claimball", "patchland", "tottertop", "mossgarden", "shoopa"),
                    3: ("iltonggi", "inkisle", "sunmeld", "claimball"),
                    4: GAME_IDS,
                    5: ("iltonggi", "inkisle", "sunmeld", "claimball")}
@@ -154,12 +156,12 @@ KEYS = (
     "games_h games_lead g_likes g_nots g_visit g_terms g_blog g_status g_prerelease g_live "
     "compare_h compare_lead compare_note compare_game row_oneline row_style row_length row_difficulty row_players "
     "row_platform row_offline row_pricing row_languages row_status "
-    "choose_h choose_lead choose_1 choose_2 choose_3 choose_4 choose_5 choose_6 choose_7 choose_8 choose_9 choose_10 choose_tentrunk choose_shoopa choose_go "
+    "choose_h choose_lead choose_go "
     "made_h made_lead made_now made_feed made_read ipe_h ipe_p ipe_studio ipe_music ipe_contact "
     "footer_line footer_code footer_tm footer_site footer_about footer_terms nf_h nf_p "
-    "journal_h journal_lead journal_all journal_empty journal_desc journal_rss journal_back journal_feed_title"
-).split()
-MT_KEYS = ("ai_note", "ai_original", "journal_en", "en_mark")  # required in the AI-translated languages; en.json holds the English source
+    "journal_h journal_lead journal_all journal_empty journal_desc journal_rss journal_back journal_feed_title en_mark"
+).split() + list(CHOOSE_KEY.values())
+MT_KEYS = ("ai_note", "ai_original", "journal_en")  # required in the AI-translated languages; en.json holds the English source
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # link targets that may become an href: http(s), a site path (not protocol-relative), a fragment, mailto
 HREF_OK = re.compile(r"^(?:https?://[^\s/]|/(?![/\\])|#|mailto:[^\s])", re.I)
@@ -538,19 +540,27 @@ def load_games(root):
         for key in ("privacy", "terms"):
             if g.get(key) is not None:
                 _bilingual(g[key], "%s %s" % (tag, key), errs)
-        j = g.get("journal") or {}  # optional: a game with no journal yet (journal null) gets no journal link and no "making of" row
+        j = g.get("journal") or {}
+        journal_urls = []
         if g.get("journal") is not None:
-            for k in ("label", "url", "feed"):
+            for k in ("label", "url"):
                 _bilingual(j.get(k), "%s journal.%s" % (tag, k), errs)
+            if isinstance(j.get("url"), dict):
+                journal_urls.extend(j["url"].values())
+            if "feed" in j:
+                feed = j["feed"]
+                if not isinstance(feed, dict) or not feed.get(SOURCE_LANG):
+                    errs.append("%s: journal.feed needs an English fallback when present" % tag)
+                else:
+                    journal_urls.extend(feed.values())
         c = g.get("compare") or {}
         for row in COMPARE_ROWS:
             _bilingual(c.get(row), "%s compare.%s" % (tag, row), errs)
         if not g.get("platforms") or not g.get("genre"):
             errs.append("%s: platforms and genre are needed for JSON-LD" % tag)
-        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("privacy", "terms") if g.get(k) for x in g[k].values()] + \
-               [x for k in ("url", "feed") for x in (j.get(k) or {}).values()]
+        urls = [site_url if isinstance(site_url, str) else ""] + [x for k in ("privacy", "terms") if g.get(k) for x in g[k].values()] + journal_urls
         for u in urls:
-            if not str(u).startswith("https://%s.ipe.rest" % g.get("id")):
+            if not re.fullmatch(site_host, str(u)):
                 errs.append("%s: link %s is not on the game's own site" % (tag, u))
     return raw, errs
 
@@ -616,10 +626,10 @@ EN_LINK = ' hreflang="%s"' % SOURCE_LANG  # an <a> whose target is the English p
 
 def loc_link(ctx, links, lang):
     """(href, attrs, mark) of a game link: the language's own page, else the English one -- which is then said openly: hreflang="en"
-    and, in the AI-translated languages, the same "(in English)" mark the portal's own journal link carries (en_mark)"""
+    and a localized "(in English)" mark (en_mark)"""
     if links.get(SRC_OF.get(lang, lang)):
         return links[SRC_OF.get(lang, lang)], "", ""
-    mark = ctx.t(lang, "en_mark") if lang in MT_LANGS else ""
+    mark = ctx.t(lang, "en_mark")
     return links[SOURCE_LANG], EN_LINK, (mark if mark.startswith("（") else " " + mark) if mark else ""
 
 
@@ -815,7 +825,7 @@ def game_card(ctx, lang, g):
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
     live = site["live"]
     status = t("g_live") if live else g["status"][lang]
-    pre = "" if live or not details or g["status"]["en"] == "Coming soon" else '<span class="badge pre">%s</span> ' % esc(t("g_prerelease"))
+    pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span> ' % esc(t("g_prerelease"))
     return ('<article class="game" id="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
             '<div><h3>%s</h3>%s<p class="meta"><span class="badge">%s</span> %s<span class="plat">%s</span></p></div></header>'
             '<p class="tagline">%s</p>%s%s%s</article>') % (
@@ -875,14 +885,20 @@ def build_home(ctx, lang):
     choose = ('<section class="sec tint" id="choose"><div class="wrap"><h2><span class="sn mono">04</span>%s</h2><p class="lead">%s</p><ul class="choose">%s</ul></div></section>') % (
         esc(t("choose_h")), esc(t("choose_lead")), choose_items)
     made_items = ""
-    for g in [x for x in ctx.games if x.get("journal")]:
-        jh, ja_, jm = loc_link(ctx, g["journal"]["url"], lang)
-        fh, fa, fm = loc_link(ctx, g["journal"]["feed"], lang)
+    for g in ctx.games:
+        j = g.get("journal")
+        if not j:
+            continue
+        jh, ja_, jm = loc_link(ctx, j["url"], lang)
+        feed_link = ""
+        if j.get("feed"):
+            fh, fa, fm = loc_link(ctx, j["feed"], lang)
+            feed_link = ' <a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(fh), fa, esc(t("made_feed") + fm))
         made_items += (
             '<li style="--a:%s;--a2:%s"><div><h3>%s</h3><p class="meta"><span class="badge">%s</span></p></div><p class="links">'
-            '<a class="textlink" href="%s" rel="noopener"%s>%s</a> <a class="textlink" href="%s" rel="noopener"%s>%s</a></p></li>') % (
+            '<a class="textlink" href="%s" rel="noopener"%s>%s</a>%s</p></li>') % (
             g["accent"][0], g["accent"][1], esc(g["name"][lang]), esc(t("made_now")), esc(jh), ja_,
-            esc(g["journal"]["label"][lang] + ": " + t("made_read") + jm), esc(fh), fa, esc(t("made_feed") + fm))
+            esc(j["label"][lang] + ": " + t("made_read") + jm), feed_link)
     made = ('<section class="sec" id="made"><div class="wrap"><h2><span class="sn mono">05</span>%s</h2><p class="lead">%s</p><ul class="made">%s</ul></div></section>') % (
         esc(t("made_h")), esc(t("made_lead")), made_items)
     # recent posts only where the journal is written in this language (en/ko): an English card list inside a page that says

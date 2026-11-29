@@ -42,7 +42,7 @@
   "g_status": "狀態",
   "g_prerelease": "即將推出",
   "compare_h": "並排比較",
-  "compare_lead": "資料來自各遊戲的官方網站與目前的規劃,推出前內容可能會有變動。橫線表示網站上沒有說明。",
+  "compare_lead": "比較依據為官方網站、已驗證的遊戲版本與目前規劃。細節可能在推出前調整。橫線或「稍後公布」表示該項目仍待確認。",
   "compare_note": "各款遊戲的遊玩人數請見比較表。",
   "compare_game": "遊戲",
   "row_oneline": "一句話介紹",
@@ -65,8 +65,8 @@
   "choose_go": "看看這款遊戲",
   "made_h": "製作過程",
   "made_lead": "從開發日誌了解這些遊戲的製作過程。",
-  "made_now": "尚未推出",
-  "made_feed": "RSS",
+  "made_now": "開發日誌",
+  "made_feed": "訂閱",
   "made_read": "閱讀製作幕後",
   "ipe_h": "關於 ipe()",
   "ipe_p": "ipe() 是一間小型的 AI 原生工作室,為忙碌的心靈打造安靜的作品。名稱是 idle process 的縮寫,工作室也會公開說明在哪些地方使用了 AI。這個入口網站把工作室的遊戲集中在同一處。工作室的另一項產品,是閒適、平靜的 lo-fi 音樂。",
@@ -100,5 +100,12 @@
   "choose_9": "把彩色彈珠分進玻璃瓶的安靜分類謎題",
   "choose_10": "在臉上或自己的照片上試妝的化妝遊戲",
   "choose_tentrunk": "露營行李收納益智遊戲",
-  "choose_shoopa": "找出順序、清空棋盤的箭頭謎題"
+  "choose_shoopa": "適合想找出先移走哪個箭頭、接著能打通哪條路的人",
+  "choose_mongsil": "適合想趁休息時餵餵寵物、陪牠玩一下的人",
+  "choose_petalrampart": "適合喜歡琢磨塔該放哪裡、何時合併的人",
+  "choose_stampost": "適合想在 45 秒內靠整批寄信拚高分的人",
+  "choose_strawmaze": "適合想親手規劃彎曲路線，看看能守住幾根紅蘿蔔的人",
+  "choose_acornvoy": "適合喜歡指揮隊員穿過防線，並選擇何時加速的人",
+  "choose_railthump": "適合喜歡快速換軌，連撞木箱又擦身閃過岩石的人",
+  "choose_pongdang": "適合想抓準時機斜跳、連續踩上蓮花的人"
 }

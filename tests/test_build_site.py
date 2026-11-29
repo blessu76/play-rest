@@ -130,20 +130,22 @@ class Built(unittest.TestCase):
             for store in ("apps.apple.com", "play.google.com", "itunes.apple.com", "testflight.apple.com"):
                 self.assertNotIn(store, h.lower())
 
-    def test_patchland_has_terms_but_no_journal_yet(self):
+    def test_patchland_has_terms_and_a_journal_without_a_feed(self):
         g = {x["id"]: x for x in self.ctx.games}["patchland"]
         self.assertEqual(g["terms"], {"en": "https://patchland.ipe.rest/terms/", "ko": "https://patchland.ipe.rest/ko/terms/"})
-        self.assertIsNone(g["journal"])
-        for l in bs.LANGS:
-            h = self.read(("" if l == "en" else l + "/") + "index.html")
+        self.assertNotIn("feed", g["journal"])
+        for lang in bs.LANGS:
+            prefix = "" if lang == "en" else lang + "/"
+            h = self.read(prefix + "index.html")
             card = h.split('id="patchland"')[1].split("</article>")[0]
-            self.assertIn('href="https://patchland.ipe.rest"', card, l)
-            terms = "https://patchland.ipe.rest/%sterms/" % ("ko/" if l == "ko" else "")
-            self.assertIn('href="%s"' % terms, card, l)
-            rest = card.replace('href="https://patchland.ipe.rest"', "").replace('href="%s"' % terms, "")
-            self.assertNotIn("patchland.ipe.rest/", rest, l)  # the terms link only, no journal link
-            self.assertNotIn("patchland.ipe.rest/", h.split('id="made"')[1].split("</section>")[0], l)  # no making-of row
-            self.assertIn('<h3>Patchland</h3>', h, l)
+            self.assertIn('href="https://patchland.ipe.rest"', card, lang)
+            terms = "https://patchland.ipe.rest/%sterms/" % ("ko/" if lang == "ko" else "")
+            self.assertIn('href="%s"' % terms, card, lang)
+            journal = 'href="https://patchland.ipe.rest/%sjournal/"' % prefix
+            self.assertIn(journal, card, lang)
+            made = h.split('id="made"')[1].split("</section>")[0]
+            self.assertIn(journal, made, lang)
+            self.assertNotIn("https://patchland.ipe.rest/%sjournal/feed.xml" % prefix, made, lang)
 
     def test_todaydate_card_links_to_localized_policies(self):
         for lang in bs.LANGS:
@@ -246,7 +248,7 @@ class Built(unittest.TestCase):
                 for field in ("status", "platform", "pricing", "tagline"):
                     self.assertTrue(g[field][lang].strip(), (gid, lang, field))
                 for key, want in (("pros", 3), ("cons", 2)):
-                    self.assertEqual(len(g[key]), 0 if gid in NOT_LIVE else want, (gid, key))
+                    self.assertEqual(len(g[key]), want, (gid, key))
                     for i, it in enumerate(g[key]):
                         for k in ("h", "p"):
                             self.assertTrue(it[k][lang].strip(), (gid, lang, key, i, k))

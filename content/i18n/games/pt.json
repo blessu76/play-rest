@@ -200,6 +200,7 @@
     "p": "As partidas são curtas e leves, feitas para momentos rápidos."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Conquistar terra com retalhos de papel",
    "style": "Três modos: Traçar, Colocar, Espalhar",
@@ -242,6 +243,7 @@
     "p": "É um jogo solo."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Empilhar uma torre que balança",
    "style": "Empilhamento físico, um toque",
@@ -284,6 +286,7 @@
     "p": "O jardim tem oito tipos de plantas."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Um jardim que colhe orvalho",
    "style": "Jardim idle",
@@ -326,6 +329,7 @@
     "p": "Ainda está em testes, então os recursos podem mudar antes do lançamento."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Limpar linhas em um tabuleiro 8x8",
    "style": "Quebra-cabeça de blocos, três peças",
@@ -368,6 +372,7 @@
     "p": "Ainda está em testes, então os recursos podem mudar antes do lançamento."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Separar bolinhas de gude em garrafas de vidro",
    "style": "Quebra-cabeça de separar",
@@ -410,6 +415,7 @@
     "p": "Ainda está em desenvolvimento, então os recursos podem mudar antes do lançamento."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Testar maquiagem em um rosto ou na sua própria foto",
    "style": "Maquiagem, dois modos",
@@ -452,6 +458,7 @@
     "p": "A versão para iOS está em testes no TestFlight."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Três respostas em um encontro",
    "style": "História e escolhas",
@@ -494,6 +501,7 @@
     "p": "Cada viagem começa ao arrumar o porta-malas."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Encha o porta-malas. Passe a noite no acampamento.",
    "style": "Quebra-cabeça de bagagem para acampar",
@@ -509,8 +517,8 @@
  },
  "mongsil": {
   "status": "Beta para iOS no TestFlight",
-  "platform": "iOS TestFlight agora, Android depois",
-  "pricing": "Compras no app. Sem anúncios.",
+  "platform": "iOS TestFlight · testes internos no Android",
+  "pricing": "Plano de lançamento · Compras no app. Sem anúncios.",
   "tagline": "Alimente Mongsil, brinque com ele e coloque-o para dormir. O bichinho adormece quando precisa de cuidados.",
   "pros": [
    {
@@ -536,23 +544,24 @@
     "p": "Mongsil é um jogo de cuidar de um bichinho para uma só pessoa."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Cuidar de um bichinho",
    "style": "Simulação de cuidados com um bichinho",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Alguns minutos de cada vez",
+   "difficulty": "Observe quando Mongsil está com fome ou cansado",
    "players": "Uma pessoa",
-   "platform": "iOS TestFlight agora, Android depois",
+   "platform": "iOS TestFlight · testes internos no Android",
    "offline": "Cuidados básicos offline",
-   "pricing": "Compras no app. Sem anúncios.",
-   "languages": "—",
+   "pricing": "Plano de lançamento · Compras no app. Sem anúncios.",
+   "languages": "12",
    "status": "Beta para iOS no TestFlight"
   }
  },
  "petalrampart": {
   "status": "TestFlight",
   "platform": "iPhone e iPad",
-  "pricing": "A App Store mostra o preço na sua moeda local. O jogo não tem anúncios.",
+  "pricing": "Plano de lançamento · Jardins básicos gratuitos, pacote extra de jardins sazonais opcional",
   "tagline": "De ratos do campo a elefantes, os animais avançam pela trilha de terra até o jardim. Coloque torres ao lado do caminho, junte as iguais e proteja cada flor.",
   "pros": [
    {
@@ -581,13 +590,13 @@
   "compare": {
    "oneline": "Defesa de torres no jardim",
    "style": "Três torres",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Um jardim por rodada",
+   "difficulty": "Posicione e combine torres de acordo com os animais",
    "players": "Solo",
    "platform": "iPhone e iPad",
-   "offline": "—",
-   "pricing": "A App Store mostra o preço na sua moeda local. O jogo não tem anúncios.",
-   "languages": "12",
+   "offline": "A anunciar",
+   "pricing": "Plano de lançamento · Jardins básicos gratuitos, pacote extra de jardins sazonais opcional",
+   "languages": "2",
    "status": "TestFlight"
   }
  },
@@ -624,7 +633,7 @@
    "oneline": "Combine carimbos e envie cartas.",
    "style": "Triagem de cartas",
    "length": "Rodadas de 45 segundos",
-   "difficulty": "Decisões rápidas",
+   "difficulty": "Envie lotes com o mesmo selo antes de a fila lotar",
    "players": "Um jogador",
    "platform": "iOS (TestFlight interno) · Android",
    "offline": "Sim, no app",
@@ -636,7 +645,7 @@
  "shoopa": {
   "status": "Em breve",
   "platform": "iOS TestFlight e testes no Android",
-  "pricing": "Grátis, sem anúncios. Uma compra opcional no aplicativo muda o visual dos blocos.",
+  "pricing": "Plano de lançamento · Grátis, sem anúncios. Uma compra opcional no aplicativo muda o visual dos blocos.",
   "tagline": "Toque no bloco quando o caminho da seta estiver livre. Descubra a ordem certa e esvazie o tabuleiro, um bloco de cada vez.",
   "pros": [
    {
@@ -662,16 +671,17 @@
     "p": "Ainda está em testes, então os recursos podem mudar antes do lançamento."
    }
   ],
+  "journal_label": "Diário de desenvolvimento",
   "compare": {
    "oneline": "Quebra-cabeça de blocos com setas",
    "style": "Quebra-cabeça de setas",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Um tabuleiro por vez",
+   "difficulty": "Tocar em um bloco sem saída custa um coração",
    "players": "Um jogador",
    "platform": "iOS TestFlight e testes no Android",
-   "offline": "—",
-   "pricing": "Grátis, sem anúncios. Uma compra opcional no aplicativo muda o visual dos blocos.",
-   "languages": "—",
+   "offline": "A anunciar",
+   "pricing": "Plano de lançamento · Grátis, sem anúncios. Uma compra opcional no aplicativo muda o visual dos blocos.",
+   "languages": "12",
    "status": "Em breve. TestFlight e testes no Android"
   }
  },
@@ -680,18 +690,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Monte um labirinto de cercas e espantalhos para proteger suas cenouras.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Trace o caminho.",
+    "p": "Toque nos quadrados do campo para pôr cercas e espantalhos. A linha pontilhada mostra a rota dos inimigos terrestres."
+   },
+   {
+    "h": "Prepare-se para cada onda.",
+    "p": "Um trajeto mais longo dá mais tempo para as defesas atacarem. Melhore as defesas entre ondas ou jogue a batalha em velocidade dobrada."
+   },
+   {
+    "h": "Proteja as cenouras.",
+    "p": "Resista às ondas. A quantidade de cenouras que sobra determina as estrelas."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Se você quer ação imediata.",
+    "p": "Antes de chamar a próxima onda, você passa um tempo decidindo o que construir e onde."
+   },
+   {
+    "h": "Se você quer fechar toda a passagem.",
+    "p": "O caminho por terra precisa ficar aberto e os corvos podem voar sobre o labirinto."
+   }
+  ],
   "compare": {
    "oneline": "Monte um labirinto de cercas e espantalhos para proteger suas cenouras.",
    "style": "Defesa de torres com labirintos",
-   "length": "—",
-   "difficulty": "—",
+   "length": "8 ondas no primeiro campo",
+   "difficulty": "Trace caminhos e melhore as defesas entre ondas",
    "players": "Um jogador",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "A anunciar",
+   "pricing": "A anunciar",
+   "languages": "A anunciar",
    "status": "Site em preparação"
   }
  },
@@ -700,18 +732,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Envie esquilos pelas torres das corujas e leve as bolotas para casa antes do pôr do sol.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Envie a expedição.",
+    "p": "Use frutinhas para enviar os exploradores pelas torres das corujas. Traga as bolotas ao celeiro antes do pôr do sol."
+   },
+   {
+    "h": "Mude de caminho.",
+    "p": "Toque na placa da bifurcação para enviar a equipe por outra trilha."
+   },
+   {
+    "h": "Toque o tambor.",
+    "p": "O tambor acelera a equipe por um instante e ajuda a atravessar um trecho perigoso."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Se você quer construir torres.",
+    "p": "Aqui você guia a expedição pela trilha vigiada pelas torres."
+   },
+   {
+    "h": "Se você prefere planejar sem pressa.",
+    "p": "O sol continua se pondo enquanto você escolhe caminhos e envia a equipe."
+   }
+  ],
   "compare": {
    "oneline": "Envie esquilos pelas torres das corujas e leve as bolotas para casa antes do pôr do sol.",
    "style": "Defesa de torres invertida",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Limites das três primeiras fases · 75, 85 e 95 segundos",
+   "difficulty": "Escolha o caminho e a hora de tocar o tambor",
    "players": "Um jogador",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "A anunciar",
+   "pricing": "A anunciar",
+   "languages": "A anunciar",
    "status": "Site em preparação"
   }
  },
@@ -720,18 +774,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Troque entre três trilhos, quebre caixas em sequência e desvie de pedras enquanto o carrinho acelera.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Dois botões, três trilhos.",
+    "p": "Toque à esquerda ou à direita para mover o carrinho um trilho e desviar das pedras."
+   },
+   {
+    "h": "Quebre caixas em cadeia.",
+    "p": "Uma batida pode quebrar caixas vizinhas da mesma fileira. Quebre caixas em fileiras seguidas para manter a sequência."
+   },
+   {
+    "h": "Escolha uma meta ou busque um recorde.",
+    "p": "Tente missões cronometradas de caixas, sequências ou desvios, ou marque pontos enquanto o modo sem fim acelera."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Se você procura um quebra-cabeça por turnos.",
+    "p": "O carrinho continua andando enquanto você escolhe o próximo trilho."
+   },
+   {
+    "h": "Se você prefere um ritmo constante.",
+    "p": "Bater em pedras custa corações, e o modo sem fim fica cada vez mais rápido."
+   }
+  ],
   "compare": {
    "oneline": "Troque entre três trilhos, quebre caixas em sequência e desvie de pedras enquanto o carrinho acelera.",
    "style": "Ação no carrinho de mina",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Missões de 45, 60 ou 75 segundos e modo sem fim",
+   "difficulty": "Sequências de caixas, desvios por pouco e aceleração",
    "players": "Um jogador",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "A anunciar",
+   "pricing": "A anunciar",
+   "languages": "A anunciar",
    "status": "Site em preparação"
   }
  },
@@ -739,19 +815,41 @@
   "status": "Site em preparação",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Salte pelas folhas flutuantes, recolha flores e desvie das ondas.",
-  "pros": [],
-  "cons": [],
+  "tagline": "Pule na diagonal sobre folhas e flores de lótus. Encadeie flores e fique à frente da onda.",
+  "pros": [
+   {
+    "h": "Pule com dois botões.",
+    "p": "Toque à esquerda ou à direita para pular na diagonal sobre uma folha ou flor de lótus."
+   },
+   {
+    "h": "Faça a próxima flor desabrochar.",
+    "p": "Pousar em uma flor abre os botões próximos na fileira seguinte. Você pode preparar o próximo pulo válido ainda no ar."
+   },
+   {
+    "h": "Escolha sua meta.",
+    "p": "As missões cronometradas desafiam você a avançar, encadear flores ou juntar pétalas. O modo sem fim registra a distância."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Se você quer pensar a cada pulo.",
+    "p": "Uma onda segue o sapo e fica mais rápida durante a partida."
+   },
+   {
+    "h": "Se você quer pousar em qualquer casa.",
+    "p": "Pular na água, para fora do tabuleiro ou sobre um botão fechado encerra a partida."
+   }
+  ],
   "compare": {
-   "oneline": "Salte pelas folhas flutuantes, recolha flores e desvie das ondas.",
+   "oneline": "Pulos diagonais pelo lago",
    "style": "Saltos na lagoa",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Missões de 35, 45 ou 60 segundos e modo sem fim",
+   "difficulty": "Encadeie flores enquanto a onda acelera",
    "players": "Um jogador",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "A anunciar",
+   "pricing": "A anunciar",
+   "languages": "A anunciar",
    "status": "Site em preparação"
   }
  }

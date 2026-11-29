@@ -43,7 +43,7 @@
  "g_prerelease": "Coming soon",
  "g_live": "Coming soon",
  "compare_h": "Side by side",
- "compare_lead": "From each game's official site and current plans. Details may change before launch. A dash means the site does not say.",
+ "compare_lead": "Based on official sites, verified builds and current plans. Details may change before launch. A dash or a pending notice marks a detail awaiting confirmation.",
  "compare_note": "See the player row for each game’s play mode.",
  "compare_game": "Game",
  "row_oneline": "In a few words",
@@ -67,7 +67,7 @@
  "made_h": "How it is made",
  "made_lead": "Read the development journals for a look at how these games are made.",
  "made_now": "Making-of",
- "made_feed": "RSS",
+ "made_feed": "Subscribe",
  "made_read": "Read the making-of",
  "ipe_h": "About ipe()",
  "ipe_p": "ipe() is a small AI-native studio that builds quiet things for busy minds. The name is short for idle process, and the studio says openly where it uses AI. This portal collects its games in one place. The studio's other product is idle, calm lo-fi music.",
@@ -100,5 +100,12 @@
  "choose_9": "A calm sorting puzzle, one marble at a time",
  "choose_10": "A makeup game, on a face or on your own photo",
  "choose_tentrunk": "Camping Pack Puzzle",
- "choose_shoopa": "An arrow puzzle: find the order, clear the board"
+ "choose_shoopa": "For working out which arrow to free first and which path it opens",
+ "choose_mongsil": "For a quiet break with a pet to feed, play with and put to bed",
+ "choose_petalrampart": "For planning where to put a tower and when to merge it",
+ "choose_stampost": "For a 45-second score chase that rewards sending matching stamps together",
+ "choose_strawmaze": "For building a winding path and seeing how many carrots it saves",
+ "choose_acornvoy": "For sending a crew through defenses and deciding when to speed it up",
+ "choose_railthump": "For quick lane changes between crate chains and near misses",
+ "choose_pongdang": "For timing diagonal hops and keeping a run of lotus flowers going"
 }

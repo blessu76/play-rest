@@ -200,6 +200,7 @@
     "p": "Mỗi ván ngắn và nhẹ nhàng, dành cho những lúc chơi nhanh."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Chiếm đất bằng những mảnh giấy màu",
    "style": "Ba chế độ: Vạch, Đặt, Lan",
@@ -242,6 +243,7 @@
     "p": "Đây là trò chơi một mình."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Xây tháp lắc lư",
    "style": "Xếp chồng vật lý, một lần chạm",
@@ -284,6 +286,7 @@
     "p": "Khu vườn có tám loại cây."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Khu vườn thu giọt sương",
    "style": "Vườn rảnh rỗi",
@@ -326,6 +329,7 @@
     "p": "Nó vẫn đang trong giai đoạn thử nghiệm, nên các tính năng có thể thay đổi trước khi phát hành."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Xóa hàng trên bàn 8x8",
    "style": "Xếp khối, ba khối",
@@ -368,6 +372,7 @@
     "p": "Nó vẫn đang trong giai đoạn thử nghiệm, nên các tính năng có thể thay đổi trước khi phát hành."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Phân loại bi vào chai thủy tinh",
    "style": "Trò phân loại",
@@ -410,6 +415,7 @@
     "p": "Nó vẫn đang được phát triển, nên các tính năng có thể thay đổi trước khi phát hành."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Thử trang điểm trên khuôn mặt hoặc ảnh của chính bạn",
    "style": "Trang điểm, hai chế độ",
@@ -452,6 +458,7 @@
     "p": "Phiên bản iOS đang được thử nghiệm qua TestFlight."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Ba cách trả lời trong buổi hẹn",
    "style": "Câu chuyện và lựa chọn",
@@ -494,6 +501,7 @@
     "p": "Mỗi chuyến đi bắt đầu bằng việc xếp đồ vào cốp xe."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Xếp đồ vào cốp. Ở lại trại một đêm.",
    "style": "Trò giải đố xếp đồ đi cắm trại",
@@ -509,8 +517,8 @@
  },
  "mongsil": {
   "status": "Bản beta iOS trên TestFlight",
-  "platform": "iOS TestFlight đã có, Android sau",
-  "pricing": "Có giao dịch mua trong ứng dụng. Không quảng cáo.",
+  "platform": "iOS TestFlight · thử nghiệm nội bộ trên Android",
+  "pricing": "Kế hoạch khi ra mắt · Có giao dịch mua trong ứng dụng. Không quảng cáo.",
   "tagline": "Cho Mongsil ăn, chơi cùng và dỗ bé ngủ. Bé sẽ ngủ thiếp đi khi cần được chăm sóc.",
   "pros": [
    {
@@ -536,23 +544,24 @@
     "p": "Mongsil là trò chơi chăm sóc thú cưng dành cho một người."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Chăm sóc một bé thú cưng",
    "style": "Mô phỏng chăm sóc thú cưng",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Mỗi lần vài phút",
+   "difficulty": "Để ý khi Mongsil đói hoặc mệt",
    "players": "Một người",
-   "platform": "iOS TestFlight đã có, Android sau",
+   "platform": "iOS TestFlight · thử nghiệm nội bộ trên Android",
    "offline": "Chăm sóc cơ bản khi không có mạng",
-   "pricing": "Có giao dịch mua trong ứng dụng. Không quảng cáo.",
-   "languages": "—",
+   "pricing": "Kế hoạch khi ra mắt · Có giao dịch mua trong ứng dụng. Không quảng cáo.",
+   "languages": "12",
    "status": "Bản beta iOS trên TestFlight"
   }
  },
  "petalrampart": {
   "status": "TestFlight",
   "platform": "iPhone và iPad",
-  "pricing": "App Store hiển thị giá bằng tiền địa phương. Trò chơi không có quảng cáo.",
+  "pricing": "Kế hoạch khi ra mắt · Vườn cơ bản miễn phí, có gói vườn theo mùa tùy chọn",
   "tagline": "Từ chuột đồng đến voi, các loài thú men theo đường đất về phía khu vườn. Hãy đặt tháp ven đường, gộp các tháp giống nhau và bảo vệ từng bông hoa.",
   "pros": [
    {
@@ -581,13 +590,13 @@
   "compare": {
    "oneline": "Trò chơi thủ tháp trong vườn",
    "style": "Ba loại tháp",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Mỗi lượt bảo vệ một khu vườn",
+   "difficulty": "Đặt và ghép tháp tùy theo đàn thú",
    "players": "Một người",
    "platform": "iPhone và iPad",
-   "offline": "—",
-   "pricing": "App Store hiển thị giá bằng tiền địa phương. Trò chơi không có quảng cáo.",
-   "languages": "12",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Kế hoạch khi ra mắt · Vườn cơ bản miễn phí, có gói vườn theo mùa tùy chọn",
+   "languages": "2",
    "status": "TestFlight"
   }
  },
@@ -624,7 +633,7 @@
    "oneline": "Ghép đúng dấu, gửi thư ngay.",
    "style": "Phân loại thư",
    "length": "45 giây mỗi lượt",
-   "difficulty": "Quyết định nhanh",
+   "difficulty": "Gửi thư cùng dấu theo lô trước khi hàng chờ đầy",
    "players": "Một người chơi",
    "platform": "iOS (TestFlight nội bộ) · Android",
    "offline": "Có, trên ứng dụng",
@@ -636,7 +645,7 @@
  "shoopa": {
   "status": "Sắp ra mắt",
   "platform": "iOS TestFlight và đang thử nghiệm trên Android",
-  "pricing": "Chơi miễn phí, không quảng cáo. Có một gói mua tùy chọn trong ứng dụng để đổi giao diện khối.",
+  "pricing": "Kế hoạch khi ra mắt · Chơi miễn phí, không quảng cáo. Có một gói mua tùy chọn trong ứng dụng để đổi giao diện khối.",
   "tagline": "Chạm vào khối khi đường theo hướng mũi tên đã thông. Tìm đúng thứ tự để dọn sạch bàn, từng khối một.",
   "pros": [
    {
@@ -662,16 +671,17 @@
     "p": "Nó vẫn đang trong giai đoạn thử nghiệm, nên các tính năng có thể thay đổi trước khi phát hành."
    }
   ],
+  "journal_label": "Nhật ký phát triển",
   "compare": {
    "oneline": "Giải đố gỡ khối mũi tên",
    "style": "Giải đố chạm mũi tên",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Mỗi lần một bàn",
+   "difficulty": "Chạm vào khối bị chặn sẽ mất một tim",
    "players": "Một người chơi",
    "platform": "iOS TestFlight và đang thử nghiệm trên Android",
-   "offline": "—",
-   "pricing": "Chơi miễn phí, không quảng cáo. Có một gói mua tùy chọn trong ứng dụng để đổi giao diện khối.",
-   "languages": "—",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Kế hoạch khi ra mắt · Chơi miễn phí, không quảng cáo. Có một gói mua tùy chọn trong ứng dụng để đổi giao diện khối.",
+   "languages": "12",
    "status": "Sắp ra mắt. TestFlight và đang thử nghiệm trên Android"
   }
  },
@@ -680,18 +690,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Dùng hàng rào và bù nhìn để tạo mê cung bảo vệ cà rốt.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Tự tạo lối đi.",
+    "p": "Chạm vào ô trên đồng để đặt hàng rào và bù nhìn. Đường nét đứt cho thấy lối đi của kẻ địch trên mặt đất."
+   },
+   {
+    "h": "Chuẩn bị cho từng đợt.",
+    "p": "Đường dài giúp công trình phòng thủ có thêm thời gian tấn công. Bạn có thể nâng cấp giữa các đợt hoặc tăng tốc trận đánh gấp đôi."
+   },
+   {
+    "h": "Bảo vệ cà rốt.",
+    "p": "Chống đỡ các đợt tấn công. Số cà rốt còn lại quyết định số sao bạn nhận được."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn muốn hành động ngay.",
+    "p": "Trước khi gọi đợt tiếp theo, bạn cần chọn xây gì và đặt ở đâu."
+   },
+   {
+    "h": "Nếu bạn muốn chặn kín cánh đồng.",
+    "p": "Lối đi dưới đất phải thông, còn quạ có thể bay qua mê cung."
+   }
+  ],
   "compare": {
    "oneline": "Dùng hàng rào và bù nhìn để tạo mê cung bảo vệ cà rốt.",
    "style": "Thủ thành xây mê cung",
-   "length": "—",
-   "difficulty": "—",
+   "length": "8 đợt ở cánh đồng đầu tiên",
+   "difficulty": "Vạch đường và nâng cấp giữa các đợt",
    "players": "Một người chơi",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Sẽ thông báo sau",
+   "languages": "Sẽ thông báo sau",
    "status": "Đang chuẩn bị trang chính thức"
   }
  },
@@ -700,18 +732,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Đưa sóc vượt qua tháp cú để mang quả sồi về kho trước khi mặt trời lặn.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Cử đội thám hiểm.",
+    "p": "Dùng quả mọng để cử các thành viên đi qua tháp cú. Đem quả sồi về kho trước khi trời tối."
+   },
+   {
+    "h": "Đổi đường.",
+    "p": "Chạm biển chỉ đường ở ngã rẽ để đội đi theo lối khác."
+   },
+   {
+    "h": "Đánh trống.",
+    "p": "Tiếng trống giúp đội tăng tốc trong chốc lát để vượt đoạn nguy hiểm."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn muốn xây tháp.",
+    "p": "Trong trò này, bạn đưa đội thám hiểm qua con đường do các tháp canh giữ."
+   },
+   {
+    "h": "Nếu bạn muốn thong thả suy nghĩ.",
+    "p": "Mặt trời vẫn lặn dần trong khi bạn chọn đường và cử đội đi."
+   }
+  ],
   "compare": {
    "oneline": "Đưa sóc vượt qua tháp cú để mang quả sồi về kho trước khi mặt trời lặn.",
    "style": "Thủ thành đảo ngược",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Ba màn đầu có giới hạn 75, 85 và 95 giây",
+   "difficulty": "Chọn đường và căn lúc đánh trống",
    "players": "Một người chơi",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Sẽ thông báo sau",
+   "languages": "Sẽ thông báo sau",
    "status": "Đang chuẩn bị trang chính thức"
   }
  },
@@ -720,18 +774,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Đổi giữa ba đường ray, phá liên tiếp các thùng gỗ và né đá khi xe mỏ tăng tốc.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Hai nút, ba đường ray.",
+    "p": "Chạm trái hoặc phải để xe mỏ chuyển sang ray kế bên và tránh đá."
+   },
+   {
+    "h": "Phá thùng dây chuyền.",
+    "p": "Một cú va có thể phá những thùng liền nhau trong một hàng. Phá thùng ở các hàng liên tiếp để giữ chuỗi."
+   },
+   {
+    "h": "Chọn mục tiêu hoặc săn điểm.",
+    "p": "Thử nhiệm vụ có giới hạn thời gian về phá thùng, giữ chuỗi hay né đá, hoặc kiếm điểm khi chế độ vô tận tăng tốc."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn muốn chơi giải đố theo lượt.",
+    "p": "Xe mỏ vẫn chạy trong khi bạn chọn ray tiếp theo."
+   },
+   {
+    "h": "Nếu bạn muốn tốc độ đều.",
+    "p": "Va vào đá sẽ mất tim, còn ở chế độ vô tận xe càng lúc càng nhanh."
+   }
+  ],
   "compare": {
    "oneline": "Đổi giữa ba đường ray, phá liên tiếp các thùng gỗ và né đá khi xe mỏ tăng tốc.",
    "style": "Hành động xe mỏ",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Nhiệm vụ 45, 60 hoặc 75 giây và chế độ vô tận",
+   "difficulty": "Phá thùng liên tiếp, né sát và tăng tốc",
    "players": "Một người chơi",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Sẽ thông báo sau",
+   "languages": "Sẽ thông báo sau",
    "status": "Đang chuẩn bị trang chính thức"
   }
  },
@@ -739,19 +815,41 @@
   "status": "Đang chuẩn bị trang chính thức",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Nhảy qua những lá sen đang trôi, nhặt hoa và tránh sóng.",
-  "pros": [],
-  "cons": [],
+  "tagline": "Nhảy chéo qua lá sen và hoa sen. Nối chuỗi hoa và chạy trước làn sóng.",
+  "pros": [
+   {
+    "h": "Nhảy bằng hai nút.",
+    "p": "Chạm trái hoặc phải để nhảy chéo lên lá sen hay hoa sen."
+   },
+   {
+    "h": "Làm nở bông sen tiếp theo.",
+    "p": "Đáp xuống một bông sen làm nở các nụ gần đó ở hàng kế tiếp. Bạn có thể đặt trước cú nhảy hợp lệ tiếp theo khi còn trên không."
+   },
+   {
+    "h": "Chọn mục tiêu của bạn.",
+    "p": "Nhiệm vụ tính giờ yêu cầu đi đủ xa, nối chuỗi hoa hoặc gom cánh hoa. Chế độ vô tận ghi lại quãng đường bạn đi được."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn muốn suy nghĩ lâu giữa hai cú nhảy.",
+    "p": "Sóng đuổi theo chú ếch và nhanh dần trong lượt chơi."
+   },
+   {
+    "h": "Nếu bạn muốn đáp an toàn lên mọi ô.",
+    "p": "Nhảy xuống nước, ra khỏi bàn hoặc lên nụ chưa nở sẽ kết thúc lượt chơi."
+   }
+  ],
   "compare": {
-   "oneline": "Nhảy qua những lá sen đang trôi, nhặt hoa và tránh sóng.",
+   "oneline": "Nhảy chéo qua ao",
    "style": "Nhảy qua ao sen",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Nhiệm vụ 35, 45 hoặc 60 giây và chế độ vô tận",
+   "difficulty": "Nối chuỗi hoa khi sóng tăng tốc",
    "players": "Một người chơi",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Sẽ thông báo sau",
+   "languages": "Sẽ thông báo sau",
    "status": "Đang chuẩn bị trang chính thức"
   }
  }

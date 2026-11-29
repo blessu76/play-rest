@@ -42,7 +42,7 @@
   "g_status": "Durum",
   "g_prerelease": "Yakında",
   "compare_h": "Yan yana",
-  "compare_lead": "Her oyunun resmî sitesinden ve güncel planlarından. Ayrıntılar yayından önce değişebilir. Tire, sitenin bunu belirtmediği anlamına gelir.",
+  "compare_lead": "Karşılaştırma, resmî sitelere, doğrulanmış oyun sürümlerine ve güncel planlara dayanır. Ayrıntılar çıkıştan önce değişebilir. Tire veya “Daha sonra açıklanacak” ifadesi, bilginin henüz doğrulanmadığını gösterir.",
   "compare_note": "Her oyunun oynanış biçimini oyuncu sayısı satırında görebilirsiniz.",
   "compare_game": "Oyun",
   "row_oneline": "Birkaç sözcükle",
@@ -65,8 +65,8 @@
   "choose_go": "Oyuna bak",
   "made_h": "Nasıl yapılıyor",
   "made_lead": "Bu oyunların nasıl yapıldığını geliştirme günlüklerinden okuyabilirsiniz.",
-  "made_now": "Henüz yayımlanmadı",
-  "made_feed": "RSS",
+  "made_now": "Geliştirme günlüğü",
+  "made_feed": "Abone ol",
   "made_read": "Yapım günlüğünü oku",
   "ipe_h": "ipe() hakkında",
   "ipe_p": "ipe(), meşgul zihinler için sakin şeyler yapan küçük bir yapay zeka odaklı stüdyodur. Ad, idle process (boşta süreç) sözlerinin kısaltmasıdır ve stüdyo yapay zekayı nerede kullandığını açıkça söyler. Bu portal oyunlarını tek bir yerde toplar. Stüdyonun diğer ürünü sakin, dingin lo-fi müziktir.",
@@ -100,5 +100,12 @@
   "choose_9": "Sakin bir ayırma bulmacası, her seferinde tek bir misket",
   "choose_10": "Bir yüzde ya da kendi fotoğrafınızda deneyebileceğiniz bir makyaj oyunu",
   "choose_tentrunk": "Kamp eşyası yerleştirme bulmacası",
-  "choose_shoopa": "Bir ok bulmacası: sırayı bul, tahtayı boşalt"
+  "choose_shoopa": "Önce hangi oku çıkaracağını ve hangi yolun açılacağını bulmak isteyenlere",
+  "choose_mongsil": "Molada evcil hayvanını beslemek ve onunla oynamak isteyenlere",
+  "choose_petalrampart": "Kuleyi nereye koyacağını ve ne zaman birleştireceğini düşünmeyi sevenlere",
+  "choose_stampost": "Aynı damgalı mektupları birlikte yollayarak 45 saniyede rekor kırmak isteyenlere",
+  "choose_strawmaze": "Dolambaçlı bir yol çizip kaç havuç kurtarabileceğini görmek isteyenlere",
+  "choose_acornvoy": "Ekibini savunmadan geçirip ne zaman hızlandıracağına karar vermek isteyenlere",
+  "choose_railthump": "Hızla ray değiştirip sandıkları peş peşe kırmak ve kayaları sıyırmak isteyenlere",
+  "choose_pongdang": "Çapraz sıçrayışları zamanlayıp lotus çiçeklerine peş peşe konmak isteyenlere"
 }

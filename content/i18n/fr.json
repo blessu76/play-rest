@@ -43,7 +43,7 @@
  "g_prerelease": "Bientôt disponible",
  "g_live": "Prochainement",
  "compare_h": "Côte à côte",
- "compare_lead": "D’après le site officiel de chaque jeu et les projets actuels. Les détails peuvent changer avant la sortie. Un tiret signifie que le site ne le précise pas.",
+ "compare_lead": "Comparaison fondée sur les sites officiels, les versions vérifiées et les plans actuels. Les détails peuvent changer avant la sortie. Un tiret ou la mention « À confirmer » indique une information en attente de confirmation.",
  "compare_note": "La ligne sur les joueurs indique le mode de chaque jeu.",
  "compare_game": "Jeu",
  "row_oneline": "En bref",
@@ -67,7 +67,7 @@
  "made_h": "Comment ils sont faits",
  "made_lead": "Les journaux de développement montrent les coulisses de la création.",
  "made_now": "Journal de fabrication",
- "made_feed": "RSS",
+ "made_feed": "S’abonner",
  "made_read": "Lire le making-of",
  "ipe_h": "À propos d’ipe()",
  "ipe_p": "ipe() est un petit studio natif de l’IA qui crée des choses calmes pour les esprits occupés. Le nom est l’abréviation de idle process, et le studio dit ouvertement où il utilise l’IA. Ce portail rassemble ses jeux en un seul endroit. L’autre produit du studio est idle, une musique lo-fi apaisée.",
@@ -100,5 +100,12 @@
  "choose_9": "Un puzzle de tri de billes, calme et clair",
  "choose_10": "Un jeu de maquillage, sur un visage ou sur votre propre photo",
  "choose_tentrunk": "Puzzle de bagages pour le camping",
- "choose_shoopa": "Un puzzle de flèches : trouvez l'ordre et videz le plateau"
+ "choose_shoopa": "Pour trouver quelle flèche retirer en premier et quel passage elle libère",
+ "choose_mongsil": "Pour une pause tranquille à nourrir ton animal et à jouer avec lui",
+ "choose_petalrampart": "Pour réfléchir au placement des tours et au bon moment pour les fusionner",
+ "choose_stampost": "Pour viser un record en 45 secondes en envoyant ensemble les lettres au même timbre",
+ "choose_strawmaze": "Pour tracer un chemin sinueux et voir combien de carottes tu peux sauver",
+ "choose_acornvoy": "Pour guider une équipe dans un chemin défendu et choisir quand l’accélérer",
+ "choose_railthump": "Pour changer vite de voie, enchaîner les caisses et frôler les rochers",
+ "choose_pongdang": "Pour bien synchroniser tes sauts en diagonale et enchaîner les fleurs de lotus"
 }

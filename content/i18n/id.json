@@ -43,7 +43,7 @@
  "g_prerelease": "Segera hadir",
  "g_live": "Segera hadir",
  "compare_h": "Berdampingan",
- "compare_lead": "Dari situs resmi setiap game dan rencana saat ini. Detail bisa berubah sebelum peluncuran. Tanda pisah berarti situsnya tidak menyebutkan.",
+ "compare_lead": "Perbandingan ini didasarkan pada situs resmi, versi game yang sudah diperiksa, dan rencana saat ini. Detail dapat berubah sebelum rilis. Tanda pisah atau keterangan «Akan diumumkan» berarti informasinya masih menunggu konfirmasi.",
  "compare_note": "Lihat baris jumlah pemain untuk mengetahui mode tiap game.",
  "compare_game": "Game",
  "row_oneline": "Singkatnya",
@@ -67,7 +67,7 @@
  "made_h": "Cara pembuatannya",
  "made_lead": "Baca catatan pengembangan untuk mengetahui cara game ini dibuat.",
  "made_now": "Catatan pembuatan",
- "made_feed": "RSS",
+ "made_feed": "Berlangganan",
  "made_read": "Baca proses pembuatannya",
  "ipe_h": "Tentang ipe()",
  "ipe_p": "ipe() adalah studio kecil yang AI-native, yang membuat hal-hal tenang untuk pikiran yang sibuk. Namanya singkatan dari idle process, dan studio ini terbuka soal di mana ia memakai AI. Portal ini mengumpulkan game-gamenya di satu tempat. Produk lain studio ini adalah idle, musik lo-fi yang tenang.",
@@ -100,5 +100,12 @@
  "choose_9": "Puzel memilah kelereng yang tenang dan jernih",
  "choose_10": "Game rias, di wajah atau di foto Anda sendiri",
  "choose_tentrunk": "Teka-teki mengepak perlengkapan kemah",
- "choose_shoopa": "Puzel panah: temukan urutannya, kosongkan papan"
+ "choose_shoopa": "Untuk mencari panah mana yang perlu dikeluarkan lebih dulu dan jalan mana yang terbuka",
+ "choose_mongsil": "Untuk istirahat santai sambil memberi makan dan bermain dengan peliharaan",
+ "choose_petalrampart": "Untuk memikirkan letak menara dan kapan sebaiknya digabung",
+ "choose_stampost": "Untuk mengejar skor dalam 45 detik dengan mengirim surat bercap sama sekaligus",
+ "choose_strawmaze": "Untuk membuat jalur berliku dan melihat berapa wortel yang bisa diselamatkan",
+ "choose_acornvoy": "Untuk mengirim tim melewati penjagaan dan memilih kapan harus mempercepatnya",
+ "choose_railthump": "Untuk cepat berpindah rel, memecahkan peti beruntun, dan mengelak dari batu nyaris terserempet",
+ "choose_pongdang": "Untuk mengatur waktu lompatan diagonal dan mendarat di bunga teratai berturut-turut"
 }

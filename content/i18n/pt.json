@@ -43,7 +43,7 @@
  "g_prerelease": "Em breve",
  "g_live": "Em breve",
  "compare_h": "Lado a lado",
- "compare_lead": "Segundo o site oficial de cada jogo e os planos atuais. Os detalhes podem mudar antes do lançamento. Um traço significa que o site não informa.",
+ "compare_lead": "Comparação baseada em sites oficiais, versões verificadas e planos atuais. Os detalhes podem mudar antes do lançamento. Um traço ou «A anunciar» indica que o dado ainda aguarda confirmação.",
  "compare_note": "Veja a linha de jogadores para conhecer o modo de cada jogo.",
  "compare_game": "Jogo",
  "row_oneline": "Em poucas palavras",
@@ -67,7 +67,7 @@
  "made_h": "Como é feito",
  "made_lead": "Veja nos diários de desenvolvimento como esses jogos são feitos.",
  "made_now": "Diário de criação",
- "made_feed": "RSS",
+ "made_feed": "Assinar",
  "made_read": "Ler os bastidores",
  "ipe_h": "Sobre a ipe()",
  "ipe_p": "A ipe() é um pequeno estúdio nativo de IA que cria coisas tranquilas para mentes ocupadas. O nome é a abreviação de idle process, e o estúdio diz abertamente onde usa IA. Este portal reúne seus jogos em um só lugar. O outro produto do estúdio é o idle, música lo-fi calma.",
@@ -100,5 +100,12 @@
  "choose_9": "Um quebra-cabeça de ordenar bolinhas, calmo e claro",
  "choose_10": "Um jogo de maquiagem, em um rosto ou na sua própria foto",
  "choose_tentrunk": "Quebra-cabeça de bagagem para acampar",
- "choose_shoopa": "Um quebra-cabeça de setas: ache a ordem e esvazie o tabuleiro"
+ "choose_shoopa": "Para descobrir qual seta tirar primeiro e que caminho ela abre",
+ "choose_mongsil": "Para uma pausa tranquila alimentando e brincando com seu bichinho",
+ "choose_petalrampart": "Para pensar onde colocar cada torre e quando combiná-la",
+ "choose_stampost": "Para buscar uma pontuação alta em 45 segundos enviando juntas as cartas com selos iguais",
+ "choose_strawmaze": "Para criar um caminho sinuoso e ver quantas cenouras consegue proteger",
+ "choose_acornvoy": "Para guiar uma equipe por caminhos vigiados e decidir quando acelerar",
+ "choose_railthump": "Para trocar de trilho rápido, quebrar caixas em sequência e desviar de pedras por pouco",
+ "choose_pongdang": "Para acertar a hora dos pulos diagonais e pousar em flores de lótus em sequência"
 }

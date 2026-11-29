@@ -200,6 +200,7 @@
     "p": "Pertandingannya singkat dan ringan, dibuat untuk sesi cepat."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Merebut tanah dengan kepingan kertas",
    "style": "Tiga mode: Menggaris, Menaruh, Menyebar",
@@ -242,6 +243,7 @@
     "p": "Ini adalah permainan solo."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Menumpuk menara yang bergoyang",
    "style": "Menumpuk fisika, satu ketukan",
@@ -284,6 +286,7 @@
     "p": "Taman ini punya delapan jenis tumbuhan."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Taman yang mengumpulkan embun",
    "style": "Taman idle",
@@ -326,6 +329,7 @@
     "p": "Masih dalam pengujian, jadi fitur bisa berubah sebelum rilis."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Menghapus baris di papan 8x8",
    "style": "Puzel balok, tiga keping",
@@ -368,6 +372,7 @@
     "p": "Masih dalam pengujian, jadi fitur bisa berubah sebelum rilis."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Memilah kelereng ke botol kaca",
    "style": "Puzel memilah",
@@ -410,6 +415,7 @@
     "p": "Masih dalam pengembangan, jadi fitur bisa berubah sebelum rilis."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Mencoba riasan di wajah atau di foto sendiri",
    "style": "Rias, dua mode",
@@ -452,6 +458,7 @@
     "p": "Versi iOS sedang diuji di TestFlight."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Tiga jawaban saat berkencan",
    "style": "Cerita dan pilihan",
@@ -494,6 +501,7 @@
     "p": "Setiap perjalanan dimulai dengan menata barang di bagasi."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Isi bagasi. Bermalam di perkemahan.",
    "style": "Teka-teki mengepak perlengkapan kemah",
@@ -509,8 +517,8 @@
  },
  "mongsil": {
   "status": "Beta iOS di TestFlight",
-  "platform": "iOS TestFlight sudah ada, Android menyusul",
-  "pricing": "Pembelian dalam aplikasi. Tanpa iklan.",
+  "platform": "iOS TestFlight · pengujian internal Android",
+  "pricing": "Rencana peluncuran · Pembelian dalam aplikasi. Tanpa iklan.",
   "tagline": "Beri Mongsil makan, ajak bermain, dan tidurkan. Hewan kecil ini akan tertidur saat membutuhkan perhatian.",
   "pros": [
    {
@@ -536,23 +544,24 @@
     "p": "Mongsil adalah gim merawat hewan peliharaan untuk satu pemain."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Merawat hewan peliharaan kecil",
    "style": "Simulasi merawat hewan peliharaan",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Beberapa menit setiap kali",
+   "difficulty": "Perhatikan saat Mongsil lapar atau lelah",
    "players": "Satu pemain",
-   "platform": "iOS TestFlight sudah ada, Android menyusul",
+   "platform": "iOS TestFlight · pengujian internal Android",
    "offline": "Perawatan dasar bisa dilakukan secara offline",
-   "pricing": "Pembelian dalam aplikasi. Tanpa iklan.",
-   "languages": "—",
+   "pricing": "Rencana peluncuran · Pembelian dalam aplikasi. Tanpa iklan.",
+   "languages": "12",
    "status": "Beta iOS di TestFlight"
   }
  },
  "petalrampart": {
   "status": "TestFlight",
   "platform": "iPhone dan iPad",
-  "pricing": "App Store menampilkan harga dalam mata uang setempat. Tidak ada iklan.",
+  "pricing": "Rencana peluncuran · Taman dasar gratis, paket taman musiman opsional",
   "tagline": "Dari tikus ladang hingga gajah, hewan-hewan menyusuri jalan tanah menuju tamanmu. Pasang menara di tepi jalan, gabungkan menara yang sama, dan lindungi semua bunga.",
   "pros": [
    {
@@ -581,13 +590,13 @@
   "compare": {
    "oneline": "Pertahanan menara di taman",
    "style": "Tiga menara",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Satu taman per ronde",
+   "difficulty": "Tempatkan dan gabungkan menara sesuai rombongan hewan",
    "players": "Solo",
    "platform": "iPhone dan iPad",
-   "offline": "—",
-   "pricing": "App Store menampilkan harga dalam mata uang setempat. Tidak ada iklan.",
-   "languages": "12",
+   "offline": "Akan diumumkan",
+   "pricing": "Rencana peluncuran · Taman dasar gratis, paket taman musiman opsional",
+   "languages": "2",
    "status": "TestFlight"
   }
  },
@@ -624,7 +633,7 @@
    "oneline": "Cocokkan cap, kirim surat.",
    "style": "Penyortiran surat",
    "length": "45 detik per ronde",
-   "difficulty": "Keputusan cepat",
+   "difficulty": "Kirim surat bercap sama sebelum antrean penuh",
    "players": "Satu pemain",
    "platform": "iOS (TestFlight internal) · Android",
    "offline": "Ya, di aplikasi",
@@ -636,7 +645,7 @@
  "shoopa": {
   "status": "Segera hadir",
   "platform": "iOS TestFlight dan pengujian Android",
-  "pricing": "Gratis dimainkan, tanpa iklan. Ada pembelian opsional dalam aplikasi untuk mengganti tampilan balok.",
+  "pricing": "Rencana peluncuran · Gratis dimainkan, tanpa iklan. Ada pembelian opsional dalam aplikasi untuk mengganti tampilan balok.",
   "tagline": "Ketuk balok saat jalur panahnya terbuka. Temukan urutan yang tepat dan kosongkan papan, satu balok demi satu.",
   "pros": [
    {
@@ -662,16 +671,17 @@
     "p": "Masih dalam pengujian, jadi fitur bisa berubah sebelum rilis."
    }
   ],
+  "journal_label": "Jurnal pengembangan",
   "compare": {
    "oneline": "Teka-teki blok panah",
    "style": "Teka-teki ketuk panah",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Satu papan setiap kali",
+   "difficulty": "Mengetuk balok yang terhalang mengurangi satu hati",
    "players": "Satu pemain",
    "platform": "iOS TestFlight dan pengujian Android",
-   "offline": "—",
-   "pricing": "Gratis dimainkan, tanpa iklan. Ada pembelian opsional dalam aplikasi untuk mengganti tampilan balok.",
-   "languages": "—",
+   "offline": "Akan diumumkan",
+   "pricing": "Rencana peluncuran · Gratis dimainkan, tanpa iklan. Ada pembelian opsional dalam aplikasi untuk mengganti tampilan balok.",
+   "languages": "12",
    "status": "Segera hadir. TestFlight dan pengujian Android"
   }
  },
@@ -680,18 +690,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Buat labirin dari pagar dan orang-orangan sawah untuk melindungi wortelmu.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Buat jalur sendiri.",
+    "p": "Ketuk petak ladang untuk menaruh pagar dan orang-orangan sawah. Garis putus-putus menunjukkan jalur musuh di darat."
+   },
+   {
+    "h": "Bersiap untuk setiap gelombang.",
+    "p": "Jalur panjang memberi pertahanan lebih banyak waktu untuk menyerang. Tingkatkan pertahanan di sela gelombang atau gandakan kecepatan pertempuran."
+   },
+   {
+    "h": "Selamatkan wortel.",
+    "p": "Tahan gelombang musuh. Jumlah wortel yang tersisa menentukan bintang yang kamu dapatkan."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika ingin langsung beraksi.",
+    "p": "Sebelum memanggil gelombang berikutnya, kamu perlu memilih apa yang dibangun dan di mana."
+   },
+   {
+    "h": "Jika ingin menutup seluruh ladang.",
+    "p": "Jalur darat harus tetap terbuka dan gagak bisa terbang melintasi labirin."
+   }
+  ],
   "compare": {
    "oneline": "Buat labirin dari pagar dan orang-orangan sawah untuk melindungi wortelmu.",
    "style": "Pertahanan menara dengan labirin",
-   "length": "—",
-   "difficulty": "—",
+   "length": "8 gelombang di ladang pertama",
+   "difficulty": "Rancang jalur dan tingkatkan pertahanan di sela gelombang",
    "players": "Satu pemain",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Akan diumumkan",
+   "pricing": "Akan diumumkan",
+   "languages": "Akan diumumkan",
    "status": "Situs resmi sedang disiapkan"
   }
  },
@@ -700,18 +732,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Kirim tupai melewati menara burung hantu agar biji ek sampai ke rumah sebelum matahari terbenam.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Kirim rombongan penjelajah.",
+    "p": "Pakai beri untuk mengirim penjelajah melewati menara burung hantu. Bawa biji ek ke lumbung sebelum matahari terbenam."
+   },
+   {
+    "h": "Ganti jalur.",
+    "p": "Ketuk penunjuk arah di persimpangan agar rombongan lewat jalur lain."
+   },
+   {
+    "h": "Tabuh genderang.",
+    "p": "Genderang membuat rombongan bergerak lebih cepat sejenak untuk melewati tempat berbahaya."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika ingin membangun menara.",
+    "p": "Di sini kamu mengirim rombongan melalui jalur yang dijaga menara."
+   },
+   {
+    "h": "Jika ingin menyusun rencana dengan santai.",
+    "p": "Matahari terus turun saat kamu memilih jalur dan mengirim rombongan."
+   }
+  ],
   "compare": {
    "oneline": "Kirim tupai melewati menara burung hantu agar biji ek sampai ke rumah sebelum matahari terbenam.",
    "style": "Pertahanan menara terbalik",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Batas waktu tiga tahap pertama · 75, 85, dan 95 detik",
+   "difficulty": "Pilih jalur dan waktu menabuh genderang",
    "players": "Satu pemain",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Akan diumumkan",
+   "pricing": "Akan diumumkan",
+   "languages": "Akan diumumkan",
    "status": "Situs resmi sedang disiapkan"
   }
  },
@@ -720,18 +774,40 @@
   "platform": "iOS · Android",
   "pricing": "—",
   "tagline": "Pindah di antara tiga rel, hancurkan peti berturut-turut dan hindari batu saat kereta melaju makin cepat.",
-  "pros": [],
-  "cons": [],
+  "pros": [
+   {
+    "h": "Dua tombol, tiga rel.",
+    "p": "Ketuk kiri atau kanan untuk menggeser lori satu rel dan menghindari batu."
+   },
+   {
+    "h": "Pecahkan peti berantai.",
+    "p": "Satu benturan dapat memecahkan peti yang bersebelahan dalam satu baris. Pecahkan peti di beberapa baris berturut-turut untuk menjaga rentetan."
+   },
+   {
+    "h": "Pilih sasaran atau kejar skor.",
+    "p": "Coba misi berbatas waktu untuk memecahkan peti, menjaga rentetan, atau mengelak. Di mode tanpa akhir, kejar skor saat laju meningkat."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika mencari teka-teki bergiliran.",
+    "p": "Lori terus bergerak saat kamu memilih rel berikutnya."
+   },
+   {
+    "h": "Jika ingin laju yang tetap.",
+    "p": "Menabrak batu mengurangi hati dan lori makin cepat dalam mode tanpa akhir."
+   }
+  ],
   "compare": {
    "oneline": "Pindah di antara tiga rel, hancurkan peti berturut-turut dan hindari batu saat kereta melaju makin cepat.",
    "style": "Aksi kereta tambang",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Misi 45, 60, atau 75 detik dan mode tanpa akhir",
+   "difficulty": "Rentetan peti, elakan tipis, dan laju yang meningkat",
    "players": "Satu pemain",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Akan diumumkan",
+   "pricing": "Akan diumumkan",
+   "languages": "Akan diumumkan",
    "status": "Situs resmi sedang disiapkan"
   }
  },
@@ -739,19 +815,41 @@
   "status": "Situs resmi sedang disiapkan",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Lompati daun teratai yang hanyut, kumpulkan bunga dan hindari ombak.",
-  "pros": [],
-  "cons": [],
+  "tagline": "Lompat serong di antara daun dan bunga teratai. Rangkai bunga dan tetap di depan gelombang.",
+  "pros": [
+   {
+    "h": "Melompat dengan dua tombol.",
+    "p": "Ketuk kiri atau kanan untuk melompat serong ke daun atau bunga teratai."
+   },
+   {
+    "h": "Mekarkan teratai berikutnya.",
+    "p": "Mendarat di bunga membuka kuncup terdekat di baris berikutnya. Saat masih di udara, kamu bisa menyiapkan lompatan berikutnya yang memungkinkan."
+   },
+   {
+    "h": "Pilih sasaranmu.",
+    "p": "Misi berbatas waktu menguji jarak, rentetan bunga, atau pengumpulan kelopak. Mode tanpa akhir mencatat jarak tempuh."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika ingin berpikir lama di antara lompatan.",
+    "p": "Gelombang mengejar katak dan makin cepat selama permainan."
+   },
+   {
+    "h": "Jika ingin aman di setiap petak.",
+    "p": "Melompat ke air, keluar papan, atau ke kuncup tertutup akan mengakhiri permainan."
+   }
+  ],
   "compare": {
-   "oneline": "Lompati daun teratai yang hanyut, kumpulkan bunga dan hindari ombak.",
+   "oneline": "Lompatan serong menyeberangi kolam",
    "style": "Lompatan di kolam",
-   "length": "—",
-   "difficulty": "—",
+   "length": "Misi 35, 45, atau 60 detik dan mode tanpa akhir",
+   "difficulty": "Rangkai bunga saat gelombang makin cepat",
    "players": "Satu pemain",
    "platform": "iOS · Android",
-   "offline": "—",
-   "pricing": "—",
-   "languages": "—",
+   "offline": "Akan diumumkan",
+   "pricing": "Akan diumumkan",
+   "languages": "Akan diumumkan",
    "status": "Situs resmi sedang disiapkan"
   }
  }

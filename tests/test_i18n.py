@@ -141,7 +141,7 @@ class AllLanguages(unittest.TestCase):
         self.assertIn('href="https://iltonggi.ipe.rest/ja/terms/"', ja)
         self.assertIn('href="https://iltonggi.ipe.rest/ja/blog/"', ja)
         self.assertIn('href="https://inkisle.ipe.rest/ja/journal/"', ja)
-        self.assertIn('href="https://inkisle.ipe.rest/journal/"', vi)  # no vi journal on inkisle: English
+        self.assertIn('href="https://inkisle.ipe.rest/vi/journal/"', vi)
         self.assertIn('href="https://sunmeld.ipe.rest/terms/"', ja)
 
     def test_links_that_fall_back_to_english_say_so(self):
@@ -149,31 +149,25 @@ class AllLanguages(unittest.TestCase):
         def mark(l, text):
             m = self.i18n[l]["en_mark"]
             return text + (m if m.startswith("（") else " " + m)
-        for l in bs.MT_LANGS:
-            h = self.read(l + "/index.html")
-            e = html.escape
+        english_feed_fallback = {"iltonggi", "inkisle", "sunmeld", "claimball", "blushlab", "mossgarden"}
+        for lang in bs.LANGS:
+            h = self.read(pre(lang) + "index.html")
+            made = h.split('id="made"')[1].split("</section>")[0]
             en = ' hreflang="en"'
-            games = {g["id"]: g for g in self.ctx.games}
-            # sunmeld / claimball: journal, terms, feed are en/ko only
-            for g, name in (("sunmeld", "Sunmeld"), ("claimball", "Claimball")):
-                self.assertIn('<a class="textlink" href="https://%s.ipe.rest/journal/" rel="noopener"%s>%s</a>' % (
-                    g, en, e(mark(l, "%s: %s" % (games[g]["journal"]["label"][l], self.i18n[l]["g_blog"])))), h, (l, g))
-                self.assertIn('rel="noopener"%s>%s</a>' % (en, e(mark(l, "%s: %s" % (games[g]["journal"]["label"][l], self.i18n[l]["made_read"])))), h, (l, g))
-                self.assertIn('<a class="textlink" href="https://%s.ipe.rest/terms/" rel="noopener"%s>%s</a>' % (
-                    g, en, e(mark(l, self.i18n[l]["g_terms"]))), h, (l, g))
-            # the feeds are en/ko only for every game
-            self.assertEqual(len(re.findall(r'<a class="textlink" href="https://\w+\.ipe\.rest/[\w/]*feed\.xml" rel="noopener"%s>%s</a>' % (
-                en, re.escape(e(mark(l, self.i18n[l]["made_feed"])))), h)), 4, l)
-            # no link to a game site in the English fallback without the attributes
-            for a in re.findall(r'<a [^>]*href="https://(?:iltonggi|inkisle|sunmeld|claimball|patchland)\.ipe\.rest/(?!%s/)[^"]*(?:blog|journal|terms)[^"]*"[^>]*>' % bs.SRC_OF.get(l, l), h):
-                self.assertIn(en, a, (l, a))
-        vi = self.read("vi/index.html")
-        self.assertIn('<a class="textlink" href="https://inkisle.ipe.rest/journal/" rel="noopener" hreflang="en">', vi)  # inkisle has no vi journal
-        ja = self.read("ja/index.html")
-        self.assertIn('<a class="textlink" href="https://inkisle.ipe.rest/ja/journal/" rel="noopener">', ja)  # it has ja: untouched
-        for l in bs.MAIN_LANGS:  # en / ko have every link in their own language: no mark, no lang attribute on a game link
-            h = self.read(pre(l) + "index.html")
-            self.assertNotIn('rel="noopener" hreflang', h, l)
+            feeds = re.findall(
+                r'<a class="textlink" href="https://(\w+)\.ipe\.rest/[\w/-]*feed\.xml" rel="noopener"([^>]*)>([^<]+)</a>',
+                made,
+            )
+            self.assertEqual(len(feeds), 8, lang)
+            expected = english_feed_fallback if lang in bs.MT_LANGS else {"iltonggi"} if lang == "ko" else set()
+            self.assertEqual({game for game, attrs, _ in feeds if attrs == en}, expected, lang)
+            label = self.i18n[lang]["made_feed"]
+            for game, _, text in feeds:
+                self.assertEqual(text, html.escape(mark(lang, label) if game in expected else label), (lang, game))
+            if lang in bs.MT_LANGS:
+                for game in ("sunmeld", "claimball"):
+                    self.assertIn('href="https://%s.ipe.rest/terms/" rel="noopener"%s>%s</a>' % (
+                        game, en, html.escape(mark(lang, self.i18n[lang]["g_terms"]))), h, (lang, game))
         for l in bs.LANGS:  # lang="en" only on the word "English" of the language switchers: a localized phrase tagged "en" would be read with an English voice
             h = self.read(pre(l) + "index.html").split("<body", 1)[1]
             self.assertEqual(set(re.findall(r'<a [^>]*\blang="en"[^>]*>([^<]*)</a>', h)), {"English"}, l)
