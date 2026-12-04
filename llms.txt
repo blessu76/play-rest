@@ -39,6 +39,8 @@ play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It 
 
 RSS: https://play.ipe.rest/journal/feed.xml
 
+- [How our games make money, said plainly](https://play.ipe.rest/journal/2026-12-04-how-our-games-are-paid-for/): Tottertop is free, with no ads and no in-app purchases. Other games state their prices on their cards, and where a price is not set, we say so.
+- [A map that fills with the games you win](https://play.ipe.rest/journal/2026-12-01-a-map-that-fills-with-the-games-you-win/): Patchland is a territory game with three ways to win land and one map that keeps what you win. Here is how it is meant to work, and what is not decided.
 - [Three ways a game ends](https://play.ipe.rest/journal/2026-11-28-three-ways-a-game-ends/): A game is shaped by how it ends. Score, elimination and a last-move loss each change how you play the middle, and each suits a different kind of break.
 - [When to take a risk](https://play.ipe.rest/journal/2026-11-27-when-to-take-a-risk/): Playing safe wins when you are ahead and loses when you are behind. A plain guide to choosing between the careful move and the bold one in a short game.
 - [Looking two moves ahead](https://play.ipe.rest/journal/2026-11-26-looking-two-moves-ahead/): You do not need to calculate deeply to play well. A simple habit of checking your move, the reply and your answer catches many mistakes in a short round.
