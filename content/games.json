@@ -2566,6 +2566,34 @@
      "ko": "곧 출시"
     }
    },
+   "privacy": {
+    "en": "https://stampost.ipe.rest/privacy/",
+    "ko": "https://stampost.ipe.rest/ko/privacy/",
+    "ja": "https://stampost.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://stampost.ipe.rest/zh-Hant/privacy/",
+    "es": "https://stampost.ipe.rest/es/privacy/",
+    "pt": "https://stampost.ipe.rest/pt-BR/privacy/",
+    "fr": "https://stampost.ipe.rest/fr/privacy/",
+    "de": "https://stampost.ipe.rest/de/privacy/",
+    "id": "https://stampost.ipe.rest/id/privacy/",
+    "th": "https://stampost.ipe.rest/th/privacy/",
+    "vi": "https://stampost.ipe.rest/vi/privacy/",
+    "tr": "https://stampost.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://stampost.ipe.rest/terms/",
+    "ko": "https://stampost.ipe.rest/ko/terms/",
+    "ja": "https://stampost.ipe.rest/ja/terms/",
+    "zh-Hant": "https://stampost.ipe.rest/zh-Hant/terms/",
+    "es": "https://stampost.ipe.rest/es/terms/",
+    "pt": "https://stampost.ipe.rest/pt-BR/terms/",
+    "fr": "https://stampost.ipe.rest/fr/terms/",
+    "de": "https://stampost.ipe.rest/de/terms/",
+    "id": "https://stampost.ipe.rest/id/terms/",
+    "th": "https://stampost.ipe.rest/th/terms/",
+    "vi": "https://stampost.ipe.rest/vi/terms/",
+    "tr": "https://stampost.ipe.rest/tr/terms/"
+   },
    "journal": null,
    "icon_version": "547897ae"
   },
