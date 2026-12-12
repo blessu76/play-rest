@@ -116,7 +116,7 @@ img{max-width:100%;height:auto}
 .filter-results{margin:12px 0 0;color:var(--muted);font-size:16px}
 .game-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
 .game{--ac:var(--a);position:relative;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);display:flex;flex-direction:column;gap:14px;min-width:0;scroll-margin-top:16px;box-shadow:inset 0 3px 0 var(--ac);transition:transform .18s,border-color .18s,box-shadow .18s}
-.game:hover{transform:translateY(-2px);border-color:var(--ac);box-shadow:inset 0 3px 0 var(--ac),0 8px 24px rgba(15,27,51,.08)}
+@media (hover:hover){.game:hover{transform:translateY(-2px);border-color:var(--ac);box-shadow:inset 0 3px 0 var(--ac),0 8px 24px rgba(15,27,51,.08)}}
 @supports (background:color-mix(in srgb,red 5%,white)){.game{background:color-mix(in srgb,var(--ac) 7%,var(--bg));border-color:color-mix(in srgb,var(--ac) 28%,var(--line))}.cmp-card{background:color-mix(in srgb,var(--ac) 5%,var(--bg))}}
 .game-head{display:flex;gap:16px;align-items:flex-start}
 .game-heading{min-width:0}
@@ -252,9 +252,10 @@ html:lang(zh){--font:Inter,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","N
 :root:not([data-theme]) .themesw{display:none}
 /* forced colors: selected = filled Highlight, focus = ring; written after the focus rules above so both show */
 @media (forced-colors:active){
-  .themesw button[aria-pressed="true"],.langsw a[aria-current="true"]{background:Highlight;color:HighlightText}
-  .themesw button:focus-visible,.langsw a:focus-visible{outline:3px solid CanvasText;outline-offset:-3px}
-  .themesw button[aria-pressed="true"]:focus-visible,.langsw a[aria-current="true"]:focus-visible{outline-color:HighlightText}
+  .themesw button[aria-pressed="true"],.langsw a[aria-current="true"],.filters button[aria-pressed="true"]{background:Highlight;color:HighlightText}
+  .themesw button:focus-visible,.langsw a:focus-visible,.filters button:focus-visible{outline:3px solid CanvasText;outline-offset:-3px}
+  .themesw button[aria-pressed="true"]:focus-visible,.langsw a[aria-current="true"]:focus-visible,.filters button[aria-pressed="true"]:focus-visible{outline-color:HighlightText}
+  .filters button[aria-pressed="true"] .filter-count{border:1px solid HighlightText;color:HighlightText}
 }
 html.theme-anim,html.theme-anim *{transition:background-color .2s,color .2s,border-color .2s !important}
 @media (prefers-reduced-motion:reduce){html.theme-anim,html.theme-anim *{transition:none !important}}

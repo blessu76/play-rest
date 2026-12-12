@@ -36,13 +36,15 @@
     if(result)result.textContent=result.getAttribute('data-template').replace('{n}',String(shown));
   }
   for(var k=0;k<buttons.length;k++)buttons[k].addEventListener('click',function(){update(this.getAttribute('data-filter'))});
+  /* one filter is chosen at a time: arrow keys only move focus between the chips, they do not change the filter;
+     Enter/Space on the focused chip (native button) applies it, and the chips are also reachable with Tab */
   filters.addEventListener('keydown',function(e){
     var keys=['ArrowLeft','ArrowRight','Home','End'];if(keys.indexOf(e.key)<0)return;
     var current=-1;for(var i=0;i<buttons.length;i++)if(buttons[i]===e.target)current=i;
     if(current<0)return;
     e.preventDefault();
     var next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(current+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;
-    buttons[next].focus();update(buttons[next].getAttribute('data-filter'));
+    buttons[next].focus();
   });
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;

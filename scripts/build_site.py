@@ -57,7 +57,7 @@ except ImportError:
 
 SITE = "https://play.ipe.rest"
 KST = dt.timezone(dt.timedelta(hours=9))
-ASSET_V = "20261212a"  # keep in sync: bump when assets/play.css or play.js change
+ASSET_V = "20261212b"  # keep in sync: bump when assets/play.css or play.js change
 SITE_UPDATED = "2026-11-11"  # Last edited date for shared pages without their own source date.
 HOME_UPDATED = "2026-12-12"  # Last edited date for the home catalog, independent of the journal.
 OPERATOR = "Davy Kim (ipe Studio)"
@@ -152,7 +152,7 @@ THEME_ICONS = (
 )
 KEYS = (
     "nav_home nav_games nav_about nav_journal nav_contact nav_privacy skip lang_label theme_label theme_light theme_dark theme_noir updated_label crumb_home "
-    "home_title home_desc hero_code hero_h1 hero_sub hero_cta hero_strip_aria "
+    "home_title home_desc hero_code hero_h1 hero_sub hero_cta "
     "phil_h phil_rest phil_kept p1_h p1_p p2_h p2_p p3_h p3_p p4_h p4_p p5_h p5_p "
     "games_h games_lead filter_aria filter_all filter_strategy filter_puzzle filter_arcade filter_casual filter_results "
     "g_likes g_nots g_details g_visit g_terms g_blog g_status g_prerelease g_live g_testflight "
@@ -164,6 +164,8 @@ KEYS = (
     "journal_h journal_lead journal_all journal_empty journal_desc journal_rss journal_back journal_feed_title en_mark"
 ).split() + list(CHOOSE_KEY.values())
 MT_KEYS = ("ai_note", "ai_original", "journal_en")  # required in the AI-translated languages; en.json holds the English source
+# keys whose {n} is filled at run time by play.js (assets/play.js), not at build time: their HTML keeps the raw template
+TEMPLATE_KEYS = ("filter_results",)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # link targets that may become an href: http(s), a site path (not protocol-relative), a fragment, mailto
 HREF_OK = re.compile(r"^(?:https?://[^\s/]|/(?![/\\])|#|mailto:[^\s])", re.I)
@@ -664,6 +666,11 @@ class Ctx:
         self.journal_langs = [l for l in langs if l in JOURNAL_LANGS]
 
     def t(self, lang, key):
+        # substitution keys {n} -> the whole catalog size (text that names the total). A key that play.js fills in at run
+        # time (data-template: the count changes as the filter does) keeps its raw {n} in the HTML; the screen shows the right
+        # number on first paint because play.js always runs update() once.
+        if key in TEMPLATE_KEYS:
+            return self.i18n[lang][key]
         return self.i18n[lang][key].replace("{n}", str(len(self.games)))
 
     def posts_in(self, lang):
@@ -830,10 +837,10 @@ def game_card(ctx, lang, g):
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
     live = site["live"]
     status = t("g_live") if live else g["status"][lang]
-    pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span> ' % esc(t("g_prerelease"))
-    beta = '<span class="badge beta">%s</span> ' % esc(t("g_testflight")) if "testflight" in g["status"]["en"].lower() else ""
+    pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span>' % esc(t("g_prerelease"))
+    beta = '<span class="badge beta">%s</span>' % esc(t("g_testflight")) if "testflight" in g["status"]["en"].lower() else ""
     return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
-            '<div class="game-heading"><h3>%s</h3>%s<p class="meta"><span class="game-category">%s</span><span class="badge">%s</span> %s%s<span class="plat">%s</span></p></div></header>'
+            '<div class="game-heading"><h3>%s</h3>%s<p class="meta"><span class="game-category">%s</span><span class="badge">%s</span>%s%s<span class="plat">%s</span></p></div></header>'
             '<p class="tagline">%s</p>%s%s%s</article>') % (
         g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
         ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), esc(status),
@@ -881,7 +888,9 @@ def build_home(ctx, lang):
         for c in ("all",) + CATEGORY_IDS)
     filters = ('<div class="catalog-tools"><div class="filters" data-filters role="group" aria-label="%s" hidden>%s</div>'
                '<p class="filter-results" data-filter-results data-template="%s" role="status" aria-live="polite" aria-atomic="true" hidden>%s</p></div>') % (
-        esc(t("filter_aria")), filter_buttons, esc(t("filter_results")), esc(t("filter_results")))
+        esc(t("filter_aria")), filter_buttons,
+        # data-template stays the raw "{n}" template play.js fills in; the node text is the whole-catalog count for the first paint
+        esc(t("filter_results")), esc(t("filter_results").replace("{n}", str(len(cards)))))
     principles = ""
     for n in range(1, 6):
         kept = "".join('<li><img src="%s" width="24" height="24" alt="">%s</li>' % (esc(game_icon(by_id[i])), esc(by_id[i]["name"][lang])) for i in PRINCIPLE_GAMES[n])
