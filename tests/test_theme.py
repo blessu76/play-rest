@@ -135,7 +135,8 @@ function env(stored,dark,throws){
   return {attrs,cls,metas,btns,store,
     localStorage:{getItem:k=>{if(throws)throw new Error('blocked');return k in store?store[k]:null},setItem:(k,v)=>{if(throws)throw new Error('blocked');store[k]=String(v)}},
     document:{documentElement:{setAttribute:(k,v)=>{attrs[k]=v},getAttribute:k=>attrs[k]===undefined?null:attrs[k],classList:{add:c=>cls.add(c),remove:c=>cls.delete(c)}},
-      querySelectorAll:s=>s.startsWith('meta')?metas:s.startsWith('.themesw')?btns:[]},
+      querySelectorAll:s=>s.startsWith('meta')?metas:s.startsWith('.themesw')?btns:[],
+      querySelector:()=>null,getElementById:()=>null},
     matchMedia:q=>({matches:q.includes('dark')?dark:false,addEventListener(){}})};
 }
 const THEMES=%s,HEAD=%s,JS=%s,out={};

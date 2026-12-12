@@ -80,10 +80,7 @@ img{max-width:100%;height:auto}
 .hero .code{margin:0 0 20px;color:var(--muted);font-size:16px}
 .hero h1{font-size:clamp(32px,6.4vw,64px);line-height:1.12;max-width:16em}
 .hero-sub{margin:20px 0 0;font-size:clamp(18px,2.2vw,22px);color:var(--muted);max-width:30em}
-.strip{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px}
-.strip a{display:block;width:64px;height:64px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-.strip a:hover{border-color:var(--cobalt)}
-.strip img{display:block;width:64px;height:64px}
+.hero-actions{margin:28px 0 0}
 
 /* sections */
 .sec{padding:64px 0}
@@ -106,32 +103,53 @@ img{max-width:100%;height:auto}
 .chips li{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:2px 12px 2px 4px;border:1px solid var(--line);border-radius:16px;font-size:16px}
 .chips img{border-radius:6px;display:block}
 
-/* game cards */
-.game-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:24px}
-.game{--ac:var(--a);padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);display:flex;flex-direction:column;gap:14px;min-width:0;scroll-margin-top:16px}
+/* game catalog */
+.catalog-tools{margin:0 0 24px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters[hidden],.filter-results[hidden],.game[hidden]{display:none!important}
+.filters button{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;box-sizing:border-box;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:600 16px/1.4 var(--font);cursor:pointer}
+.filters button:hover{border-color:var(--cobalt);color:var(--cobalt)}
+.filters button[aria-pressed="true"],.filters button[aria-pressed="true"]:hover{background:var(--cobalt);border-color:var(--cobalt);color:var(--oncobalt)}
+.filters button:focus-visible{outline-offset:2px}
+.filter-count{min-width:26px;padding:1px 6px;border-radius:999px;background:var(--tint);color:var(--muted);font-family:var(--mono);text-align:center}
+.filters button[aria-pressed="true"] .filter-count{background:var(--oncobalt);color:var(--cobalt)}
+.filter-results{margin:12px 0 0;color:var(--muted);font-size:16px}
+.game-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+.game{--ac:var(--a);position:relative;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);display:flex;flex-direction:column;gap:14px;min-width:0;scroll-margin-top:16px;box-shadow:inset 0 3px 0 var(--ac);transition:transform .18s,border-color .18s,box-shadow .18s}
+.game:hover{transform:translateY(-2px);border-color:var(--ac);box-shadow:inset 0 3px 0 var(--ac),0 8px 24px rgba(15,27,51,.08)}
 @supports (background:color-mix(in srgb,red 5%,white)){.game{background:color-mix(in srgb,var(--ac) 7%,var(--bg));border-color:color-mix(in srgb,var(--ac) 28%,var(--line))}.cmp-card{background:color-mix(in srgb,var(--ac) 5%,var(--bg))}}
-.game-head{display:flex;gap:16px;align-items:center}
+.game-head{display:flex;gap:16px;align-items:flex-start}
+.game-heading{min-width:0}
 .game-icon{border-radius:14px;flex:none}
-.game h3{font-size:24px}
-.sub{margin:2px 0 0;color:var(--muted);font-size:16px}
-.meta{margin:6px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:16px;color:var(--muted)}
-.badge{display:inline-block;padding:1px 10px;border:1px solid var(--ac);border-radius:12px;color:var(--ac);font-size:14px;font-weight:600}
+.game h3{font-size:24px;font-weight:600}
+.sub{margin:4px 0 0;color:var(--muted);font-size:16px}
+.meta{margin:8px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:16px;line-height:1.5;color:var(--muted)}
+.game-category{color:var(--cobalt);font-weight:600}
+.badge{display:inline-block;padding:1px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-size:14px;font-weight:600;line-height:1.5}
 .badge.pre{border-style:dashed}
+.badge.beta{border-color:var(--cobalt);color:var(--cobalt)}
 .game.upcoming{border-style:dashed;background:var(--bg);--ac:var(--muted)}
-.tagline{margin:0;font-size:18px}
+.tagline{margin:0;font-size:18px;line-height:1.55}
 .price{margin:0;font-size:16px;color:var(--muted)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:20px}
-.cols h4{font-size:16px;font-family:var(--mono);font-weight:600;color:var(--ac);text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.game-details{border-top:1px solid var(--line)}
+.game-details summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;box-sizing:border-box;color:var(--cobalt);font-weight:600;cursor:pointer;list-style:none}
+.game-details summary::-webkit-details-marker{display:none}
+.game-details summary::marker{content:""}
+.game-details summary::after{content:"+";flex:none;font-family:var(--mono);font-size:20px;font-weight:400}
+.game-details[open] summary::after{content:"−"}
+.cols{display:grid;grid-template-columns:1fr;gap:16px;padding:4px 0}
+.cols h4{font-size:16px;font-family:var(--mono);font-weight:600;color:var(--ink);letter-spacing:0;margin-bottom:8px}
 .cols ol{margin:0;padding-left:20px;font-size:16px;color:var(--muted)}
 .cols li{margin-bottom:6px}
 .cols li strong{color:var(--ink);font-weight:600}
 .links{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.game .links{margin-top:auto;padding-top:4px}
 .textlink{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;max-width:100%;box-sizing:border-box;text-align:center;padding:0 20px;border-radius:10px;background:var(--cobalt);color:var(--oncobalt);text-decoration:none;font-weight:600;font-size:16px;border:1px solid var(--cobalt)}
 .btn:hover{text-decoration:underline}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn.ghost:hover{border-color:var(--cobalt);color:var(--cobalt);text-decoration:none}
-.game .btn{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.game .btn{background:var(--cobalt);border-color:var(--cobalt);color:var(--oncobalt)}
 
 /* compare */
 .cmp-wide{overflow-x:auto}
@@ -256,8 +274,8 @@ html.theme-anim,html.theme-anim *{transition:background-color .2s,color .2s,bord
 :root[data-theme="noir"] .journal-card:hover,:root[data-theme="noir"] .journal-card:focus-within{border-color:transparent;box-shadow:0 0 0 1px var(--cobalt)} }
 /* violet vignette from the top-left corner of the page (on body, not .hero, so there is no hard edge under the header) */
 :root[data-theme="noir"] body{background-image:radial-gradient(ellipse 900px 560px at 12% 0,rgba(124,84,200,.18),transparent 70%);background-repeat:no-repeat}
-/* noir: accent-coloured text inside cards is 22% toward --ink (calmer on near-black; 8.7:1 or better); icons, buttons and borders keep --ac */
-:root[data-theme="noir"] :is(.game .badge,.cols h4,.cmp-card h3,.cmp thead th){color:color-mix(in srgb,var(--a2) 78%,var(--ink))}
+/* noir: comparison accents are mixed toward the page text for contrast; game labels and badges use the shared high-contrast tokens */
+:root[data-theme="noir"] :is(.cmp-card h3,.cmp thead th){color:color-mix(in srgb,var(--a2) 78%,var(--ink))}
 /* noir: the selected cell is the lavender (9.0:1 with --bg) instead of the near-white ink */
 @media (forced-colors:none){:root[data-theme="noir"] :is(.themesw button[aria-pressed="true"],.langsw a[aria-current="true"]){background:var(--cobalt);color:var(--bg)}} /* not in forced colors: Highlight rules above must win there */
 :root[data-theme="noir"] ::selection{background:#4a3480;color:#fff}
@@ -280,7 +298,7 @@ html.theme-anim,html.theme-anim *{transition:background-color .2s,color .2s,bord
   .bar{padding-top:8px;padding-bottom:8px}
   .cmp-card dl div{grid-template-columns:96px 1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game{transition:none}.game:hover{transform:none}}
 
 /* code fences in journal posts: wrap-free block that scrolls sideways instead of widening the page */
 .prose pre{margin:0 0 1em;padding:14px 16px;overflow-x:auto;background:var(--tint);border:1px solid var(--line);border-radius:10px;max-width:100%;-webkit-overflow-scrolling:touch}

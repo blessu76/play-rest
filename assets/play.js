@@ -20,3 +20,34 @@
   });
   if(dq&&dq.addEventListener)dq.addEventListener('change',function(){if(!saved())paint(system())});
 })();
+
+(function(){
+  var filters=document.querySelector('[data-filters]'),list=document.getElementById('game-list');
+  if(!filters||!list)return;
+  var buttons=filters.querySelectorAll('button[data-filter]'),cards=list.querySelectorAll('.game[data-category]'),
+      result=document.querySelector('[data-filter-results]');
+  function update(category){
+    var shown=0;
+    for(var i=0;i<cards.length;i++){
+      var show=category==='all'||cards[i].getAttribute('data-category')===category;
+      cards[i].hidden=!show;if(show)shown++;
+    }
+    for(var j=0;j<buttons.length;j++)buttons[j].setAttribute('aria-pressed',String(buttons[j].getAttribute('data-filter')===category));
+    if(result)result.textContent=result.getAttribute('data-template').replace('{n}',String(shown));
+  }
+  for(var k=0;k<buttons.length;k++)buttons[k].addEventListener('click',function(){update(this.getAttribute('data-filter'))});
+  filters.addEventListener('keydown',function(e){
+    var keys=['ArrowLeft','ArrowRight','Home','End'];if(keys.indexOf(e.key)<0)return;
+    var current=-1;for(var i=0;i<buttons.length;i++)if(buttons[i]===e.target)current=i;
+    if(current<0)return;
+    e.preventDefault();
+    var next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(current+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;
+    buttons[next].focus();update(buttons[next].getAttribute('data-filter'));
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+    var target=document.getElementById(a.getAttribute('href').slice(1));
+    if(target&&list.contains(target)&&target.hidden)update('all');
+  });
+  update('all');filters.hidden=false;if(result)result.hidden=false;
+})();

@@ -2,6 +2,7 @@
  "games": [
   {
    "id": "iltonggi",
+   "category": "strategy",
    "name": {
     "en": "Iltonggi",
     "ko": "일통기"
@@ -178,6 +179,7 @@
   },
   {
    "id": "inkisle",
+   "category": "strategy",
    "name": {
     "en": "Inkisle",
     "ko": "잉크아일"
@@ -344,6 +346,7 @@
   },
   {
    "id": "patchland",
+   "category": "strategy",
    "name": {
     "en": "Patchland",
     "ko": "Patchland"
@@ -508,6 +511,7 @@
   },
   {
    "id": "claimball",
+   "category": "arcade",
    "name": {
     "en": "Claimball",
     "ko": "Claimball"
@@ -679,6 +683,7 @@
   },
   {
    "id": "sunmeld",
+   "category": "puzzle",
    "name": {
     "en": "Sunmeld",
     "ko": "Sunmeld"
@@ -851,6 +856,7 @@
   },
   {
    "id": "tottertop",
+   "category": "arcade",
    "name": {
     "en": "Tottertop",
     "ko": "기우뚱탑"
@@ -1028,6 +1034,7 @@
   },
   {
    "id": "mossgarden",
+   "category": "casual",
    "name": {
     "en": "Moss Garden",
     "ko": "이끼정원"
@@ -1192,6 +1199,7 @@
   },
   {
    "id": "duskblocks",
+   "category": "puzzle",
    "name": {
     "en": "Dusk Blocks",
     "ko": "블록핏"
@@ -1359,6 +1367,7 @@
   },
   {
    "id": "bottledmarbles",
+   "category": "puzzle",
    "name": {
     "en": "Bottled Marbles",
     "ko": "구슬병"
@@ -1536,6 +1545,7 @@
   },
   {
    "id": "tentrunk",
+   "category": "puzzle",
    "name": {
     "en": "Tentrunk - Camping Pack Puzzle",
     "ko": "트렁크 캠핑"
@@ -1711,6 +1721,7 @@
   },
   {
    "id": "blushlab",
+   "category": "casual",
    "name": {
     "en": "Blushlab",
     "ko": "블러쉬랩"
@@ -1878,6 +1889,7 @@
   },
   {
    "id": "todaydate",
+   "category": "casual",
    "name": {
     "en": "How’s Today",
     "ko": "오늘 어때"
@@ -2067,6 +2079,7 @@
   },
   {
    "id": "mongsil",
+   "category": "casual",
    "name": {
     "en": "Mongsil",
     "ko": "몽실이 키우기"
@@ -2270,6 +2283,7 @@
   },
   {
    "id": "petalrampart",
+   "category": "strategy",
    "name": {
     "en": "Petal Rampart",
     "ko": "꽃밭 수비대"
@@ -2418,6 +2432,7 @@
   },
   {
    "id": "stampost",
+   "category": "arcade",
    "name": {
     "en": "Stampost",
     "ko": "도장 우체국"
@@ -2599,6 +2614,7 @@
   },
   {
    "id": "shoopa",
+   "category": "puzzle",
    "name": {
     "en": "Shoopa",
     "ko": "쏙쏙 빼기"
@@ -2800,6 +2816,7 @@
   },
   {
    "id": "strawmaze",
+   "category": "strategy",
    "name": {
     "en": "Strawmaze",
     "ko": "허수아비 밭"
@@ -2940,6 +2957,7 @@
   },
   {
    "id": "acornvoy",
+   "category": "strategy",
    "name": {
     "en": "Acornvoy",
     "ko": "도토리 짐꾼"
@@ -3080,6 +3098,7 @@
   },
   {
    "id": "railthump",
+   "category": "arcade",
    "name": {
     "en": "Railthump",
     "ko": "쿵쿵 광차"
@@ -3220,6 +3239,7 @@
   },
   {
    "id": "pongdang",
+   "category": "arcade",
    "name": {
     "en": "Pongdang Lotus Hop",
     "ko": "퐁당 연꽃길"

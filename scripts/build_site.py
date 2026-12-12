@@ -57,9 +57,9 @@ except ImportError:
 
 SITE = "https://play.ipe.rest"
 KST = dt.timezone(dt.timedelta(hours=9))
-ASSET_V = "20261114e"  # keep in sync: bump when assets/play.css or play.js change
+ASSET_V = "20261212a"  # keep in sync: bump when assets/play.css or play.js change
 SITE_UPDATED = "2026-11-11"  # Last edited date for shared pages without their own source date.
-HOME_UPDATED = "2026-11-28"  # Last edited date for the home catalog, independent of the journal.
+HOME_UPDATED = "2026-12-12"  # Last edited date for the home catalog, independent of the journal.
 OPERATOR = "Davy Kim (ipe Studio)"
 TERMS_URL = "https://ipe.rest/legal/terms/"  # the common ipe() terms; the portal has no terms page of its own
 EMAIL = "ipe.haven@gmail.com"
@@ -121,6 +121,7 @@ EXCERPT_MAX = 200
 GAME_IDS = ("iltonggi", "inkisle", "patchland", "claimball", "sunmeld", "tottertop", "mossgarden", "duskblocks", "bottledmarbles",
             "tentrunk", "blushlab", "todaydate", "mongsil", "petalrampart", "stampost", "shoopa",
             "strawmaze", "acornvoy", "railthump", "pongdang")
+CATEGORY_IDS = ("strategy", "puzzle", "arcade", "casual")
 # the "which one fits" lines (choose_N in i18n) belong to a game, not to a position in the list
 CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_3", "claimball": "choose_4", "patchland": "choose_5",
               "tottertop": "choose_6", "mossgarden": "choose_7", "duskblocks": "choose_8", "bottledmarbles": "choose_9",
@@ -151,9 +152,10 @@ THEME_ICONS = (
 )
 KEYS = (
     "nav_home nav_games nav_about nav_journal nav_contact nav_privacy skip lang_label theme_label theme_light theme_dark theme_noir updated_label crumb_home "
-    "home_title home_desc hero_code hero_h1 hero_sub hero_strip_aria "
+    "home_title home_desc hero_code hero_h1 hero_sub hero_cta hero_strip_aria "
     "phil_h phil_rest phil_kept p1_h p1_p p2_h p2_p p3_h p3_p p4_h p4_p p5_h p5_p "
-    "games_h games_lead g_likes g_nots g_visit g_terms g_blog g_status g_prerelease g_live "
+    "games_h games_lead filter_aria filter_all filter_strategy filter_puzzle filter_arcade filter_casual filter_results "
+    "g_likes g_nots g_details g_visit g_terms g_blog g_status g_prerelease g_live g_testflight "
     "compare_h compare_lead compare_note compare_game row_oneline row_style row_length row_difficulty row_players "
     "row_platform row_offline row_pricing row_languages row_status "
     "choose_h choose_lead choose_go "
@@ -527,6 +529,8 @@ def load_games(root):
                 errs.append("%s: site.pages must map supported non-English source languages to the game's own site" % tag)
         if not (Path(root) / "assets" / "games" / str(g.get("icon", "-"))).is_file():
             errs.append("%s: icon file missing" % tag)
+        if g.get("category") not in CATEGORY_IDS:
+            errs.append("%s: category must be one of %s" % (tag, ", ".join(CATEGORY_IDS)))
         if not (isinstance(g.get("accent"), list) and len(g["accent"]) == 2 and all(re.match(r"^#[0-9a-fA-F]{6}$", c) for c in g["accent"])):
             errs.append("%s: accent must be two #rrggbb colors" % tag)
         brief = g.get("pros") == [] and g.get("cons") == []
@@ -795,8 +799,9 @@ def game_card(ctx, lang, g):
     t = lambda k: ctx.t(lang, k)  # noqa: E731
     pros = "".join("<li><strong>%s</strong> %s</li>" % (esc(x["h"][lang]), esc(x["p"][lang])) for x in g["pros"])
     cons = "".join("<li><strong>%s</strong> %s</li>" % (esc(x["h"][lang]), esc(x["p"][lang])) for x in g["cons"])
-    details = ('<div class="cols"><div><h4>%s</h4><ol>%s</ol></div><div><h4>%s</h4><ol>%s</ol></div></div>' %
-               (esc(t("g_likes")), pros, esc(t("g_nots")), cons)) if pros else ""
+    details = ('<details class="game-details"><summary>%s</summary><div class="cols"><div><h4>%s</h4><ol>%s</ol></div>'
+               '<div><h4>%s</h4><ol>%s</ol></div></div></details>' %
+               (esc(t("g_details")), esc(t("g_likes")), pros, esc(t("g_nots")), cons)) if pros else ""
     pricing = g["pricing"][lang]
     price = '<p class="price mono">%s</p>' % esc(pricing) if pricing != "—" else ""
     j = g.get("journal")
@@ -826,12 +831,13 @@ def game_card(ctx, lang, g):
     live = site["live"]
     status = t("g_live") if live else g["status"][lang]
     pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span> ' % esc(t("g_prerelease"))
-    return ('<article class="game" id="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
-            '<div><h3>%s</h3>%s<p class="meta"><span class="badge">%s</span> %s<span class="plat">%s</span></p></div></header>'
+    beta = '<span class="badge beta">%s</span> ' % esc(t("g_testflight")) if "testflight" in g["status"]["en"].lower() else ""
+    return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
+            '<div class="game-heading"><h3>%s</h3>%s<p class="meta"><span class="game-category">%s</span><span class="badge">%s</span> %s%s<span class="plat">%s</span></p></div></header>'
             '<p class="tagline">%s</p>%s%s%s</article>') % (
-        g["id"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
-        ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(status),
-        pre, esc(g["platform"][lang]),
+        g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
+        ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), esc(status),
+        pre, beta, esc(g["platform"][lang]),
         esc(g["tagline"][lang]), price, details,
         ('<p class="links">%s</p>' % " ".join(links)) if links else "")
 
@@ -865,19 +871,27 @@ def build_home(ctx, lang):
     t = lambda k: ctx.t(lang, k)  # noqa: E731
     cards = list(ctx.games)
     by_id = {g["id"]: g for g in cards}
-    strip = "".join('<li><a href="#%s"><img src="%s" width="64" height="64" alt="%s"></a></li>' % (
-        g["id"], esc(game_icon(g)), esc(g["name"].get(lang) or g["name"]["en"])) for g in cards)
     hero = ('<section class="hero"><div class="wrap"><p class="code mono">%s</p><h1>%s</h1><p class="hero-sub">%s</p>'
-            '<ul class="strip" aria-label="%s">%s</ul></div></section>') % (esc(t("hero_code")), esc(t("hero_h1")), esc(t("hero_sub")), esc(t("hero_strip_aria")), strip)
+            '<p class="hero-actions"><a class="btn" href="#games">%s <span aria-hidden="true">↓</span></a></p></div></section>') % (
+        esc(t("hero_code")), esc(t("hero_h1")), esc(t("hero_sub")), esc(t("hero_cta")))
+    counts = {c: sum(g["category"] == c for g in cards) for c in CATEGORY_IDS}
+    filter_buttons = "".join(
+        '<button type="button" data-filter="%s" aria-pressed="%s" aria-controls="game-list">%s <span class="filter-count" aria-hidden="true">%d</span></button>' % (
+            c, "true" if c == "all" else "false", esc(t("filter_" + c)), len(cards) if c == "all" else counts[c])
+        for c in ("all",) + CATEGORY_IDS)
+    filters = ('<div class="catalog-tools"><div class="filters" data-filters role="group" aria-label="%s" hidden>%s</div>'
+               '<p class="filter-results" data-filter-results data-template="%s" role="status" aria-live="polite" aria-atomic="true" hidden>%s</p></div>') % (
+        esc(t("filter_aria")), filter_buttons, esc(t("filter_results")), esc(t("filter_results")))
     principles = ""
     for n in range(1, 6):
         kept = "".join('<li><img src="%s" width="24" height="24" alt="">%s</li>' % (esc(game_icon(by_id[i])), esc(by_id[i]["name"][lang])) for i in PRINCIPLE_GAMES[n])
         principles += ('<li class="principle"><span class="pn mono">%s</span><div><h3>%s</h3><p>%s</p><p class="kept"><span class="mono">%s</span></p><ul class="chips">%s</ul></div></li>') % (
             num(n), esc(t("p%d_h" % n)), esc(t("p%d_p" % n)), esc(t("phil_kept")), kept)
-    phil = ('<section class="sec" id="philosophy"><div class="wrap"><h2><span class="sn mono">01</span>%s</h2><p class="rest">%s</p>'
+    phil = ('<section class="sec" id="philosophy"><div class="wrap"><h2><span class="sn mono">02</span>%s</h2><p class="rest">%s</p>'
             '<ol class="principles">%s</ol></div></section>') % (esc(t("phil_h")), esc(t("phil_rest")), principles)
-    games = ('<section class="sec tint" id="games"><div class="wrap"><h2><span class="sn mono">02</span>%s</h2><p class="lead">%s</p><div class="game-list">%s</div></div></section>') % (
-        esc(t("games_h")), esc(t("games_lead")), "".join(game_card(ctx, lang, g) for g in ctx.games))
+    games = ('<section class="sec tint" id="games"><div class="wrap"><h2><span class="sn mono">01</span>%s</h2><p class="lead">%s</p>%s'
+             '<div class="game-list" id="game-list">%s</div></div></section>') % (
+        esc(t("games_h")), esc(t("games_lead")), filters, "".join(game_card(ctx, lang, g) for g in ctx.games))
     cmp_ = ('<section class="sec" id="compare"><div class="wrap"><h2><span class="sn mono">03</span>%s</h2><p class="lead">%s</p>%s<p class="note">%s</p></div></section>') % (
         esc(t("compare_h")), esc(t("compare_lead")), compare_html(ctx, lang), esc(t("compare_note")))
     choose_items = "".join('<li><span>%s</span><a class="btn ghost" href="#%s">%s <span aria-hidden="true">→</span></a></li>' % (
@@ -911,7 +925,7 @@ def build_home(ctx, lang):
         "" if posts else " tint", num(7 if posts else 6), esc(t("ipe_h")), esc(t("ipe_p")), esc(t("ipe_studio")), esc(t("ipe_music")), esc(path_page(lang, "contact")), esc(t("ipe_contact")))
     graph = [ORG, website_ld(lang)] + [game_ld(g, lang) for g in ctx.games]
     alt = {l: path_home(l) for l in ctx.langs}
-    return path_home(lang), render(ctx, lang, path=path_home(lang), title=t("home_title"), desc=t("home_desc"), body=hero + phil + games + cmp_ + choose + made + journal + studio,
+    return path_home(lang), render(ctx, lang, path=path_home(lang), title=t("home_title"), desc=t("home_desc"), body=hero + games + phil + cmp_ + choose + made + journal + studio,
                                    graph=graph, alt=alt, updated=home_updated(ctx, lang), nav="")
 
 

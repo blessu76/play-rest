@@ -114,7 +114,7 @@ class Built(unittest.TestCase):
 
     def test_home_section_order(self):
         ids = re.findall(r'<section class="(?:hero|sec(?: tint)?)"(?: id="(\w+)")?', self.read("index.html"))
-        self.assertEqual(ids, ["", "philosophy", "games", "compare", "choose", "made", "studio"])
+        self.assertEqual(ids, ["", "games", "philosophy", "compare", "choose", "made", "studio"])
 
     def test_hero_copy_is_the_confirmed_one(self):
         self.assertIn("<h1>When the round ends, that&#x27;s enough for today.</h1>", self.read("index.html"))
@@ -289,10 +289,8 @@ class Built(unittest.TestCase):
             self.assertEqual(re.findall(r'<article class="game" id="([^"]+)"', h), list(GAMES), lang)
             self.assertEqual(h.count('data-placement="card"'), len(LIVE), lang)
             self.assertEqual(h.count('<article class="cmp-card"'), len(GAMES), lang)
-            strip = h.partition('<ul class="strip"')[2].partition("</ul>")[0]
             choose = h.partition('<ul class="choose"')[2].partition("</ul>")[0]
-            for listing in strip, choose:
-                self.assertEqual(re.findall(r'href="#([^"]+)"', listing), list(GAMES), lang)
+            self.assertEqual(re.findall(r'href="#([^"]+)"', choose), list(GAMES), lang)
             for g in self.ctx.games:
                 gid = g["id"]
                 before, _, card = h.partition('id="%s"' % gid)

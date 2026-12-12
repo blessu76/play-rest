@@ -60,7 +60,7 @@ class WithPosts(Reader):
             self.assertNotIn(JOURNAL_FIXTURES[ORDER[3]][i], sec)
             self.assertIn('href="/%sjournal/"' % pre, sec)
             ids = re.findall(r'<section class="(?:hero|sec(?: tint)?)"(?: id="(\w+)")?', h)
-            self.assertEqual(ids, ["", "philosophy", "games", "compare", "choose", "made", "journal", "studio"])
+            self.assertEqual(ids, ["", "games", "philosophy", "compare", "choose", "made", "journal", "studio"])
             nums = re.findall(r'<span class="sn mono">(\d\d)</span>', h)
             self.assertEqual(nums, ["01", "02", "03", "04", "05", "06", "07"])
 
