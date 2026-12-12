@@ -3202,7 +3202,7 @@
    },
    "site": {
     "url": "https://pongdang.ipe.rest",
-    "live": false
+    "live": true
    },
    "icon": "pongdang.png",
    "accent": [

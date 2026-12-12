@@ -20,7 +20,7 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "stampost": "https://stampost.ipe.rest/?lang=en", "shoopa": "https://shoopa.ipe.rest/?lang=en",
          "strawmaze": "https://strawmaze.ipe.rest", "acornvoy": "https://acornvoy.ipe.rest",
          "railthump": "https://railthump.ipe.rest", "pongdang": "https://pongdang.ipe.rest"}
-NOT_LIVE = ("strawmaze", "acornvoy", "railthump", "pongdang")
+NOT_LIVE = ("strawmaze", "acornvoy", "railthump")
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
 PINNED_ENGLISH = ("stampost", "shoopa")
 NOT_RELEASED_PHRASES = {

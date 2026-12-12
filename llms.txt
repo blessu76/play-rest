@@ -2,7 +2,7 @@
 
 > 20 small games from ipe(). Explore the lineup and visit official game sites as they open.
 
-play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It lists 20 games and links to 16 official game sites. The portal has no accounts or ads and collects only basic visit statistics through Google Analytics. The footer links to the common ipe() terms. The journal covers turn-based games, games for short breaks and how ipe() makes games.
+play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It lists 20 games and links to 17 official game sites. The portal has no accounts or ads and collects only basic visit statistics through Google Analytics. The footer links to the common ipe() terms. The journal covers turn-based games, games for short breaks and how ipe() makes games.
 
 ## The games
 
@@ -25,7 +25,7 @@ play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It 
 - Strawmaze: Build a maze of fences and scarecrows to protect your carrots. Status: Website in preparation. Platform: iOS · Android.
 - Acornvoy: Send squirrels past owl towers to bring acorns home before sunset. Status: Website in preparation. Platform: iOS · Android.
 - Railthump: Switch between three rails, chain crate breaks and dodge rocks as the mine cart speeds up. Status: Website in preparation. Platform: iOS · Android.
-- Pongdang Lotus Hop: Leap diagonally across lily pads and lotus flowers. Link blooms and stay ahead of the wave. Status: Website in preparation. Platform: iOS · Android.
+- [Pongdang Lotus Hop](https://pongdang.ipe.rest): Leap diagonally across lily pads and lotus flowers. Link blooms and stay ahead of the wave. Status: Coming soon. Platform: iOS · Android.
 
 ## How ipe makes games
 
