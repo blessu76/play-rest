@@ -200,6 +200,7 @@
     "p": "Las partidas son cortas y ligeras, pensadas para ratos breves."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Conquistar tierra con parches de papel",
    "style": "Tres modos: Trazar, Colocar, Extender",
@@ -242,6 +243,7 @@
     "p": "Es un juego para un jugador."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Apilar una torre que se mece",
    "style": "Apilado físico, un toque",
@@ -284,6 +286,7 @@
     "p": "El jardín tiene ocho tipos de plantas."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Un jardín que recoge rocío",
    "style": "Jardín pasivo",
@@ -326,6 +329,7 @@
     "p": "Aún está en pruebas, así que las funciones pueden cambiar antes del lanzamiento."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Borrar líneas en un tablero de 8x8",
    "style": "Puzle de bloques, tres piezas",
@@ -368,6 +372,7 @@
     "p": "Aún está en pruebas, así que las funciones pueden cambiar antes del lanzamiento."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Clasificar canicas en botellas de vidrio",
    "style": "Puzle de clasificar",
@@ -410,6 +415,7 @@
     "p": "Aún está en desarrollo, así que las funciones pueden cambiar antes del lanzamiento."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Probar maquillaje en un rostro o en tu propia foto",
    "style": "Maquillaje, dos modos",
@@ -421,6 +427,49 @@
    "pricing": "Empieza gratis. Compras dentro de la app, sin anuncios.",
    "languages": "—",
    "status": "Próximamente. En desarrollo"
+  }
+ },
+ "todaydate": {
+  "status": "Próximamente",
+  "platform": "En pruebas con TestFlight para iOS",
+  "pricing": "El juego base es gratuito. Los puntos sirven para desbloquear paquetes de escenas y adornos.",
+  "tagline": "Elige una de las tres respuestas y mira cómo continúa la escena.",
+  "pros": [
+   {
+    "h": "Tres respuestas en una cita",
+    "p": "En How’s Today, cada escena de una cita plantea una situación y tres formas de responder. Elige una y lee qué pasa después. Tu respuesta puede cambiar el rumbo de la escena."
+   },
+   {
+    "h": "Lee primero la situación",
+    "p": "Lee lo que está pasando antes de elegir. Si vuelves a encontrarte con la misma escena, prueba otra respuesta y fíjate en qué cambia."
+   },
+   {
+    "h": "Contenido adicional opcional",
+    "p": "Si quieres más escenas o adornos, puedes desbloquearlos con puntos que compres en la aplicación. Puedes jugar al juego base sin comprar nada."
+   }
+  ],
+  "cons": [
+   {
+    "h": "¿Buscas acción?",
+    "p": "El juego se centra en leer y tomar decisiones."
+   },
+   {
+    "h": "¿Quieres descargarlo hoy?",
+    "p": "La versión para iOS se está probando en TestFlight."
+   }
+  ],
+  "journal_label": "Diario de desarrollo",
+  "compare": {
+   "oneline": "Tres respuestas en una cita",
+   "style": "Historia y decisiones",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Individual",
+   "platform": "En pruebas con TestFlight para iOS",
+   "offline": "—",
+   "pricing": "El juego base es gratuito. Los puntos sirven para desbloquear paquetes de escenas y adornos.",
+   "languages": "12",
+   "status": "En pruebas con TestFlight para iOS"
   }
  },
  "tentrunk": {
@@ -452,6 +501,7 @@
     "p": "Cada viaje empieza cargando el maletero."
    }
   ],
+  "journal_label": "Diario de desarrollo",
   "compare": {
    "oneline": "Llena el maletero. Pasa la noche en el campamento.",
    "style": "Puzle de equipaje para acampar",
@@ -463,6 +513,344 @@
    "pricing": "Empieza gratis. Sin anuncios. Compras opcionales dentro del juego.",
    "languages": "—",
    "status": "Próximamente"
+  }
+ },
+ "mongsil": {
+  "status": "Beta de iOS en TestFlight",
+  "platform": "iOS TestFlight · pruebas internas en Android",
+  "pricing": "Plan de lanzamiento · Compras dentro de la aplicación. Sin anuncios.",
+  "tagline": "Dale de comer a Mongsil, juega con él y acuéstalo. Se duerme cuando necesita atención.",
+  "pros": [
+   {
+    "h": "Cuídalo a tu ritmo.",
+    "p": "Si Mongsil necesita atención mientras no estás, se queda dormido."
+   },
+   {
+    "h": "Conoce a Mongsil.",
+    "p": "Tus cuidados moldean su personalidad y el juego guarda un registro del tiempo que pasáis juntos."
+   },
+   {
+    "h": "Juega sin cuenta.",
+    "p": "Los cuidados básicos funcionan sin conexión y el progreso se guarda en tu dispositivo."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si esperas el lanzamiento en tiendas.",
+    "p": "La versión de iOS está en beta en TestFlight. El lanzamiento en tiendas sigue en preparación."
+   },
+   {
+    "h": "Si buscas multijugador.",
+    "p": "Mongsil es un juego de cuidado de mascotas para una sola persona."
+   }
+  ],
+  "journal_label": "Diario de desarrollo",
+  "compare": {
+   "oneline": "Cuidar a una pequeña mascota",
+   "style": "Simulación de cuidado de mascotas",
+   "length": "Unos minutos cada vez",
+   "difficulty": "Atiende al hambre y al cansancio de Mongsil",
+   "players": "Una persona",
+   "platform": "iOS TestFlight · pruebas internas en Android",
+   "offline": "Cuidados básicos sin conexión",
+   "pricing": "Plan de lanzamiento · Compras dentro de la aplicación. Sin anuncios.",
+   "languages": "12",
+   "status": "Beta de iOS en TestFlight"
+  }
+ },
+ "petalrampart": {
+  "status": "TestFlight",
+  "platform": "iPhone y iPad",
+  "pricing": "Plan de lanzamiento · Jardines base gratis, paquete de jardines de temporada opcional",
+  "tagline": "Desde ratones de campo hasta elefantes, los animales recorren el camino de tierra hacia tu jardín. Coloca torres junto al camino, fusiona las iguales y protege hasta la última flor.",
+  "pros": [
+   {
+    "h": "Defiende el camino",
+    "p": "Coloca torres en las casillas junto al camino de tierra. Elegir qué torre va en cada sitio es parte del plan."
+   },
+   {
+    "h": "Fusiona y mejora",
+    "p": "Combina dos torres del mismo tipo y nivel para subir un nivel, hasta el nivel 7."
+   },
+   {
+    "h": "Jardines que defender",
+    "p": "Los tres jardines base son gratuitos. Defiende uno para abrir el siguiente."
+   }
+  ],
+  "cons": [
+   {
+    "h": "¿Buscas una descarga pública?",
+    "p": "La versión para iOS está en pruebas internas de TestFlight."
+   },
+   {
+    "h": "¿Buscas multijugador?",
+    "p": "La defensa del jardín es para un solo jugador."
+   }
+  ],
+  "compare": {
+   "oneline": "Defensa de torres en un jardín",
+   "style": "Tres torres",
+   "length": "Un jardín por ronda",
+   "difficulty": "Coloca y combina torres según los animales que lleguen",
+   "players": "Un jugador",
+   "platform": "iPhone y iPad",
+   "offline": "Por anunciar",
+   "pricing": "Plan de lanzamiento · Jardines base gratis, paquete de jardines de temporada opcional",
+   "languages": "2",
+   "status": "TestFlight"
+  }
+ },
+ "stampost": {
+  "status": "Próximamente",
+  "platform": "iOS (TestFlight interno) · Android",
+  "pricing": "Precio por anunciar",
+  "tagline": "Combina sellos y envía cartas.",
+  "pros": [
+   {
+    "h": "Clasifica por sello",
+    "p": "Toca el sello del primer sobre."
+   },
+   {
+    "h": "Partidas de 45 segundos",
+    "p": "Envía juntos los sobres seguidos con el mismo sello para ganar más puntos."
+   },
+   {
+    "h": "¿Puedo jugar sin conexión?",
+    "p": "El juego para móviles funciona sin conexión y no tiene anuncios."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Decisiones rápidas",
+    "p": "La oficina de correos cierra si la fila supera las seis cartas."
+   },
+   {
+    "h": "Toques incorrectos",
+    "p": "Un toque equivocado resta 2 puntos. Tu puntuación nunca baja de 0."
+   }
+  ],
+  "compare": {
+   "oneline": "Combina sellos y envía cartas.",
+   "style": "Clasificación de correo",
+   "length": "Partidas de 45 segundos",
+   "difficulty": "Envía lotes del mismo sello antes de que se llene la fila",
+   "players": "Un jugador",
+   "platform": "iOS (TestFlight interno) · Android",
+   "offline": "Sí, en la app",
+   "pricing": "Precio por anunciar",
+   "languages": "12 idiomas",
+   "status": "Próximamente"
+  }
+ },
+ "shoopa": {
+  "status": "Próximamente",
+  "platform": "iOS TestFlight y pruebas en Android",
+  "pricing": "Plan de lanzamiento · Gratis, sin anuncios. Una compra opcional dentro de la app cambia el aspecto de los bloques.",
+  "tagline": "Toca un bloque cuando su flecha tenga el camino libre. Busca el orden adecuado y despeja el tablero pieza a pieza.",
+  "pros": [
+   {
+    "h": "Encuentra un camino libre",
+    "p": "El bloque puede salir si todas las casillas hacia las que apunta la flecha están libres hasta el borde."
+   },
+   {
+    "h": "Encadena jugadas en 0,9 s",
+    "p": "Retira otro bloque en los 0,9 segundos siguientes para mantener el combo. Si tocas un bloque atascado, el combo se corta."
+   },
+   {
+    "h": "Tres corazones y dos pistas",
+    "p": "Pierdes un corazón si tocas una flecha bloqueada. Puedes volver a intentar el mismo tablero gratis."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si quieres jugar en el navegador.",
+    "p": "La versión web está en preparación. Por ahora se juega en versiones de prueba para iOS y Android."
+   },
+   {
+    "h": "Si quieres una lista de funciones terminada.",
+    "p": "Aún está en pruebas, así que las funciones pueden cambiar antes del lanzamiento."
+   }
+  ],
+  "journal_label": "Diario de desarrollo",
+  "compare": {
+   "oneline": "Puzle de bloques con flechas",
+   "style": "Puzle de flechas",
+   "length": "Un tablero cada vez",
+   "difficulty": "Tocar un bloque obstruido cuesta un corazón",
+   "players": "Un jugador",
+   "platform": "iOS TestFlight y pruebas en Android",
+   "offline": "Por anunciar",
+   "pricing": "Plan de lanzamiento · Gratis, sin anuncios. Una compra opcional dentro de la app cambia el aspecto de los bloques.",
+   "languages": "12",
+   "status": "Próximamente. TestFlight y pruebas en Android"
+  }
+ },
+ "strawmaze": {
+  "status": "Sitio web en preparación",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Construye un laberinto de vallas y espantapájaros para proteger tus zanahorias.",
+  "pros": [
+   {
+    "h": "Traza el camino.",
+    "p": "Toca las casillas del campo para colocar cercas y espantapájaros. La línea punteada señala la ruta de los enemigos terrestres."
+   },
+   {
+    "h": "Prepárate para cada oleada.",
+    "p": "Al alargar el camino, las defensas tienen más tiempo para atacar. Puedes mejorarlas entre oleadas o poner la batalla al doble de velocidad."
+   },
+   {
+    "h": "Salva las zanahorias.",
+    "p": "Resiste las oleadas. El número de zanahorias que queden determina tus estrellas."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si buscas acción inmediata.",
+    "p": "Gran parte del juego consiste en decidir qué construir y dónde antes de llamar a la siguiente oleada."
+   },
+   {
+    "h": "Si quieres cerrar el campo por completo.",
+    "p": "La ruta terrestre debe seguir abierta y los cuervos pueden sobrevolar el laberinto."
+   }
+  ],
+  "compare": {
+   "oneline": "Construye un laberinto de vallas y espantapájaros para proteger tus zanahorias.",
+   "style": "Defensa de torres con laberintos",
+   "length": "8 oleadas en el primer campo",
+   "difficulty": "Diseña rutas y mejora las defensas entre oleadas",
+   "players": "Un jugador",
+   "platform": "iOS · Android",
+   "offline": "Por anunciar",
+   "pricing": "Por anunciar",
+   "languages": "Por anunciar",
+   "status": "Sitio web en preparación"
+  }
+ },
+ "acornvoy": {
+  "status": "Sitio web en preparación",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Envía ardillas más allá de las torres de búhos para traer bellotas antes del anochecer.",
+  "pros": [
+   {
+    "h": "Envía la expedición.",
+    "p": "Gasta bayas para enviar a tus exploradores más allá de las torres de búhos. Lleva las bellotas al granero antes del anochecer."
+   },
+   {
+    "h": "Cambia de ruta.",
+    "p": "Toca el poste en un cruce para que el equipo tome otro sendero."
+   },
+   {
+    "h": "Toca el tambor.",
+    "p": "El tambor acelera al equipo durante unos instantes para ayudarlo a cruzar zonas peligrosas."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si quieres construir torres.",
+    "p": "Aquí guías a la expedición por el camino que vigilan las torres."
+   },
+   {
+    "h": "Si prefieres planear sin prisa.",
+    "p": "El sol sigue bajando mientras eliges rutas y envías al equipo."
+   }
+  ],
+  "compare": {
+   "oneline": "Envía ardillas más allá de las torres de búhos para traer bellotas antes del anochecer.",
+   "style": "Defensa de torres inversa",
+   "length": "Límites de los tres primeros niveles · 75, 85 y 95 segundos",
+   "difficulty": "Elige rutas y decide cuándo tocar el tambor",
+   "players": "Un jugador",
+   "platform": "iOS · Android",
+   "offline": "Por anunciar",
+   "pricing": "Por anunciar",
+   "languages": "Por anunciar",
+   "status": "Sitio web en preparación"
+  }
+ },
+ "railthump": {
+  "status": "Sitio web en preparación",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Cambia entre tres vías, rompe cajas en cadena y esquiva rocas mientras la vagoneta acelera.",
+  "pros": [
+   {
+    "h": "Dos botones, tres vías.",
+    "p": "Toca a izquierda o derecha para mover la vagoneta una vía y esquivar las rocas."
+   },
+   {
+    "h": "Rompe cajas en cadena.",
+    "p": "Un golpe puede romper cajas contiguas de la misma fila. Rompe cajas en filas consecutivas para mantener la racha."
+   },
+   {
+    "h": "Elige una meta o supera tu marca.",
+    "p": "Completa misiones cronometradas de cajas, rachas o esquives, o suma puntos mientras se acelera la partida sin fin."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si buscas un rompecabezas por turnos.",
+    "p": "La vagoneta sigue avanzando mientras eliges la vía."
+   },
+   {
+    "h": "Si quieres un ritmo constante.",
+    "p": "Los choques con rocas cuestan corazones y en el modo sin fin cada vez vas más rápido."
+   }
+  ],
+  "compare": {
+   "oneline": "Cambia entre tres vías, rompe cajas en cadena y esquiva rocas mientras la vagoneta acelera.",
+   "style": "Acción en vagoneta",
+   "length": "Misiones de 45, 60 o 75 segundos y modo sin fin",
+   "difficulty": "Rachas de cajas, esquives ajustados y aceleración",
+   "players": "Un jugador",
+   "platform": "iOS · Android",
+   "offline": "Por anunciar",
+   "pricing": "Por anunciar",
+   "languages": "Por anunciar",
+   "status": "Sitio web en preparación"
+  }
+ },
+ "pongdang": {
+  "status": "Sitio web en preparación",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Salta en diagonal de hoja en hoja y de loto en loto. Encadena flores y mantente por delante de la ola.",
+  "pros": [
+   {
+    "h": "Salta con dos botones.",
+    "p": "Toca a izquierda o derecha para saltar en diagonal a una hoja o flor de loto."
+   },
+   {
+    "h": "Haz que florezca el siguiente loto.",
+    "p": "Al aterrizar en una flor se abren los capullos cercanos de la siguiente fila. En el aire puedes preparar el próximo salto válido."
+   },
+   {
+    "h": "Elige tu objetivo.",
+    "p": "Las misiones cronometradas ponen a prueba la distancia, las rachas de flores o la recogida de pétalos. El modo sin fin registra cuánto avanzas."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si quieres pensar entre salto y salto.",
+    "p": "Una ola persigue a la rana y se acelera durante la partida."
+   },
+   {
+    "h": "Si quieres aterrizar en cualquier casilla.",
+    "p": "Saltar al agua, fuera del tablero o a un capullo cerrado termina la partida."
+   }
+  ],
+  "compare": {
+   "oneline": "Saltos en diagonal por el estanque",
+   "style": "Saltos en el estanque",
+   "length": "Misiones de 35, 45 o 60 segundos y modo sin fin",
+   "difficulty": "Encadena flores mientras la ola se acelera",
+   "players": "Un jugador",
+   "platform": "iOS · Android",
+   "offline": "Por anunciar",
+   "pricing": "Por anunciar",
+   "languages": "Por anunciar",
+   "status": "Sitio web en preparación"
   }
  }
 }

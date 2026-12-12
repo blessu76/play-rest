@@ -114,21 +114,23 @@
      "ko": "블로그"
     },
     "url": {
-     "en": "https://iltonggi.ipe.rest/blog/",
+     "en": "https://iltonggi.ipe.rest/blog/?lang=en",
      "ko": "https://iltonggi.ipe.rest/ko/blog/",
      "ja": "https://iltonggi.ipe.rest/ja/blog/",
      "zh": "https://iltonggi.ipe.rest/zh/blog/",
      "es": "https://iltonggi.ipe.rest/es/blog/",
-     "pt": "https://iltonggi.ipe.rest/pt/blog/",
+     "pt": "https://iltonggi.ipe.rest/pt-BR/journal/",
      "id": "https://iltonggi.ipe.rest/id/blog/",
      "ru": "https://iltonggi.ipe.rest/ru/blog/",
      "vi": "https://iltonggi.ipe.rest/vi/blog/",
      "fr": "https://iltonggi.ipe.rest/fr/blog/",
-     "de": "https://iltonggi.ipe.rest/de/blog/"
+     "de": "https://iltonggi.ipe.rest/de/blog/",
+     "zh-Hant": "https://iltonggi.ipe.rest/zh-Hant/journal/",
+     "th": "https://iltonggi.ipe.rest/th/journal/",
+     "tr": "https://iltonggi.ipe.rest/tr/journal/"
     },
     "feed": {
-     "en": "https://iltonggi.ipe.rest/blog/feed.xml",
-     "ko": "https://iltonggi.ipe.rest/blog/feed.xml"
+     "en": "https://iltonggi.ipe.rest/blog/feed.xml"
     }
    },
    "compare": {
@@ -282,11 +284,15 @@
      "ja": "https://inkisle.ipe.rest/ja/journal/",
      "zh": "https://inkisle.ipe.rest/zh/journal/",
      "es": "https://inkisle.ipe.rest/es/journal/",
-     "pt": "https://inkisle.ipe.rest/pt/journal/",
+     "pt": "https://inkisle.ipe.rest/pt-BR/journal/",
      "id": "https://inkisle.ipe.rest/id/journal/",
      "ru": "https://inkisle.ipe.rest/ru/journal/",
      "fr": "https://inkisle.ipe.rest/fr/journal/",
-     "de": "https://inkisle.ipe.rest/de/journal/"
+     "de": "https://inkisle.ipe.rest/de/journal/",
+     "zh-Hant": "https://inkisle.ipe.rest/zh-Hant/journal/",
+     "th": "https://inkisle.ipe.rest/th/journal/",
+     "vi": "https://inkisle.ipe.rest/vi/journal/",
+     "tr": "https://inkisle.ipe.rest/tr/journal/"
     },
     "feed": {
      "en": "https://inkisle.ipe.rest/journal/feed.xml",
@@ -437,7 +443,26 @@
     "en": "https://patchland.ipe.rest/terms/",
     "ko": "https://patchland.ipe.rest/ko/terms/"
    },
-   "journal": null,
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://patchland.ipe.rest/journal/",
+     "ko": "https://patchland.ipe.rest/ko/journal/",
+     "ja": "https://patchland.ipe.rest/ja/journal/",
+     "zh-Hant": "https://patchland.ipe.rest/zh-Hant/journal/",
+     "es": "https://patchland.ipe.rest/es/journal/",
+     "pt": "https://patchland.ipe.rest/pt-BR/journal/",
+     "fr": "https://patchland.ipe.rest/fr/journal/",
+     "de": "https://patchland.ipe.rest/de/journal/",
+     "id": "https://patchland.ipe.rest/id/journal/",
+     "th": "https://patchland.ipe.rest/th/journal/",
+     "vi": "https://patchland.ipe.rest/vi/journal/",
+     "tr": "https://patchland.ipe.rest/tr/journal/"
+    }
+   },
    "compare": {
     "oneline": {
      "en": "Claiming land with paper patches",
@@ -577,6 +602,10 @@
      }
     }
    ],
+   "privacy": {
+    "en": "https://claimball.ipe.rest/privacy/",
+    "ko": "https://claimball.ipe.rest/ko/privacy/"
+   },
    "terms": {
     "en": "https://claimball.ipe.rest/terms/",
     "ko": "https://claimball.ipe.rest/ko/terms/"
@@ -587,8 +616,18 @@
      "ko": "저널"
     },
     "url": {
-     "en": "https://claimball.ipe.rest/journal/",
-     "ko": "https://claimball.ipe.rest/ko/journal/"
+     "en": "https://claimball.ipe.rest/journal/?lang=en",
+     "ko": "https://claimball.ipe.rest/ko/journal/",
+     "ja": "https://claimball.ipe.rest/ja/journal/",
+     "zh-Hant": "https://claimball.ipe.rest/zh-Hant/journal/",
+     "es": "https://claimball.ipe.rest/es/journal/",
+     "pt": "https://claimball.ipe.rest/pt-BR/journal/",
+     "fr": "https://claimball.ipe.rest/fr/journal/",
+     "de": "https://claimball.ipe.rest/de/journal/",
+     "id": "https://claimball.ipe.rest/id/journal/",
+     "th": "https://claimball.ipe.rest/th/journal/",
+     "vi": "https://claimball.ipe.rest/vi/journal/",
+     "tr": "https://claimball.ipe.rest/tr/journal/"
     },
     "feed": {
      "en": "https://claimball.ipe.rest/journal/feed.xml",
@@ -739,6 +778,10 @@
     "en": "https://sunmeld.ipe.rest/terms/",
     "ko": "https://sunmeld.ipe.rest/ko/terms/"
    },
+   "privacy": {
+    "en": "https://sunmeld.ipe.rest/privacy/",
+    "ko": "https://sunmeld.ipe.rest/ko/privacy/"
+   },
    "journal": {
     "label": {
      "en": "Journal",
@@ -746,7 +789,17 @@
     },
     "url": {
      "en": "https://sunmeld.ipe.rest/journal/",
-     "ko": "https://sunmeld.ipe.rest/ko/journal/"
+     "ko": "https://sunmeld.ipe.rest/ko/journal/",
+     "ja": "https://sunmeld.ipe.rest/ja/journal/",
+     "zh-Hant": "https://sunmeld.ipe.rest/zh-Hant/journal/",
+     "es": "https://sunmeld.ipe.rest/es/journal/",
+     "pt": "https://sunmeld.ipe.rest/pt-BR/journal/",
+     "fr": "https://sunmeld.ipe.rest/fr/journal/",
+     "de": "https://sunmeld.ipe.rest/de/journal/",
+     "id": "https://sunmeld.ipe.rest/id/journal/",
+     "th": "https://sunmeld.ipe.rest/th/journal/",
+     "vi": "https://sunmeld.ipe.rest/vi/journal/",
+     "tr": "https://sunmeld.ipe.rest/tr/journal/"
     },
     "feed": {
      "en": "https://sunmeld.ipe.rest/journal/feed.xml",
@@ -938,7 +991,40 @@
     "en": "https://tottertop.ipe.rest/terms/",
     "ko": "https://tottertop.ipe.rest/ko/terms/"
    },
-   "journal": null
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://tottertop.ipe.rest/journal/",
+     "ko": "https://tottertop.ipe.rest/ko/journal/",
+     "ja": "https://tottertop.ipe.rest/ja/journal/",
+     "zh-Hant": "https://tottertop.ipe.rest/zh-Hant/journal/",
+     "es": "https://tottertop.ipe.rest/es/journal/",
+     "pt": "https://tottertop.ipe.rest/pt-BR/journal/",
+     "fr": "https://tottertop.ipe.rest/fr/journal/",
+     "de": "https://tottertop.ipe.rest/de/journal/",
+     "id": "https://tottertop.ipe.rest/id/journal/",
+     "th": "https://tottertop.ipe.rest/th/journal/",
+     "vi": "https://tottertop.ipe.rest/vi/journal/",
+     "tr": "https://tottertop.ipe.rest/tr/journal/"
+    },
+    "feed": {
+     "en": "https://tottertop.ipe.rest/journal/feed.xml",
+     "ko": "https://tottertop.ipe.rest/ko/journal/feed.xml",
+     "ja": "https://tottertop.ipe.rest/ja/journal/feed.xml",
+     "zh-Hant": "https://tottertop.ipe.rest/zh-Hant/journal/feed.xml",
+     "es": "https://tottertop.ipe.rest/es/journal/feed.xml",
+     "pt": "https://tottertop.ipe.rest/pt-BR/journal/feed.xml",
+     "fr": "https://tottertop.ipe.rest/fr/journal/feed.xml",
+     "de": "https://tottertop.ipe.rest/de/journal/feed.xml",
+     "id": "https://tottertop.ipe.rest/id/journal/feed.xml",
+     "th": "https://tottertop.ipe.rest/th/journal/feed.xml",
+     "vi": "https://tottertop.ipe.rest/vi/journal/feed.xml",
+     "tr": "https://tottertop.ipe.rest/tr/journal/feed.xml"
+    }
+   }
   },
   {
    "id": "mossgarden",
@@ -1079,7 +1165,30 @@
     }
    },
    "terms": null,
-   "journal": null
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://mossgarden.ipe.rest/journal/",
+     "ko": "https://mossgarden.ipe.rest/ko/journal/",
+     "ja": "https://mossgarden.ipe.rest/ja/journal/",
+     "zh-Hant": "https://mossgarden.ipe.rest/zh-Hant/journal/",
+     "es": "https://mossgarden.ipe.rest/es/journal/",
+     "pt": "https://mossgarden.ipe.rest/pt-BR/journal/",
+     "fr": "https://mossgarden.ipe.rest/fr/journal/",
+     "de": "https://mossgarden.ipe.rest/de/journal/",
+     "id": "https://mossgarden.ipe.rest/id/journal/",
+     "th": "https://mossgarden.ipe.rest/th/journal/",
+     "vi": "https://mossgarden.ipe.rest/vi/journal/",
+     "tr": "https://mossgarden.ipe.rest/tr/journal/"
+    },
+    "feed": {
+     "en": "https://mossgarden.ipe.rest/journal/feed.xml",
+     "ko": "https://mossgarden.ipe.rest/ko/journal/feed.xml"
+    }
+   }
   },
   {
    "id": "duskblocks",
@@ -1181,7 +1290,30 @@
     "en": "https://duskblocks.ipe.rest/terms/",
     "ko": "https://duskblocks.ipe.rest/ko/terms/"
    },
-   "journal": null,
+   "privacy": {
+    "en": "https://duskblocks.ipe.rest/privacy/",
+    "ko": "https://duskblocks.ipe.rest/ko/privacy/"
+   },
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://duskblocks.ipe.rest/journal/",
+     "ko": "https://duskblocks.ipe.rest/ko/journal/",
+     "ja": "https://duskblocks.ipe.rest/ja/journal/",
+     "zh-Hant": "https://duskblocks.ipe.rest/zh-Hant/journal/",
+     "es": "https://duskblocks.ipe.rest/es/journal/",
+     "pt": "https://duskblocks.ipe.rest/pt-BR/journal/",
+     "fr": "https://duskblocks.ipe.rest/fr/journal/",
+     "de": "https://duskblocks.ipe.rest/de/journal/",
+     "id": "https://duskblocks.ipe.rest/id/journal/",
+     "th": "https://duskblocks.ipe.rest/th/journal/",
+     "vi": "https://duskblocks.ipe.rest/vi/journal/",
+     "tr": "https://duskblocks.ipe.rest/tr/journal/"
+    }
+   },
    "compare": {
     "oneline": {
      "en": "Clearing lines on an 8x8 board",
@@ -1325,7 +1457,40 @@
     "en": "https://bottledmarbles.ipe.rest/terms/",
     "ko": "https://bottledmarbles.ipe.rest/ko/terms/"
    },
-   "journal": null,
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://bottledmarbles.ipe.rest/journal/",
+     "ko": "https://bottledmarbles.ipe.rest/ko/journal/",
+     "ja": "https://bottledmarbles.ipe.rest/ja/journal/",
+     "zh-Hant": "https://bottledmarbles.ipe.rest/zh-Hant/journal/",
+     "es": "https://bottledmarbles.ipe.rest/es/journal/",
+     "pt": "https://bottledmarbles.ipe.rest/pt-BR/journal/",
+     "fr": "https://bottledmarbles.ipe.rest/fr/journal/",
+     "de": "https://bottledmarbles.ipe.rest/de/journal/",
+     "id": "https://bottledmarbles.ipe.rest/id/journal/",
+     "th": "https://bottledmarbles.ipe.rest/th/journal/",
+     "vi": "https://bottledmarbles.ipe.rest/vi/journal/",
+     "tr": "https://bottledmarbles.ipe.rest/tr/journal/"
+    },
+    "feed": {
+     "en": "https://bottledmarbles.ipe.rest/journal/feed.xml",
+     "ko": "https://bottledmarbles.ipe.rest/ko/journal/feed.xml",
+     "ja": "https://bottledmarbles.ipe.rest/ja/journal/feed.xml",
+     "zh-Hant": "https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml",
+     "es": "https://bottledmarbles.ipe.rest/es/journal/feed.xml",
+     "pt": "https://bottledmarbles.ipe.rest/pt-BR/journal/feed.xml",
+     "fr": "https://bottledmarbles.ipe.rest/fr/journal/feed.xml",
+     "de": "https://bottledmarbles.ipe.rest/de/journal/feed.xml",
+     "id": "https://bottledmarbles.ipe.rest/id/journal/feed.xml",
+     "th": "https://bottledmarbles.ipe.rest/th/journal/feed.xml",
+     "vi": "https://bottledmarbles.ipe.rest/vi/journal/feed.xml",
+     "tr": "https://bottledmarbles.ipe.rest/tr/journal/feed.xml"
+    }
+   },
    "compare": {
     "oneline": {
      "en": "Sorting marbles into glass bottles",
@@ -1481,7 +1646,26 @@
     "vi": "https://tentrunk.ipe.rest/vi/terms/",
     "tr": "https://tentrunk.ipe.rest/tr/terms/"
    },
-   "journal": null,
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://tentrunk.ipe.rest/journal/?lang=en",
+     "ko": "https://tentrunk.ipe.rest/ko/journal/",
+     "ja": "https://tentrunk.ipe.rest/ja/journal/",
+     "zh-Hant": "https://tentrunk.ipe.rest/zh-Hant/journal/",
+     "es": "https://tentrunk.ipe.rest/es/journal/",
+     "pt": "https://tentrunk.ipe.rest/pt-BR/journal/",
+     "fr": "https://tentrunk.ipe.rest/fr/journal/",
+     "de": "https://tentrunk.ipe.rest/de/journal/",
+     "id": "https://tentrunk.ipe.rest/id/journal/",
+     "th": "https://tentrunk.ipe.rest/th/journal/",
+     "vi": "https://tentrunk.ipe.rest/vi/journal/",
+     "tr": "https://tentrunk.ipe.rest/tr/journal/"
+    }
+   },
    "compare": {
     "oneline": {
      "en": "Pack the trunk. Stay the night.",
@@ -1625,7 +1809,30 @@
     "en": "https://blushlab.ipe.rest/terms/",
     "ko": "https://blushlab.ipe.rest/ko/terms/"
    },
-   "journal": null,
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://blushlab.ipe.rest/journal/",
+     "ko": "https://blushlab.ipe.rest/ko/journal/",
+     "ja": "https://blushlab.ipe.rest/ja/journal/",
+     "zh-Hant": "https://blushlab.ipe.rest/zh-Hant/journal/",
+     "es": "https://blushlab.ipe.rest/es/journal/",
+     "pt": "https://blushlab.ipe.rest/pt-BR/journal/",
+     "fr": "https://blushlab.ipe.rest/fr/journal/",
+     "de": "https://blushlab.ipe.rest/de/journal/",
+     "id": "https://blushlab.ipe.rest/id/journal/",
+     "th": "https://blushlab.ipe.rest/th/journal/",
+     "vi": "https://blushlab.ipe.rest/vi/journal/",
+     "tr": "https://blushlab.ipe.rest/tr/journal/"
+    },
+    "feed": {
+     "en": "https://blushlab.ipe.rest/journal/feed.xml",
+     "ko": "https://blushlab.ipe.rest/ko/journal/feed.xml"
+    }
+   },
    "compare": {
     "oneline": {
      "en": "Trying makeup on a face or your own photo",
@@ -1668,6 +1875,1460 @@
      "ko": "출시 예정. 개발 중"
     }
    }
+  },
+  {
+   "id": "todaydate",
+   "name": {
+    "en": "How’s Today",
+    "ko": "오늘 어때"
+   },
+   "sub": {
+    "en": "How’s Today",
+    "ko": "오늘 어때"
+   },
+   "site": {
+    "url": "https://todaydate.ipe.rest",
+    "live": true,
+    "localized_paths": true
+   },
+   "icon": "todaydate.png",
+   "accent": [
+    "#40584a",
+    "#a4b5a4"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Narrative",
+    "Casual"
+   ],
+   "status": {
+    "en": "Coming soon",
+    "ko": "출시 예정"
+   },
+   "platform": {
+    "en": "iOS TestFlight in progress",
+    "ko": "iOS TestFlight 진행 중"
+   },
+   "pricing": {
+    "en": "The basic game is free. Points can unlock extra scene packs and decorations.",
+    "ko": "기본 게임은 무료입니다. 포인트로 추가 장면 팩과 꾸미기 아이템을 열 수 있습니다."
+   },
+   "tagline": {
+    "en": "Pick one of three replies and see how the scene unfolds.",
+    "ko": "세 가지 답 중 하나를 골라 장면이 어떻게 이어지는지 봅니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Three choices on a date",
+      "ko": "데이트에서 고르는 세 가지 답"
+     },
+     "p": {
+      "en": "In How’s Today, a date scene presents a moment and three ways to respond. Pick one, then read what happens next. The response can change how the scene unfolds.",
+      "ko": "「오늘 어때」에서는 데이트 장면마다 상황과 세 가지 답이 나옵니다. 하나를 고르면 다음 이야기를 읽을 수 있습니다. 어떤 답을 고르느냐에 따라 장면의 흐름이 달라질 수 있습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Start with the situation",
+      "ko": "상황을 먼저 읽기"
+     },
+     "p": {
+      "en": "Read the setup before you choose. On another playthrough, try a different reply and see what changes.",
+      "ko": "답을 고르기 전에 어떤 상황인지 읽어 보세요. 다음에 같은 장면을 만나면 다른 답을 골라 무엇이 달라지는지 볼 수 있습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Optional extras",
+      "ko": "원할 때 여는 추가 콘텐츠"
+     },
+     "p": {
+      "en": "If you want more scenes or decorations, you can unlock them with points bought in the app. You can still play the basic game without making a purchase.",
+      "ko": "장면이나 꾸미기 아이템을 더 원하면 앱에서 구매한 포인트로 열 수 있습니다. 구매 없이도 기본 게임을 플레이할 수 있습니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Looking for action?",
+      "ko": "액션을 원한다면"
+     },
+     "p": {
+      "en": "The game focuses on reading and making choices.",
+      "ko": "이야기를 읽고 선택하는 게임입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Want to download it today?",
+      "ko": "오늘 다운로드하고 싶다면"
+     },
+     "p": {
+      "en": "The iOS build is in TestFlight.",
+      "ko": "iOS 빌드를 TestFlight에서 테스트 중입니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://todaydate.ipe.rest/en/privacy/",
+    "ko": "https://todaydate.ipe.rest/ko/privacy/",
+    "ja": "https://todaydate.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://todaydate.ipe.rest/zh-hant/privacy/",
+    "es": "https://todaydate.ipe.rest/es/privacy/",
+    "pt": "https://todaydate.ipe.rest/pt-br/privacy/",
+    "fr": "https://todaydate.ipe.rest/fr/privacy/",
+    "de": "https://todaydate.ipe.rest/de/privacy/",
+    "id": "https://todaydate.ipe.rest/id/privacy/",
+    "th": "https://todaydate.ipe.rest/th/privacy/",
+    "vi": "https://todaydate.ipe.rest/vi/privacy/",
+    "tr": "https://todaydate.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://todaydate.ipe.rest/en/terms/",
+    "ko": "https://todaydate.ipe.rest/ko/terms/",
+    "ja": "https://todaydate.ipe.rest/ja/terms/",
+    "zh-Hant": "https://todaydate.ipe.rest/zh-hant/terms/",
+    "es": "https://todaydate.ipe.rest/es/terms/",
+    "pt": "https://todaydate.ipe.rest/pt-br/terms/",
+    "fr": "https://todaydate.ipe.rest/fr/terms/",
+    "de": "https://todaydate.ipe.rest/de/terms/",
+    "id": "https://todaydate.ipe.rest/id/terms/",
+    "th": "https://todaydate.ipe.rest/th/terms/",
+    "vi": "https://todaydate.ipe.rest/vi/terms/",
+    "tr": "https://todaydate.ipe.rest/tr/terms/"
+   },
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://todaydate.ipe.rest/journal/",
+     "ko": "https://todaydate.ipe.rest/ko/journal/",
+     "ja": "https://todaydate.ipe.rest/ja/journal/",
+     "zh-Hant": "https://todaydate.ipe.rest/zh-hant/journal/",
+     "es": "https://todaydate.ipe.rest/es/journal/",
+     "pt": "https://todaydate.ipe.rest/pt-br/journal/",
+     "fr": "https://todaydate.ipe.rest/fr/journal/",
+     "de": "https://todaydate.ipe.rest/de/journal/",
+     "id": "https://todaydate.ipe.rest/id/journal/",
+     "th": "https://todaydate.ipe.rest/th/journal/",
+     "vi": "https://todaydate.ipe.rest/vi/journal/",
+     "tr": "https://todaydate.ipe.rest/tr/journal/"
+    }
+   },
+   "compare": {
+    "oneline": {
+     "en": "Three choices on a date",
+     "ko": "데이트에서 고르는 세 가지 답"
+    },
+    "style": {
+     "en": "Story and choices",
+     "ko": "이야기와 선택"
+    },
+    "length": {
+     "en": "—",
+     "ko": "—"
+    },
+    "difficulty": {
+     "en": "—",
+     "ko": "—"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS TestFlight in progress",
+     "ko": "iOS TestFlight 진행 중"
+    },
+    "offline": {
+     "en": "—",
+     "ko": "—"
+    },
+    "pricing": {
+     "en": "The basic game is free. Points can unlock extra scene packs and decorations.",
+     "ko": "기본 게임은 무료입니다. 포인트로 추가 장면 팩과 꾸미기 아이템을 열 수 있습니다."
+    },
+    "languages": {
+     "en": "12",
+     "ko": "12"
+    },
+    "status": {
+     "en": "iOS TestFlight in progress",
+     "ko": "iOS TestFlight 진행 중"
+    }
+   }
+  },
+  {
+   "id": "mongsil",
+   "name": {
+    "en": "Mongsil",
+    "ko": "몽실이 키우기"
+   },
+   "sub": {
+    "en": "Mongsil",
+    "ko": "몽실이 키우기 · Mongsil"
+   },
+   "site": {
+    "url": "https://mongsil.ipe.rest/en/",
+    "live": true,
+    "pages": {
+     "ko": "https://mongsil.ipe.rest/",
+     "ja": "https://mongsil.ipe.rest/ja/",
+     "zh-Hant": "https://mongsil.ipe.rest/zh-Hant/",
+     "es": "https://mongsil.ipe.rest/es/",
+     "pt": "https://mongsil.ipe.rest/pt-BR/",
+     "fr": "https://mongsil.ipe.rest/fr/",
+     "de": "https://mongsil.ipe.rest/de/",
+     "id": "https://mongsil.ipe.rest/id/",
+     "th": "https://mongsil.ipe.rest/th/",
+     "vi": "https://mongsil.ipe.rest/vi/",
+     "tr": "https://mongsil.ipe.rest/tr/"
+    }
+   },
+   "bundle": "rest.ipe.mongsil",
+   "icon": "mongsil.png",
+   "accent": [
+    "#93495d",
+    "#eeaebe"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Simulation"
+   ],
+   "beta": true,
+   "status": {
+    "en": "iOS TestFlight beta",
+    "ko": "iOS TestFlight 베타"
+   },
+   "platform": {
+    "en": "iOS TestFlight · Android internal testing",
+    "ko": "iOS TestFlight · Android 내부 테스트"
+   },
+   "pricing": {
+    "en": "Launch plan · In-app purchases. No ads.",
+    "ko": "출시 계획 · 인앱 구매가 있고 광고는 없습니다."
+   },
+   "tagline": {
+    "en": "Feed, play with, and tuck in Mongsil, a little pet that falls asleep when it needs care.",
+    "ko": "몽실이에게 밥을 주고, 함께 놀고, 잠자리를 챙겨 주세요. 돌봄이 필요하면 몽실이는 잠이 듭니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Care at your own pace.",
+      "ko": "내 속도로 돌봅니다."
+     },
+     "p": {
+      "en": "If Mongsil needs care while you’re away, it falls asleep.",
+      "ko": "자리를 비운 사이 돌봄이 필요해지면 몽실이는 잠이 듭니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Get to know Mongsil.",
+      "ko": "몽실이를 알아갑니다."
+     },
+     "p": {
+      "en": "Your care shapes Mongsil’s personality. The time you spend together becomes a record.",
+      "ko": "어떻게 돌보느냐에 따라 몽실이의 성격이 달라지고 함께한 시간이 기록으로 남습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Play without an account.",
+      "ko": "계정 없이 즐깁니다."
+     },
+     "p": {
+      "en": "Basic care works offline and progress is saved on your device.",
+      "ko": "기본 돌봄은 오프라인에서도 할 수 있고 진행 상황은 기기에 저장됩니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want a store release.",
+      "ko": "스토어에서 받고 싶은 분께."
+     },
+     "p": {
+      "en": "The iOS version is in beta on TestFlight. Store releases are in preparation.",
+      "ko": "iOS 빌드는 TestFlight에서 베타 테스트 중이며 스토어 출시는 준비 중입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want multiplayer.",
+      "ko": "여럿이 함께 놀고 싶은 분께."
+     },
+     "p": {
+      "en": "Mongsil is a single-player pet care game.",
+      "ko": "몽실이 키우기는 혼자서 펫을 돌보는 게임입니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://mongsil.ipe.rest/en/privacy/",
+    "ko": "https://mongsil.ipe.rest/privacy/",
+    "ja": "https://mongsil.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://mongsil.ipe.rest/zh-Hant/privacy/",
+    "es": "https://mongsil.ipe.rest/es/privacy/",
+    "pt": "https://mongsil.ipe.rest/pt-BR/privacy/",
+    "fr": "https://mongsil.ipe.rest/fr/privacy/",
+    "de": "https://mongsil.ipe.rest/de/privacy/",
+    "id": "https://mongsil.ipe.rest/id/privacy/",
+    "th": "https://mongsil.ipe.rest/th/privacy/",
+    "vi": "https://mongsil.ipe.rest/vi/privacy/",
+    "tr": "https://mongsil.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://mongsil.ipe.rest/en/terms/",
+    "ko": "https://mongsil.ipe.rest/terms/",
+    "ja": "https://mongsil.ipe.rest/ja/terms/",
+    "zh-Hant": "https://mongsil.ipe.rest/zh-Hant/terms/",
+    "es": "https://mongsil.ipe.rest/es/terms/",
+    "pt": "https://mongsil.ipe.rest/pt-BR/terms/",
+    "fr": "https://mongsil.ipe.rest/fr/terms/",
+    "de": "https://mongsil.ipe.rest/de/terms/",
+    "id": "https://mongsil.ipe.rest/id/terms/",
+    "th": "https://mongsil.ipe.rest/th/terms/",
+    "vi": "https://mongsil.ipe.rest/vi/terms/",
+    "tr": "https://mongsil.ipe.rest/tr/terms/"
+   },
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://mongsil.ipe.rest/en/journal/",
+     "ko": "https://mongsil.ipe.rest/journal/",
+     "ja": "https://mongsil.ipe.rest/ja/journal/",
+     "zh-Hant": "https://mongsil.ipe.rest/zh-Hant/journal/",
+     "es": "https://mongsil.ipe.rest/es/journal/",
+     "pt": "https://mongsil.ipe.rest/pt-BR/journal/",
+     "fr": "https://mongsil.ipe.rest/fr/journal/",
+     "de": "https://mongsil.ipe.rest/de/journal/",
+     "id": "https://mongsil.ipe.rest/id/journal/",
+     "th": "https://mongsil.ipe.rest/th/journal/",
+     "vi": "https://mongsil.ipe.rest/vi/journal/",
+     "tr": "https://mongsil.ipe.rest/tr/journal/"
+    }
+   },
+   "compare": {
+    "oneline": {
+     "en": "Care for a little pet",
+     "ko": "작은 펫을 돌보기"
+    },
+    "style": {
+     "en": "Pet care simulation",
+     "ko": "펫 돌봄 시뮬레이션"
+    },
+    "length": {
+     "en": "A few minutes at a time",
+     "ko": "틈날 때 몇 분씩"
+    },
+    "difficulty": {
+     "en": "Notice when Mongsil is hungry or tired",
+     "ko": "배고프거나 피곤한 때 살피기"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS TestFlight · Android internal testing",
+     "ko": "iOS TestFlight · Android 내부 테스트"
+    },
+    "offline": {
+     "en": "Basic care works offline",
+     "ko": "기본 돌봄은 오프라인에서 가능"
+    },
+    "pricing": {
+     "en": "Launch plan · In-app purchases. No ads.",
+     "ko": "출시 계획 · 인앱 구매가 있고 광고는 없습니다."
+    },
+    "languages": {
+     "en": "12",
+     "ko": "12"
+    },
+    "status": {
+     "en": "iOS TestFlight beta",
+     "ko": "iOS TestFlight 베타"
+    }
+   },
+   "icon_version": "d8f492bf"
+  },
+  {
+   "id": "petalrampart",
+   "name": {
+    "en": "Petal Rampart",
+    "ko": "꽃밭 수비대"
+   },
+   "sub": {
+    "en": "꽃밭 수비대",
+    "ko": "Petal Rampart"
+   },
+   "site": {
+    "url": "https://petalrampart.ipe.rest/en/",
+    "live": true,
+    "pages": {
+     "ko": "https://petalrampart.ipe.rest/ko/"
+    }
+   },
+   "icon": "petalrampart.png",
+   "icon_version": "605c5425",
+   "accent": [
+    "#2f6b45",
+    "#8cb395"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "genre": [
+    "Tower defense"
+   ],
+   "testflight": true,
+   "status": {
+    "en": "TestFlight",
+    "ko": "TestFlight"
+   },
+   "platform": {
+    "en": "iPhone and iPad",
+    "ko": "iPhone·iPad"
+   },
+   "pricing": {
+    "en": "Launch plan · Free base gardens, optional seasonal garden pack",
+    "ko": "출시 계획 · 기본 정원 무료, 선택형 계절 정원 확장팩"
+   },
+   "tagline": {
+    "en": "From field mice to elephants, herds of animals march down the dirt path toward your garden. Place towers by the path, merge matching ones to grow them, and keep every flower standing.",
+    "ko": "들쥐부터 코끼리까지, 동물 무리가 흙길을 따라 정원으로 몰려옵니다. 길가에 타워를 놓고 같은 것끼리 합쳐 키워서 꽃밭을 끝까지 지켜 내세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Defend from the path",
+      "ko": "길가에 놓는 수비"
+     },
+     "p": {
+      "en": "Towers go on the tiles beside the dirt path the animals walk. Where you put what is the whole plan.",
+      "ko": "동물이 지나는 흙길 옆 칸에 타워를 놓습니다. 어디에 무엇을 둘지가 곧 작전입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Merge to grow",
+      "ko": "같은 것끼리 합체"
+     },
+     "p": {
+      "en": "Merge two towers of the same kind and level to get one a level higher, up to level 7.",
+      "ko": "같은 종류·같은 단계의 타워를 합치면 한 단계 위로. 최대 7단계까지 키울 수 있습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Gardens to defend",
+      "ko": "지켜야 할 정원"
+     },
+     "p": {
+      "en": "The three base gardens are free. Defend one and the next one opens.",
+      "ko": "기본 정원 세 곳은 무료입니다. 앞 정원을 지켜 내면 다음 정원이 열립니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Looking for a public download?",
+      "ko": "공개 다운로드를 찾는 분"
+     },
+     "p": {
+      "en": "The iOS build is in internal TestFlight.",
+      "ko": "iOS 내부 TestFlight 단계입니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Looking for multiplayer?",
+      "ko": "멀티플레이를 찾는 분"
+     },
+     "p": {
+      "en": "The garden defense is a single-player game.",
+      "ko": "정원 수비는 혼자 플레이합니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://petalrampart.ipe.rest/privacy/",
+    "ko": "https://petalrampart.ipe.rest/ko/privacy/"
+   },
+   "journal": null,
+   "compare": {
+    "oneline": {
+     "en": "꽃밭 수비대 · a garden tower defense",
+     "ko": "Petal Rampart · 정원 타워 디펜스"
+    },
+    "style": {
+     "en": "Three towers",
+     "ko": "세 가지 타워"
+    },
+    "length": {
+     "en": "One garden per round",
+     "ko": "한 판에 정원 하나"
+    },
+    "difficulty": {
+     "en": "Place and merge towers as the herds change",
+     "ko": "동물 무리에 맞춰 타워 배치·합치기"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iPhone and iPad",
+     "ko": "iPhone·iPad"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Launch plan · Free base gardens, optional seasonal garden pack",
+     "ko": "출시 계획 · 기본 정원 무료, 선택형 계절 정원 확장팩"
+    },
+    "languages": {
+     "en": "2",
+     "ko": "2"
+    },
+    "status": {
+     "en": "TestFlight",
+     "ko": "TestFlight"
+    }
+   }
+  },
+  {
+   "id": "stampost",
+   "name": {
+    "en": "Stampost",
+    "ko": "도장 우체국"
+   },
+   "sub": {
+    "en": "Mail Sort Rush",
+    "ko": "Stampost · Mail Sort Rush"
+   },
+   "site": {
+    "url": "https://stampost.ipe.rest/?lang=en",
+    "live": true,
+    "pages": {
+     "ko": "https://stampost.ipe.rest/ko/",
+     "ja": "https://stampost.ipe.rest/ja/",
+     "zh-Hant": "https://stampost.ipe.rest/zh-Hant/",
+     "es": "https://stampost.ipe.rest/es/",
+     "pt": "https://stampost.ipe.rest/pt-BR/",
+     "fr": "https://stampost.ipe.rest/fr/",
+     "de": "https://stampost.ipe.rest/de/",
+     "id": "https://stampost.ipe.rest/id/",
+     "th": "https://stampost.ipe.rest/th/",
+     "vi": "https://stampost.ipe.rest/vi/",
+     "tr": "https://stampost.ipe.rest/tr/"
+    }
+   },
+   "appId": "rest.ipe.stampost",
+   "icon": "stampost.png",
+   "accent": [
+    "#c13b36",
+    "#e8a94b"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": "Arcade",
+   "status": {
+    "en": "Coming soon",
+    "ko": "곧 출시"
+   },
+   "platform": {
+    "en": "iOS (internal TestFlight) · Android",
+    "ko": "iOS (내부 TestFlight) · Android"
+   },
+   "pricing": {
+    "en": "Pricing to be announced",
+    "ko": "가격 추후 안내"
+   },
+   "tagline": {
+    "en": "Match stamps. Send mail.",
+    "ko": "같은 도장끼리, 한 번에 배달."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Sorting by stamp",
+      "ko": "도장으로 분류"
+     },
+     "p": {
+      "en": "Match the stamp on the first envelope.",
+      "ko": "맨 앞 봉투와 같은 도장을 누르세요."
+     }
+    },
+    {
+     "h": {
+      "en": "45-second rounds",
+      "ko": "한 판 45초"
+     },
+     "p": {
+      "en": "Send consecutive matches in one batch for more points.",
+      "ko": "앞에서부터 이어진 같은 봉투를 한 번에 보내면 점수가 더 올라요."
+     }
+    },
+    {
+     "h": {
+      "en": "Can I play offline?",
+      "ko": "오프라인에서도 플레이할 수 있나요?"
+     },
+     "p": {
+      "en": "The mobile game works offline and has no ads.",
+      "ko": "모바일 게임은 오프라인으로 플레이할 수 있고 광고가 없습니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Quick decisions",
+      "ko": "빠른 판단"
+     },
+     "p": {
+      "en": "The post office closes when the queue would exceed six letters.",
+      "ko": "대기줄이 6장을 넘으면 우체국이 닫힙니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Wrong taps",
+      "ko": "잘못 누르면"
+     },
+     "p": {
+      "en": "A wrong tap costs 2 points. Your score never drops below 0.",
+      "ko": "잘못 누르면 2점이 깎입니다. 점수는 0점 아래로 내려가지 않아요."
+     }
+    }
+   ],
+   "compare": {
+    "oneline": {
+     "en": "Match stamps. Send mail.",
+     "ko": "같은 도장끼리, 한 번에 배달."
+    },
+    "style": {
+     "en": "Mail sorting",
+     "ko": "우편 분류"
+    },
+    "length": {
+     "en": "45-second rounds",
+     "ko": "한 판 45초"
+    },
+    "difficulty": {
+     "en": "Send matching batches before the queue fills",
+     "ko": "편지 줄이 차기 전에 같은 도장 묶어 보내기"
+    },
+    "players": {
+     "en": "One player",
+     "ko": "1인"
+    },
+    "platform": {
+     "en": "iOS (internal TestFlight) · Android",
+     "ko": "iOS (내부 TestFlight) · Android"
+    },
+    "offline": {
+     "en": "Yes, in the app",
+     "ko": "앱에서 가능"
+    },
+    "pricing": {
+     "en": "Pricing to be announced",
+     "ko": "가격 추후 안내"
+    },
+    "languages": {
+     "en": "12 languages",
+     "ko": "12개 언어"
+    },
+    "status": {
+     "en": "Coming soon",
+     "ko": "곧 출시"
+    }
+   },
+   "journal": null,
+   "icon_version": "547897ae"
+  },
+  {
+   "id": "shoopa",
+   "name": {
+    "en": "Shoopa",
+    "ko": "쏙쏙 빼기"
+   },
+   "sub": {
+    "en": "Shoopa",
+    "ko": "쏙쏙 빼기 · Shoopa"
+   },
+   "site": {
+    "url": "https://shoopa.ipe.rest/?lang=en",
+    "live": true,
+    "pages": {
+     "ko": "https://shoopa.ipe.rest/ko/",
+     "ja": "https://shoopa.ipe.rest/ja/",
+     "zh-Hant": "https://shoopa.ipe.rest/zh-Hant/",
+     "es": "https://shoopa.ipe.rest/es/",
+     "pt": "https://shoopa.ipe.rest/pt-BR/",
+     "fr": "https://shoopa.ipe.rest/fr/",
+     "de": "https://shoopa.ipe.rest/de/",
+     "id": "https://shoopa.ipe.rest/id/",
+     "th": "https://shoopa.ipe.rest/th/",
+     "vi": "https://shoopa.ipe.rest/vi/",
+     "tr": "https://shoopa.ipe.rest/tr/"
+    }
+   },
+   "icon": "shoopa.png",
+   "accent": [
+    "#245bd6",
+    "#ffbf2e"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Puzzle"
+   ],
+   "status": {
+    "en": "Coming soon",
+    "ko": "출시 예정"
+   },
+   "platform": {
+    "en": "iOS TestFlight and Android testing",
+    "ko": "iOS TestFlight · Android 테스트 중"
+   },
+   "pricing": {
+    "en": "Launch plan · Free to play, no ads. An optional in-app purchase changes block skins.",
+    "ko": "출시 계획 · 무료로 플레이하고 광고는 없어요. 블록 스킨을 바꾸는 선택 구매가 있어요."
+   },
+   "tagline": {
+    "en": "Tap an arrow block when its path is open. Work out the right order and clear the board, one block at a time.",
+    "ko": "화살표가 가리키는 길이 비면 탭해서 블록을 빼세요. 차례를 찾아 판을 모두 비우는 퍼즐입니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Find an open path",
+      "ko": "길이 열린 블록"
+     },
+     "p": {
+      "en": "A block can leave when every space in front of its arrow is clear to the edge.",
+      "ko": "화살표 앞에서 판 끝까지 비어 있으면 블록을 뺄 수 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "Keep the combo going",
+      "ko": "0.9초 콤보"
+     },
+     "p": {
+      "en": "Remove another block within 0.9 seconds to keep the combo going. A blocked tap breaks the combo.",
+      "ko": "블록을 뺀 뒤 0.9초 안에 다음 블록을 빼면 콤보가 이어져요. 막힌 블록을 탭하면 콤보가 끊겨요."
+     }
+    },
+    {
+     "h": {
+      "en": "Three hearts, two hints",
+      "ko": "하트 3개, 힌트 2개"
+     },
+     "p": {
+      "en": "Tap a blocked arrow and you lose a heart. You can retry the same board for free.",
+      "ko": "막힌 블록을 탭하면 하트가 하나 줄어요. 같은 판은 무료로 다시 할 수 있어요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want to play in a browser.",
+      "ko": "브라우저에서 하려는 분."
+     },
+     "p": {
+      "en": "Web play is in the works. For now it's on iOS and Android test builds.",
+      "ko": "웹 플레이는 준비 중이에요. 지금은 iOS·Android 테스트 빌드로 할 수 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want a finished feature list.",
+      "ko": "완성된 기능 목록을 원하시는 분."
+     },
+     "p": {
+      "en": "It is still in testing, so features may change before release.",
+      "ko": "아직 테스트 중이라 출시 전 기능이 바뀔 수 있습니다."
+     }
+    }
+   ],
+   "privacy": {
+    "en": "https://shoopa.ipe.rest/privacy/",
+    "ko": "https://shoopa.ipe.rest/ko/privacy/",
+    "ja": "https://shoopa.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://shoopa.ipe.rest/zh-Hant/privacy/",
+    "es": "https://shoopa.ipe.rest/es/privacy/",
+    "pt": "https://shoopa.ipe.rest/pt-BR/privacy/",
+    "fr": "https://shoopa.ipe.rest/fr/privacy/",
+    "de": "https://shoopa.ipe.rest/de/privacy/",
+    "id": "https://shoopa.ipe.rest/id/privacy/",
+    "th": "https://shoopa.ipe.rest/th/privacy/",
+    "vi": "https://shoopa.ipe.rest/vi/privacy/",
+    "tr": "https://shoopa.ipe.rest/tr/privacy/"
+   },
+   "terms": {
+    "en": "https://shoopa.ipe.rest/terms/",
+    "ko": "https://shoopa.ipe.rest/ko/terms/",
+    "ja": "https://shoopa.ipe.rest/ja/terms/",
+    "zh-Hant": "https://shoopa.ipe.rest/zh-Hant/terms/",
+    "es": "https://shoopa.ipe.rest/es/terms/",
+    "pt": "https://shoopa.ipe.rest/pt-BR/terms/",
+    "fr": "https://shoopa.ipe.rest/fr/terms/",
+    "de": "https://shoopa.ipe.rest/de/terms/",
+    "id": "https://shoopa.ipe.rest/id/terms/",
+    "th": "https://shoopa.ipe.rest/th/terms/",
+    "vi": "https://shoopa.ipe.rest/vi/terms/",
+    "tr": "https://shoopa.ipe.rest/tr/terms/"
+   },
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://shoopa.ipe.rest/journal/?lang=en",
+     "ko": "https://shoopa.ipe.rest/ko/journal/",
+     "ja": "https://shoopa.ipe.rest/ja/journal/",
+     "zh-Hant": "https://shoopa.ipe.rest/zh-Hant/journal/",
+     "es": "https://shoopa.ipe.rest/es/journal/",
+     "pt": "https://shoopa.ipe.rest/pt-BR/journal/",
+     "fr": "https://shoopa.ipe.rest/fr/journal/",
+     "de": "https://shoopa.ipe.rest/de/journal/",
+     "id": "https://shoopa.ipe.rest/id/journal/",
+     "th": "https://shoopa.ipe.rest/th/journal/",
+     "vi": "https://shoopa.ipe.rest/vi/journal/",
+     "tr": "https://shoopa.ipe.rest/tr/journal/"
+    }
+   },
+   "compare": {
+    "oneline": {
+     "en": "Tap-away arrow puzzle",
+     "ko": "화살표 블록을 빼는 퍼즐"
+    },
+    "style": {
+     "en": "Arrow Tap Puzzle",
+     "ko": "화살표 탭 퍼즐"
+    },
+    "length": {
+     "en": "One board at a time",
+     "ko": "한 번에 퍼즐판 하나"
+    },
+    "difficulty": {
+     "en": "Blocked taps cost hearts",
+     "ko": "막힌 블록을 누르면 하트 감소"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS TestFlight and Android testing",
+     "ko": "iOS TestFlight · Android 테스트 중"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Launch plan · Free to play, no ads. An optional in-app purchase changes block skins.",
+     "ko": "출시 계획 · 무료로 플레이하고 광고는 없어요. 블록 스킨을 바꾸는 선택 구매가 있어요."
+    },
+    "languages": {
+     "en": "12",
+     "ko": "12"
+    },
+    "status": {
+     "en": "Coming soon. TestFlight and Android testing",
+     "ko": "출시 예정. TestFlight·Android 테스트 중"
+    }
+   },
+   "icon_version": "2bfa109a"
+  },
+  {
+   "id": "strawmaze",
+   "name": {
+    "en": "Strawmaze",
+    "ko": "허수아비 밭"
+   },
+   "sub": {
+    "en": "Strawmaze",
+    "ko": "Strawmaze"
+   },
+   "site": {
+    "url": "https://strawmaze.ipe.rest",
+    "live": false
+   },
+   "icon": "strawmaze.png",
+   "accent": [
+    "#4a7828",
+    "#b1d35b"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Strategy"
+   ],
+   "status": {
+    "en": "Website in preparation",
+    "ko": "웹사이트 준비 중"
+   },
+   "platform": {
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
+   },
+   "pricing": {
+    "en": "—",
+    "ko": "—"
+   },
+   "tagline": {
+    "en": "Build a maze of fences and scarecrows to protect your carrots.",
+    "ko": "울타리와 허수아비로 미로를 만들어 당근을 지키세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Build the route yourself.",
+      "ko": "길을 직접 만들어요."
+     },
+     "p": {
+      "en": "Tap field tiles to place fences and scarecrows. The dotted line shows the route ground enemies will take.",
+      "ko": "밭의 칸을 눌러 울타리와 허수아비를 세우세요. 땅 위로 오는 적의 길은 점선으로 보여요."
+     }
+    },
+    {
+     "h": {
+      "en": "Make each wave count.",
+      "ko": "물결마다 대비해요."
+     },
+     "p": {
+      "en": "Lengthen the route to give defenses more time to hit. Upgrade between waves or run the battle at double speed.",
+      "ko": "길을 늘리면 적을 공격할 시간이 길어져요. 물결 사이에 시설을 강화하거나, 전투를 두 배속으로 진행할 수 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "Save the carrots.",
+      "ko": "당근을 지켜요."
+     },
+     "p": {
+      "en": "Hold off the waves. The carrots left at the end determine your stars.",
+      "ko": "공격 물결을 버티면 남은 당근 수에 따라 별을 받아요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want instant action.",
+      "ko": "바로 손이 바쁜 게임을 찾는 분."
+     },
+     "p": {
+      "en": "Much of the game is deciding what to build and where before calling the next wave.",
+      "ko": "다음 물결을 부르기 전에 무엇을 어디에 세울지 고르는 시간이 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want to seal off the field.",
+      "ko": "밭 입구를 완전히 막고 싶은 분."
+     },
+     "p": {
+      "en": "The ground route must stay open, and crows can fly over the maze.",
+      "ko": "땅 위의 길은 열어 둬야 해요. 까마귀는 미로 위로 날아와요."
+     }
+    }
+   ],
+   "compare": {
+    "oneline": {
+     "en": "Build a maze of fences and scarecrows to protect your carrots.",
+     "ko": "울타리와 허수아비로 미로를 만들어 당근을 지키세요."
+    },
+    "style": {
+     "en": "Maze-building tower defense",
+     "ko": "미로 짓기 타워 디펜스"
+    },
+    "length": {
+     "en": "8 waves in the first field",
+     "ko": "첫 밭 8물결"
+    },
+    "difficulty": {
+     "en": "Plan routes and upgrade between waves",
+     "ko": "길 설계와 물결 사이 강화"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "languages": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "status": {
+     "en": "Website in preparation",
+     "ko": "웹사이트 준비 중"
+    }
+   },
+   "icon_version": "b4291e41"
+  },
+  {
+   "id": "acornvoy",
+   "name": {
+    "en": "Acornvoy",
+    "ko": "도토리 짐꾼"
+   },
+   "sub": {
+    "en": "Acornvoy",
+    "ko": "Acornvoy"
+   },
+   "site": {
+    "url": "https://acornvoy.ipe.rest",
+    "live": false
+   },
+   "icon": "acornvoy.png",
+   "accent": [
+    "#855531",
+    "#e8a96f"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Strategy"
+   ],
+   "status": {
+    "en": "Website in preparation",
+    "ko": "웹사이트 준비 중"
+   },
+   "platform": {
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
+   },
+   "pricing": {
+    "en": "—",
+    "ko": "—"
+   },
+   "tagline": {
+    "en": "Send squirrels past owl towers to bring acorns home before sunset.",
+    "ko": "다람쥐 원정대를 보내 부엉이 탑을 지나 해 지기 전에 도토리를 곳간에 나르세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Send the expedition.",
+      "ko": "원정대를 보내요."
+     },
+     "p": {
+      "en": "Spend berries to send woodland crew members past the owl towers. Bring acorns back to the storehouse before sunset.",
+      "ko": "열매로 숲속 대원을 보내 부엉이 탑을 지나고, 해 지기 전에 도토리를 곳간으로 나르세요."
+     }
+    },
+    {
+     "h": {
+      "en": "Switch the route.",
+      "ko": "갈림길을 바꿔요."
+     },
+     "p": {
+      "en": "Tap a signpost at a fork to send the crew down a different trail.",
+      "ko": "갈림길의 표지판을 탭하면 대원이 다른 길로 돌아가요."
+     }
+    },
+    {
+     "h": {
+      "en": "Beat the drum.",
+      "ko": "북을 울려요."
+     },
+     "p": {
+      "en": "Tap the drum to speed up the crew briefly and help it through a dangerous stretch.",
+      "ko": "위험한 구간에서 북을 치면 대원들이 잠깐 빨라져요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want to build towers.",
+      "ko": "타워를 세우고 싶은 분."
+     },
+     "p": {
+      "en": "You send the expedition through the towers guarding the trail.",
+      "ko": "탑이 지키는 길을 통과하도록 원정대를 보내는 게임이에요."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want to plan at your leisure.",
+      "ko": "시간 걱정 없이 궁리하고 싶은 분."
+     },
+     "p": {
+      "en": "The sun keeps setting while you pick routes and send the crew.",
+      "ko": "길을 고르고 대원을 보내는 동안에도 해가 조금씩 져요."
+     }
+    }
+   ],
+   "compare": {
+    "oneline": {
+     "en": "Send squirrels past owl towers to bring acorns home before sunset.",
+     "ko": "다람쥐 원정대를 보내 부엉이 탑을 지나 해 지기 전에 도토리를 곳간에 나르세요."
+    },
+    "style": {
+     "en": "Reverse tower defense",
+     "ko": "거꾸로 타워 디펜스"
+    },
+    "length": {
+     "en": "Time limits for the first three stages · 75, 85 and 95 seconds",
+     "ko": "첫 세 판 제한 시간 75·85·95초"
+    },
+    "difficulty": {
+     "en": "Choose routes and time the drum boost",
+     "ko": "갈림길 선택과 북 타이밍"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "languages": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "status": {
+     "en": "Website in preparation",
+     "ko": "웹사이트 준비 중"
+    }
+   },
+   "icon_version": "e6b5880b"
+  },
+  {
+   "id": "railthump",
+   "name": {
+    "en": "Railthump",
+    "ko": "쿵쿵 광차"
+   },
+   "sub": {
+    "en": "Railthump",
+    "ko": "Railthump"
+   },
+   "site": {
+    "url": "https://railthump.ipe.rest",
+    "live": false
+   },
+   "icon": "railthump.png",
+   "accent": [
+    "#665085",
+    "#c9a6e0"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Action"
+   ],
+   "status": {
+    "en": "Website in preparation",
+    "ko": "웹사이트 준비 중"
+   },
+   "platform": {
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
+   },
+   "pricing": {
+    "en": "—",
+    "ko": "—"
+   },
+   "tagline": {
+    "en": "Switch between three rails, chain crate breaks and dodge rocks as the mine cart speeds up.",
+    "ko": "점점 빨라지는 광차를 세 레일 사이로 옮기며 상자를 연달아 부수고 바위를 피하세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Two buttons, three rails.",
+      "ko": "버튼 두 개, 레일 세 줄."
+     },
+     "p": {
+      "en": "Tap left or right to move the cart one rail and steer around rocks.",
+      "ko": "좌우 버튼을 누르면 광차가 한 레일씩 옮겨 가요. 바위는 옆으로 피하세요."
+     }
+    },
+    {
+     "h": {
+      "en": "Break crates in chains.",
+      "ko": "상자를 연달아 깨요."
+     },
+     "p": {
+      "en": "A hit can break adjacent crates in the same row. Break crates in consecutive rows to keep a streak.",
+      "ko": "같은 줄에 붙은 상자는 함께 깨져요. 연달아 여러 줄의 상자를 깨면 연속 기록이 이어져요."
+     }
+    },
+    {
+     "h": {
+      "en": "Pick a goal or chase a score.",
+      "ko": "미션과 무한 도전."
+     },
+     "p": {
+      "en": "Try a timed crate, streak or dodge mission, or see how far your score climbs as the endless run speeds up.",
+      "ko": "정해진 시간 안에 상자·연속·회피 목표에 도전하거나, 점점 빨라지는 무한 모드에서 점수를 올려 보세요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want a turn-based puzzle.",
+      "ko": "턴제 퍼즐을 찾는 분."
+     },
+     "p": {
+      "en": "The cart keeps moving while you choose your next rail.",
+      "ko": "다음 레일을 고르는 동안에도 광차는 계속 달려요."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want one pace throughout.",
+      "ko": "한결같은 속도로 달리고 싶은 분."
+     },
+     "p": {
+      "en": "Rocks cost hearts, and the endless run gets faster as you go.",
+      "ko": "바위에 부딪히면 하트가 줄고, 무한 도전에서는 갈수록 빨라져요."
+     }
+    }
+   ],
+   "compare": {
+    "oneline": {
+     "en": "Switch between three rails, chain crate breaks and dodge rocks as the mine cart speeds up.",
+     "ko": "점점 빨라지는 광차를 세 레일 사이로 옮기며 상자를 연달아 부수고 바위를 피하세요."
+    },
+    "style": {
+     "en": "Mine cart action",
+     "ko": "광차 액션"
+    },
+    "length": {
+     "en": "45, 60 or 75 seconds per mission · endless mode",
+     "ko": "45·60·75초 미션 · 무한 도전"
+    },
+    "difficulty": {
+     "en": "Crate streaks, close dodges and rising speed",
+     "ko": "상자 연속·아슬아슬한 회피·가속"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "languages": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "status": {
+     "en": "Website in preparation",
+     "ko": "웹사이트 준비 중"
+    }
+   },
+   "icon_version": "50d94aa5"
+  },
+  {
+   "id": "pongdang",
+   "name": {
+    "en": "Pongdang Lotus Hop",
+    "ko": "퐁당 연꽃길"
+   },
+   "sub": {
+    "en": "Pongdang Lotus Hop",
+    "ko": "Pongdang Lotus Hop"
+   },
+   "site": {
+    "url": "https://pongdang.ipe.rest",
+    "live": true
+   },
+   "icon": "pongdang.png",
+   "accent": [
+    "#26786b",
+    "#8ed0b6"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Action"
+   ],
+   "status": {
+    "en": "Website in preparation",
+    "ko": "웹사이트 준비 중"
+   },
+   "platform": {
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
+   },
+   "pricing": {
+    "en": "—",
+    "ko": "—"
+   },
+   "tagline": {
+    "en": "Leap diagonally across lily pads and lotus flowers. Link blooms and stay ahead of the wave.",
+    "ko": "연잎과 연꽃을 대각선으로 건너요. 연꽃을 이어 밟고 물결을 따돌리세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Hop with two buttons.",
+      "ko": "두 버튼으로 폴짝."
+     },
+     "p": {
+      "en": "Tap left or right to leap diagonally onto a lily pad or lotus flower.",
+      "ko": "왼쪽이나 오른쪽 버튼을 눌러 대각선에 있는 연잎이나 연꽃으로 뛰어요."
+     }
+    },
+    {
+     "h": {
+      "en": "Open the next lotus.",
+      "ko": "다음 연꽃을 피워요."
+     },
+     "p": {
+      "en": "Landing on a flower opens nearby buds on the next row. You can queue the next valid leap while in the air.",
+      "ko": "꽃에 착지하면 다음 줄 가까운 봉오리가 열려요. 공중에서 다음 유효한 점프를 미리 예약할 수 있어요."
+     }
+    },
+    {
+     "h": {
+      "en": "Choose your goal.",
+      "ko": "목표를 골라요."
+     },
+     "p": {
+      "en": "Timed missions ask you to cover distance, link flowers or collect petals. Endless mode tracks how far you go.",
+      "ko": "시간 미션에서는 거리·꽃 잇기·꽃잎 모으기에 도전해요. 무한 도전에서는 얼마나 멀리 갔는지 기록해요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want time to pause between every move.",
+      "ko": "한 번 뛰고 한참 생각하고 싶은 분."
+     },
+     "p": {
+      "en": "A wave follows the frog and gets faster during a run.",
+      "ko": "뒤따라오는 물결이 시간이 지날수록 빨라져요."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want every tile to be safe.",
+      "ko": "아무 칸이나 밟고 싶은 분."
+     },
+     "p": {
+      "en": "Water, the edge and buds that are still closed can end the run.",
+      "ko": "물이나 판 밖으로 뛰거나 닫힌 봉오리를 밟으면 도전이 끝나요."
+     }
+    }
+   ],
+   "compare": {
+    "oneline": {
+     "en": "Diagonal hops across the pond",
+     "ko": "연못을 건너는 대각선 점프"
+    },
+    "style": {
+     "en": "Pond hopping action",
+     "ko": "연못 점프 액션"
+    },
+    "length": {
+     "en": "35, 45 or 60 seconds per mission · endless mode",
+     "ko": "35·45·60초 미션 · 무한 도전"
+    },
+    "difficulty": {
+     "en": "Link blooms while the wave speeds up",
+     "ko": "빨라지는 물결을 피하며 꽃 잇기"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "languages": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "status": {
+     "en": "Website in preparation",
+     "ko": "웹사이트 준비 중"
+    }
+   },
+   "icon_version": "d85ef877"
   }
  ]
 }
