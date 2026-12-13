@@ -302,7 +302,7 @@
  },
  "duskblocks": {
   "status": "Demnächst",
-  "platform": "iOS TestFlight jetzt, Android später",
+  "platform": "iOS · Android",
   "pricing": "Vollversion per In-App-Kauf. Themenpaket und Unterstützung separat.",
   "tagline": "Setzen Sie 3 Teile auf ein 8x8-Brett und räumen Sie Reihen ab. Ein ruhiges Blockpuzzle für eine Hand, in der Abenddämmerung.",
   "pros": [
@@ -336,16 +336,16 @@
    "length": "—",
    "difficulty": "—",
    "players": "Einzelspieler",
-   "platform": "iOS TestFlight jetzt, Android in Arbeit",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Vollversion per In-App-Kauf. Themenpaket und Unterstützung separat.",
    "languages": "—",
-   "status": "Demnächst. TestFlight-Build in Arbeit"
+   "status": "Demnächst"
   }
  },
  "bottledmarbles": {
   "status": "Demnächst",
-  "platform": "iOS TestFlight jetzt, Android später",
+  "platform": "iOS · Android",
   "pricing": "Kostenlos mit 15 Leveln testen. Ein Kauf schaltet alles frei. Unterstützung separat.",
   "tagline": "Sortieren Sie bunte Murmeln in Glasflaschen. Ein ruhiges, klares Sortierrätsel.",
   "pros": [
@@ -379,11 +379,11 @@
    "length": "—",
    "difficulty": "—",
    "players": "Einzelspieler",
-   "platform": "iOS TestFlight jetzt, Android in Arbeit",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Kostenlos mit 15 Leveln testen. Ein Kauf schaltet alles frei. Unterstützung separat.",
    "languages": "—",
-   "status": "Demnächst. TestFlight-Build in Arbeit"
+   "status": "Demnächst"
   }
  },
  "blushlab": {
@@ -516,8 +516,8 @@
   }
  },
  "mongsil": {
-  "status": "iOS-Beta über TestFlight",
-  "platform": "iOS TestFlight · interner Android-Test",
+  "status": "Demnächst",
+  "platform": "iOS · Android",
   "pricing": "Zum Start geplant · In-App-Käufe. Keine Werbung.",
   "tagline": "Füttere Mongsil, spiele mit ihm und bring es ins Bett. Das kleine Haustier schläft ein, wenn es Pflege braucht.",
   "pros": [
@@ -551,16 +551,16 @@
    "length": "Ein paar Minuten zwischendurch",
    "difficulty": "Auf Hunger und Müdigkeit achten",
    "players": "Eine Person",
-   "platform": "iOS TestFlight · interner Android-Test",
+   "platform": "iOS · Android",
    "offline": "Grundpflege offline möglich",
    "pricing": "Zum Start geplant · In-App-Käufe. Keine Werbung.",
    "languages": "12",
-   "status": "iOS-Beta über TestFlight"
+   "status": "Demnächst"
   }
  },
  "petalrampart": {
-  "status": "TestFlight",
-  "platform": "iPhone und iPad",
+  "status": "Demnächst",
+  "platform": "iOS · Android",
   "pricing": "Zum Start geplant · Grundgärten kostenlos, optionales Paket mit saisonalen Gärten",
   "tagline": "Von Feldmäusen bis Elefanten ziehen Tiere auf dem Feldweg zu deinem Garten. Stell Türme am Weg auf, verbinde gleiche Türme und beschütze jede Blume.",
   "pros": [
@@ -593,11 +593,11 @@
    "length": "Ein Garten pro Runde",
    "difficulty": "Türme passend zu den Tiergruppen platzieren und kombinieren",
    "players": "Solo",
-   "platform": "iPhone und iPad",
+   "platform": "iOS · Android",
    "offline": "Wird noch bekannt gegeben",
    "pricing": "Zum Start geplant · Grundgärten kostenlos, optionales Paket mit saisonalen Gärten",
    "languages": "2",
-   "status": "TestFlight"
+   "status": "Demnächst"
   }
  },
  "stampost": {

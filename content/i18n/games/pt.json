@@ -302,7 +302,7 @@
  },
  "duskblocks": {
   "status": "Em breve",
-  "platform": "iOS TestFlight agora, Android depois",
+  "platform": "iOS · Android",
   "pricing": "Uma compra no app libera tudo. Pacote de temas e apoio ao desenvolvedor à parte.",
   "tagline": "Coloque 3 peças em um tabuleiro 8x8 e limpe linhas. Um quebra-cabeça de blocos calmo, para uma mão, ao entardecer.",
   "pros": [
@@ -336,16 +336,16 @@
    "length": "—",
    "difficulty": "—",
    "players": "Um jogador",
-   "platform": "iOS TestFlight agora, Android em andamento",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Uma compra no app libera tudo. Pacote de temas e apoio ao desenvolvedor à parte.",
    "languages": "—",
-   "status": "Em breve. Versão TestFlight em andamento"
+   "status": "Em breve"
   }
  },
  "bottledmarbles": {
   "status": "Em breve",
-  "platform": "iOS TestFlight agora, Android depois",
+  "platform": "iOS · Android",
   "pricing": "Experimente de graça com 15 níveis. Uma compra libera tudo. Apoio ao desenvolvedor à parte.",
   "tagline": "Separe bolinhas de gude coloridas em garrafas de vidro. Um quebra-cabeça de separar, calmo e claro.",
   "pros": [
@@ -379,11 +379,11 @@
    "length": "—",
    "difficulty": "—",
    "players": "Um jogador",
-   "platform": "iOS TestFlight agora, Android em andamento",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Experimente de graça com 15 níveis. Uma compra libera tudo. Apoio ao desenvolvedor à parte.",
    "languages": "—",
-   "status": "Em breve. Versão TestFlight em andamento"
+   "status": "Em breve"
   }
  },
  "blushlab": {
@@ -516,8 +516,8 @@
   }
  },
  "mongsil": {
-  "status": "Beta para iOS no TestFlight",
-  "platform": "iOS TestFlight · testes internos no Android",
+  "status": "Em breve",
+  "platform": "iOS · Android",
   "pricing": "Plano de lançamento · Compras no app. Sem anúncios.",
   "tagline": "Alimente Mongsil, brinque com ele e coloque-o para dormir. O bichinho adormece quando precisa de cuidados.",
   "pros": [
@@ -551,16 +551,16 @@
    "length": "Alguns minutos de cada vez",
    "difficulty": "Observe quando Mongsil está com fome ou cansado",
    "players": "Uma pessoa",
-   "platform": "iOS TestFlight · testes internos no Android",
+   "platform": "iOS · Android",
    "offline": "Cuidados básicos offline",
    "pricing": "Plano de lançamento · Compras no app. Sem anúncios.",
    "languages": "12",
-   "status": "Beta para iOS no TestFlight"
+   "status": "Em breve"
   }
  },
  "petalrampart": {
-  "status": "TestFlight",
-  "platform": "iPhone e iPad",
+  "status": "Em breve",
+  "platform": "iOS · Android",
   "pricing": "Plano de lançamento · Jardins básicos gratuitos, pacote extra de jardins sazonais opcional",
   "tagline": "De ratos do campo a elefantes, os animais avançam pela trilha de terra até o jardim. Coloque torres ao lado do caminho, junte as iguais e proteja cada flor.",
   "pros": [
@@ -593,11 +593,11 @@
    "length": "Um jardim por rodada",
    "difficulty": "Posicione e combine torres de acordo com os animais",
    "players": "Solo",
-   "platform": "iPhone e iPad",
+   "platform": "iOS · Android",
    "offline": "A anunciar",
    "pricing": "Plano de lançamento · Jardins básicos gratuitos, pacote extra de jardins sazonais opcional",
    "languages": "2",
-   "status": "TestFlight"
+   "status": "Em breve"
   }
  },
  "stampost": {

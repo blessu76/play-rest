@@ -22,6 +22,10 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "railthump": "https://railthump.ipe.rest", "pongdang": "https://pongdang.ipe.rest"}
 NOT_LIVE = ("strawmaze", "acornvoy", "railthump")
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
+APP_STATUS_IDS = {"duskblocks", "bottledmarbles", "mongsil", "petalrampart"}
+APP_STATUS = {"en": "Coming soon", "ko": "출시 예정", "ja": "配信予定", "zh-Hant": "即將推出",
+              "es": "Próximamente", "pt-BR": "Em breve", "fr": "Prochainement", "de": "Demnächst",
+              "id": "Segera hadir", "th": "เร็ว ๆ นี้", "vi": "Sắp ra mắt", "tr": "Yakında"}
 PINNED_ENGLISH = ("stampost", "shoopa")
 NOT_RELEASED_PHRASES = {
     "*": ("None is released", "None of them is released", "none is released"),
@@ -264,9 +268,10 @@ class Built(unittest.TestCase):
                 card = html.unescape(self.read(lang_dir + "index.html")).partition('id="%s"' % g["id"])[2].split("</article>")[0]
                 self.assertNotIn("in development", card.lower(), (lang_dir, g["id"]))
                 self.assertNotIn('class="badge pre"', card, (lang_dir, g["id"]))
-                self.assertIn('<span class="badge">%s</span>' % self.ctx.t(lang, "g_live"), card, (lang_dir, g["id"]))
+                status = APP_STATUS[lang] if g["id"] in APP_STATUS_IDS else self.ctx.t(lang, "g_live")
+                self.assertEqual(re.findall(r'<span class="badge"[^>]*>([^<]+)</span>', card), [status], (lang, g["id"]))
 
-    def test_live_games_compare_status_is_live_in_table_and_cards_in_every_language(self):
+    def test_comparison_status_in_table_and_cards_in_every_language(self):
         for lang in bs.LANGS:
             lang_dir = "" if lang == "en" else lang + "/"
             page = html.unescape(self.read(lang_dir + "index.html"))
@@ -275,12 +280,38 @@ class Built(unittest.TestCase):
             cells = [c.split("</td>")[0] for c in row.split("<td>")[1:]]
             cards = {c.partition("<h3>")[2].split("</h3>")[0]: c for c in compare.split('<article class="cmp-card"')[1:]}
             for i, g in enumerate(self.ctx.games):
-                if not g["site"]["live"]:
+                with self.subTest(lang=lang, game=g["id"]):
+                    if g["id"] in APP_STATUS_IDS:
+                        expected = APP_STATUS[lang]
+                    elif g["site"]["live"]:
+                        expected = self.ctx.t(lang, "g_live")
+                    else:
+                        expected = g["compare"]["status"][lang]
+                    card_status = cards[g["name"][lang]].partition("<dt>%s</dt><dd>" % self.ctx.t(lang, "row_status"))[2].split("</dd>")[0]
+                    self.assertEqual((cells[i], card_status), (expected, expected))
+
+    def test_app_status_opt_in_and_platform_copy(self):
+        self.assertEqual(set(APP_STATUS), set(bs.LANGS))
+        self.assertEqual({g["id"] for g in self.ctx.games if g.get("use_app_status")}, APP_STATUS_IDS)
+        platform = "iOS · Android"
+        for lang, status in APP_STATUS.items():
+            page = html.unescape(self.read(bs.path_home(lang).lstrip("/") + "index.html"))
+            compare = page.partition('id="compare"')[2].split("</section>")[0]
+            label = self.ctx.t(lang, "row_platform")
+            row = compare.partition(f">{label}</th>")[2].split("</tr>")[0]
+            cells = re.findall(r"<td>(.*?)</td>", row)
+            mobile = {c.partition("<h3>")[2].split("</h3>")[0]: c for c in compare.split('<article class="cmp-card"')[1:]}
+            for i, g in enumerate(self.ctx.games):
+                if g["id"] not in APP_STATUS_IDS:
                     continue
-                live_word = self.ctx.t(lang, "g_live")
-                card_status = cards[g["name"][lang]].partition("<dt>%s</dt><dd>" % self.ctx.t(lang, "row_status"))[2].split("</dd>")[0]
-                for text in (cells[i], card_status):
-                    self.assertEqual(live_word, text, (lang_dir, g["id"]))
+                with self.subTest(lang=lang, game=g["id"]):
+                    self.assertEqual((g["status"][lang], g["compare"]["status"][lang]), (status, status))
+                    self.assertEqual(g["platforms"], ["iOS", "Android"])
+                    card = page.partition(f'<article class="game" id="{g["id"]}"')[2].split("</article>")[0]
+                    self.assertNotIn('class="badge beta"', card)
+                    self.assertIn(f'<span class="plat">{platform}</span>', card)
+                    mobile_value = mobile[g["name"][lang]].partition(f"<dt>{label}</dt><dd>")[2].split("</dd>")[0]
+                    self.assertEqual((cells[i], mobile_value), (platform, platform))
 
     def test_each_language_lists_all_games_and_only_live_sites_get_a_visit_link(self):
         for lang in bs.LANGS:
@@ -444,6 +475,8 @@ class Built(unittest.TestCase):
         self.assertEqual(len(status_lines), len(GAMES))
         for gid, line in zip(GAMES, status_lines):
             self.assertIn("Status: Coming soon." if gid in LIVE else "Status: Website in preparation.", line)
+            if gid in APP_STATUS_IDS:
+                self.assertIn("Status: Coming soon. Platform: iOS · Android.", line)
 
     def test_home_and_lead_copy_makes_no_play_claim(self):
         for lang in bs.LANGS:
@@ -466,6 +499,16 @@ class Built(unittest.TestCase):
 
 
 class Validation(unittest.TestCase):
+    def test_app_status_override_requires_a_boolean(self):
+        root = make_site()
+        self.addCleanup(shutil.rmtree, root, True)
+        f = root / "content" / "games.json"
+        data = json.loads(f.read_text(encoding="utf-8"))
+        data["games"][0]["use_app_status"] = "false"
+        f.write_text(json.dumps(data), encoding="utf-8")
+        _, errs = bs.load_games(root)
+        self.assertIn("games.json iltonggi: use_app_status must be a boolean", errs)
+
     def test_source_problems_are_reported(self):
         root = make_site()
         self.addCleanup(shutil.rmtree, root, True)

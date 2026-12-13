@@ -302,7 +302,7 @@
   },
   "duskblocks": {
     "status": "เร็ว ๆ นี้",
-    "platform": "มี iOS TestFlight แล้ว Android ตามมาทีหลัง",
+    "platform": "iOS · Android",
     "pricing": "ซื้อในแอปเพื่อปลดล็อกทั้งหมด แพ็กธีมและการสนับสนุนขายแยกต่างหาก",
     "tagline": "วาง 3 ชิ้นบนกระดาน 8x8 แล้วเคลียร์แถว ปริศนาบล็อกมือเดียวสุดสงบยามพลบค่ำ",
     "pros": [
@@ -336,16 +336,16 @@
       "length": "—",
       "difficulty": "—",
       "players": "เล่นคนเดียว",
-      "platform": "มี iOS TestFlight แล้ว Android อยู่ระหว่างทำให้เสร็จ",
+      "platform": "iOS · Android",
       "offline": "—",
       "pricing": "ซื้อในแอปเพื่อปลดล็อกทั้งหมด แพ็กธีมและการสนับสนุนขายแยกต่างหาก",
       "languages": "—",
-      "status": "เร็ว ๆ นี้ บิลด์ TestFlight อยู่ระหว่างทำให้เสร็จ"
+      "status": "เร็ว ๆ นี้"
     }
   },
   "bottledmarbles": {
     "status": "เร็ว ๆ นี้",
-    "platform": "มี iOS TestFlight แล้ว Android ตามมาทีหลัง",
+    "platform": "iOS · Android",
     "pricing": "ทดลองเล่นฟรี 15 ด่าน ซื้อครั้งเดียวปลดล็อกทั้งหมด การสนับสนุนขายแยกต่างหาก",
     "tagline": "คัดแยกลูกแก้วหลากสีลงในขวดแก้ว ปริศนาคัดแยกที่สงบและชัดเจน",
     "pros": [
@@ -379,11 +379,11 @@
       "length": "—",
       "difficulty": "—",
       "players": "เล่นคนเดียว",
-      "platform": "มี iOS TestFlight แล้ว Android อยู่ระหว่างทำให้เสร็จ",
+      "platform": "iOS · Android",
       "offline": "—",
       "pricing": "ทดลองเล่นฟรี 15 ด่าน ซื้อครั้งเดียวปลดล็อกทั้งหมด การสนับสนุนขายแยกต่างหาก",
       "languages": "—",
-      "status": "เร็ว ๆ นี้ บิลด์ TestFlight อยู่ระหว่างทำให้เสร็จ"
+      "status": "เร็ว ๆ นี้"
     }
   },
   "blushlab": {
@@ -516,8 +516,8 @@
     }
   },
   "mongsil": {
-    "status": "เบต้า iOS บน TestFlight",
-    "platform": "iOS TestFlight · ทดสอบภายในบน Android",
+    "status": "เร็ว ๆ นี้",
+    "platform": "iOS · Android",
     "pricing": "แผนเมื่อเปิดตัว · มีการซื้อในแอป ไม่มีโฆษณา",
     "tagline": "ให้อาหาร เล่นด้วย และพา Mongsil เข้านอน เมื่อเจ้าตัวน้อยต้องการการดูแลก็จะหลับไป",
     "pros": [
@@ -551,16 +551,16 @@
       "length": "แวะเล่นครั้งละไม่กี่นาที",
       "difficulty": "สังเกตเวลาที่มงชิลหิวหรือเหนื่อย",
       "players": "ผู้เล่นคนเดียว",
-      "platform": "iOS TestFlight · ทดสอบภายในบน Android",
+      "platform": "iOS · Android",
       "offline": "ดูแลขั้นพื้นฐานแบบออฟไลน์ได้",
       "pricing": "แผนเมื่อเปิดตัว · มีการซื้อในแอป ไม่มีโฆษณา",
       "languages": "12",
-      "status": "เบต้า iOS บน TestFlight"
+      "status": "เร็ว ๆ นี้"
     }
   },
   "petalrampart": {
-    "status": "TestFlight",
-    "platform": "iPhone และ iPad",
+    "status": "เร็ว ๆ นี้",
+    "platform": "iOS · Android",
     "pricing": "แผนเมื่อเปิดตัว · สวนพื้นฐานฟรี เลือกซื้อชุดสวนตามฤดูกาลเพิ่มได้",
     "tagline": "ตั้งแต่หนูนาถึงช้าง เหล่าสัตว์เดินตามทางดินมุ่งหน้าสู่สวนของคุณ วางหอริมทาง รวมหอที่เหมือนกัน แล้วปกป้องดอกไม้ทุกดอก",
     "pros": [
@@ -593,11 +593,11 @@
       "length": "ป้องกันสวนหนึ่งแห่งต่อรอบ",
       "difficulty": "วางและรวมหอคอยให้เหมาะกับฝูงสัตว์",
       "players": "เล่นคนเดียว",
-      "platform": "iPhone และ iPad",
+      "platform": "iOS · Android",
       "offline": "จะแจ้งในภายหลัง",
       "pricing": "แผนเมื่อเปิดตัว · สวนพื้นฐานฟรี เลือกซื้อชุดสวนตามฤดูกาลเพิ่มได้",
       "languages": "2",
-      "status": "TestFlight"
+      "status": "เร็ว ๆ นี้"
     }
   },
   "stampost": {

@@ -302,7 +302,7 @@
   },
   "duskblocks": {
     "status": "Yakında",
-    "platform": "iOS TestFlight mevcut, Android sonra",
+    "platform": "iOS · Android",
     "pricing": "Uygulama içi satın alımla her şey açılır. Tema paketi ve destek ayrı satılır.",
     "tagline": "8x8'lik bir tahtaya 3 parça bırakın ve satırları temizleyin. Alacakaranlıkta, tek elle oynanan sakin bir blok bulmacası.",
     "pros": [
@@ -336,16 +336,16 @@
       "length": "—",
       "difficulty": "—",
       "players": "Tek başına",
-      "platform": "iOS TestFlight mevcut, Android tamamlanıyor",
+      "platform": "iOS · Android",
       "offline": "—",
       "pricing": "Uygulama içi satın alımla her şey açılır. Tema paketi ve destek ayrı satılır.",
       "languages": "—",
-      "status": "Yakında. TestFlight sürümü tamamlanıyor"
+      "status": "Yakında"
     }
   },
   "bottledmarbles": {
     "status": "Yakında",
-    "platform": "iOS TestFlight mevcut, Android sonra",
+    "platform": "iOS · Android",
     "pricing": "15 bölümle ücretsiz deneyin. Tek satın alımla hepsi açılır. Destek ayrı satılır.",
     "tagline": "Renkli misketleri cam şişelere ayırın. Sakin ve net bir ayırma bulmacası.",
     "pros": [
@@ -379,11 +379,11 @@
       "length": "—",
       "difficulty": "—",
       "players": "Tek başına",
-      "platform": "iOS TestFlight mevcut, Android tamamlanıyor",
+      "platform": "iOS · Android",
       "offline": "—",
       "pricing": "15 bölümle ücretsiz deneyin. Tek satın alımla hepsi açılır. Destek ayrı satılır.",
       "languages": "—",
-      "status": "Yakında. TestFlight sürümü tamamlanıyor"
+      "status": "Yakında"
     }
   },
   "blushlab": {
@@ -516,8 +516,8 @@
     }
   },
   "mongsil": {
-    "status": "TestFlight’ta iOS beta",
-    "platform": "iOS TestFlight · Android dahili test",
+    "status": "Yakında",
+    "platform": "iOS · Android",
     "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
     "tagline": "Mongsil’i besleyin, onunla oynayın ve onu yatırın. Bu küçük evcil hayvan ilgiye ihtiyacı olduğunda uykuya dalar.",
     "pros": [
@@ -551,16 +551,16 @@
       "length": "Arada birkaç dakika",
       "difficulty": "Mongsil’in ne zaman acıktığını veya yorulduğunu takip et",
       "players": "Tek kişi",
-      "platform": "iOS TestFlight · Android dahili test",
+      "platform": "iOS · Android",
       "offline": "Temel bakım çevrimdışı çalışır",
       "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
       "languages": "12",
-      "status": "TestFlight’ta iOS beta"
+      "status": "Yakında"
     }
   },
   "petalrampart": {
-    "status": "TestFlight",
-    "platform": "iPhone ve iPad",
+    "status": "Yakında",
+    "platform": "iOS · Android",
     "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
     "tagline": "Tarla farelerinden fillere, hayvanlar toprak yoldan bahçene doğru ilerliyor. Yol kenarına kuleler yerleştir, eş kuleleri birleştir ve bütün çiçekleri koru.",
     "pros": [
@@ -593,11 +593,11 @@
       "length": "Tur başına bir bahçe",
       "difficulty": "Hayvan sürülerine göre kule yerleştir ve birleştir",
       "players": "Tek oyuncu",
-      "platform": "iPhone ve iPad",
+      "platform": "iOS · Android",
       "offline": "Daha sonra açıklanacak",
       "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
       "languages": "2",
-      "status": "TestFlight"
+      "status": "Yakında"
     }
   },
   "stampost": {

@@ -301,8 +301,8 @@
   }
  },
  "duskblocks": {
-  "status": "近日公開",
-  "platform": "iOS TestFlight配信中、Androidは後日",
+  "status": "配信予定",
+  "platform": "iOS · Android",
   "pricing": "アプリ内課金で全体を解放。テーマパックと応援は別売りです。",
   "tagline": "8x8の盤に3つのピースを置いてラインを消す。夕暮れの、片手で遊べる落ち着いたブロックパズル。",
   "pros": [
@@ -336,16 +336,16 @@
    "length": "—",
    "difficulty": "—",
    "players": "1人",
-   "platform": "iOS TestFlight配信中、Android準備中",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "アプリ内課金で全体を解放。テーマパックと応援は別売りです。",
    "languages": "—",
-   "status": "近日公開。TestFlightビルド進行中"
+   "status": "配信予定"
   }
  },
  "bottledmarbles": {
-  "status": "近日公開",
-  "platform": "iOS TestFlight配信中、Androidは後日",
+  "status": "配信予定",
+  "platform": "iOS · Android",
   "pricing": "15レベルまで無料でお試し。一度の購入で全部解放。応援は別売りです。",
   "tagline": "色とりどりのビー玉をガラス瓶に仕分けます。落ち着いていて、わかりやすい仕分けパズルです。",
   "pros": [
@@ -379,11 +379,11 @@
    "length": "—",
    "difficulty": "—",
    "players": "1人",
-   "platform": "iOS TestFlight配信中、Android準備中",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "15レベルまで無料でお試し。一度の購入で全部解放。応援は別売りです。",
    "languages": "—",
-   "status": "近日公開。TestFlightビルド進行中"
+   "status": "配信予定"
   }
  },
  "blushlab": {
@@ -516,8 +516,8 @@
   }
  },
  "mongsil": {
-  "status": "iOS TestFlight ベータ版",
-  "platform": "iOS TestFlight・Android内部テスト",
+  "status": "配信予定",
+  "platform": "iOS · Android",
   "pricing": "公開時の予定 · アプリ内課金あり、広告なし。",
   "tagline": "Mongsilにごはんをあげ、一緒に遊び、寝かしつけましょう。お世話が必要になると、Mongsilは眠ります。",
   "pros": [
@@ -551,16 +551,16 @@
    "length": "すきま時間に数分ずつ",
    "difficulty": "空腹や疲れを見てお世話",
    "players": "1人",
-   "platform": "iOS TestFlight・Android内部テスト",
+   "platform": "iOS · Android",
    "offline": "基本のお世話はオフラインで可能",
    "pricing": "公開時の予定 · アプリ内課金あり、広告なし。",
    "languages": "12",
-   "status": "iOS TestFlight ベータ版"
+   "status": "配信予定"
   }
  },
  "petalrampart": {
-  "status": "TestFlight",
-  "platform": "iPhone・iPad",
+  "status": "配信予定",
+  "platform": "iOS · Android",
   "pricing": "公開時の予定 · 基本の庭は無料、季節の庭の追加パックは任意購入",
   "tagline": "野ネズミからゾウまで、動物たちが土の道を通って庭に向かいます。道のそばにタワーを置き、同じタワーを合体させて花を守りましょう。",
   "pros": [
@@ -593,11 +593,11 @@
    "length": "1ラウンドに庭ひとつ",
    "difficulty": "動物の群れに合わせてタワーを配置・合成",
    "players": "1人",
-   "platform": "iPhone・iPad",
+   "platform": "iOS · Android",
    "offline": "後日お知らせ",
    "pricing": "公開時の予定 · 基本の庭は無料、季節の庭の追加パックは任意購入",
    "languages": "2",
-   "status": "TestFlight"
+   "status": "配信予定"
   }
  },
  "stampost": {

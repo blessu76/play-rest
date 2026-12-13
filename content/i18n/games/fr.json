@@ -301,8 +301,8 @@
   }
  },
  "duskblocks": {
-  "status": "Bientôt disponible",
-  "platform": "iOS TestFlight maintenant, Android plus tard",
+  "status": "Prochainement",
+  "platform": "iOS · Android",
   "pricing": "Un achat intégré débloque tout. Pack de thèmes et soutien vendus à part.",
   "tagline": "Posez 3 pièces sur un plateau de 8x8 et effacez des lignes. Un puzzle de blocs calme, à une main, au crépuscule.",
   "pros": [
@@ -336,16 +336,16 @@
    "length": "—",
    "difficulty": "—",
    "players": "Solo",
-   "platform": "iOS TestFlight maintenant, Android en cours",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Un achat intégré débloque tout. Pack de thèmes et soutien vendus à part.",
    "languages": "—",
-   "status": "Bientôt disponible. Version TestFlight en cours"
+   "status": "Prochainement"
   }
  },
  "bottledmarbles": {
-  "status": "Bientôt disponible",
-  "platform": "iOS TestFlight maintenant, Android plus tard",
+  "status": "Prochainement",
+  "platform": "iOS · Android",
   "pricing": "Essai gratuit avec 15 niveaux. Un achat débloque tout. Soutien vendu à part.",
   "tagline": "Triez des billes colorées dans des bouteilles en verre. Un puzzle de tri, calme et clair.",
   "pros": [
@@ -379,11 +379,11 @@
    "length": "—",
    "difficulty": "—",
    "players": "Solo",
-   "platform": "iOS TestFlight maintenant, Android en cours",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Essai gratuit avec 15 niveaux. Un achat débloque tout. Soutien vendu à part.",
    "languages": "—",
-   "status": "Bientôt disponible. Version TestFlight en cours"
+   "status": "Prochainement"
   }
  },
  "blushlab": {
@@ -516,8 +516,8 @@
   }
  },
  "mongsil": {
-  "status": "Bêta iOS sur TestFlight",
-  "platform": "iOS TestFlight · test interne sur Android",
+  "status": "Prochainement",
+  "platform": "iOS · Android",
   "pricing": "Au lancement · Achats intégrés. Sans publicité.",
   "tagline": "Nourrissez Mongsil, jouez avec lui et bordez-le. Ce petit compagnon s’endort quand il a besoin de soins.",
   "pros": [
@@ -551,16 +551,16 @@
    "length": "Quelques minutes à la fois",
    "difficulty": "Repère quand Mongsil a faim ou fatigue",
    "players": "Solo",
-   "platform": "iOS TestFlight · test interne sur Android",
+   "platform": "iOS · Android",
    "offline": "Soins de base hors ligne",
    "pricing": "Au lancement · Achats intégrés. Sans publicité.",
    "languages": "12",
-   "status": "Bêta iOS sur TestFlight"
+   "status": "Prochainement"
   }
  },
  "petalrampart": {
-  "status": "TestFlight",
-  "platform": "iPhone et iPad",
+  "status": "Prochainement",
+  "platform": "iOS · Android",
   "pricing": "Au lancement · Jardins de base gratuits, pack de jardins saisonniers facultatif",
   "tagline": "Du mulot à l’éléphant, les animaux suivent le chemin de terre vers votre jardin. Placez des tours au bord du chemin, fusionnez celles qui se ressemblent et protégez chaque fleur.",
   "pros": [
@@ -593,11 +593,11 @@
    "length": "Un jardin par partie",
    "difficulty": "Place et fusionne les tours selon les animaux",
    "players": "Solo",
-   "platform": "iPhone et iPad",
+   "platform": "iOS · Android",
    "offline": "À confirmer",
    "pricing": "Au lancement · Jardins de base gratuits, pack de jardins saisonniers facultatif",
    "languages": "2",
-   "status": "TestFlight"
+   "status": "Prochainement"
   }
  },
  "stampost": {

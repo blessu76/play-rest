@@ -511,6 +511,8 @@ def load_games(root):
         tag = "games.json %s" % g.get("id")
         for k in ("name", "sub", "status", "platform", "pricing", "tagline"):
             _bilingual(g.get(k), "%s %s" % (tag, k), errs)
+        if not isinstance(g.get("use_app_status", False), bool):
+            errs.append("%s: use_app_status must be a boolean" % tag)
         s = g.get("site")
         site_url = s.get("url") if isinstance(s, dict) else None
         site_host = r"https://%s\.ipe\.rest(?:/[^\s]*)?" % re.escape(str(g.get("id", "")))
@@ -802,6 +804,13 @@ def game_icon(g):
     return path + "?v=" + g["icon_version"] if g.get("icon_version") else path
 
 
+def game_status(ctx, g, lang, *, comparison=False):
+    if g["site"]["live"] and not g.get("use_app_status"):
+        return ctx.t(lang, "g_live")
+    fields = g["compare"] if comparison else g
+    return fields["status"][lang]
+
+
 def game_card(ctx, lang, g):
     t = lambda k: ctx.t(lang, k)  # noqa: E731
     pros = "".join("<li><strong>%s</strong> %s</li>" % (esc(x["h"][lang]), esc(x["p"][lang])) for x in g["pros"])
@@ -836,22 +845,23 @@ def game_card(ctx, lang, g):
             links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t(label) + m)))
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
     live = site["live"]
-    status = t("g_live") if live else g["status"][lang]
+    status = game_status(ctx, g, lang)
+    status_style = ' style="font-size:inherit"' if g.get("use_app_status") else ""
     pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span>' % esc(t("g_prerelease"))
     beta = '<span class="badge beta">%s</span>' % esc(t("g_testflight")) if "testflight" in g["status"]["en"].lower() else ""
     return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
-            '<div class="game-heading"><h3>%s</h3>%s<p class="meta"><span class="game-category">%s</span><span class="badge">%s</span>%s%s<span class="plat">%s</span></p></div></header>'
+            '<div class="game-heading"><h3>%s</h3>%s<p class="meta"><span class="game-category">%s</span><span class="badge"%s>%s</span>%s%s<span class="plat">%s</span></p></div></header>'
             '<p class="tagline">%s</p>%s%s%s</article>') % (
         g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
-        ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), esc(status),
+        ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), status_style, esc(status),
         pre, beta, esc(g["platform"][lang]),
         esc(g["tagline"][lang]), price, details,
         ('<p class="links">%s</p>' % " ".join(links)) if links else "")
 
 
 def compare_cell(ctx, g, row, lang):
-    if row == "status" and g["site"]["live"]:
-        return ctx.t(lang, "g_live")
+    if row == "status":
+        return game_status(ctx, g, lang, comparison=True)
     return g["compare"][row][lang]
 
 
@@ -1110,7 +1120,7 @@ def build_llms(ctx):
     for g in ctx.games:
         name, site = g["name"]["en"], g["site"]
         title = "[%s](%s)" % (name, site["url"]) if site["live"] else name
-        status = ctx.t("en", "g_live") if site["live"] else g["status"]["en"]
+        status = game_status(ctx, g, "en")
         pricing = g["pricing"]["en"]
         price = " Pricing: %s." % pricing.rstrip(".") if pricing != "—" else ""
         rows.append("- %s: %s Status: %s. Platform: %s.%s" % (

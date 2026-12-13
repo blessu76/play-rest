@@ -302,7 +302,7 @@
   },
   "duskblocks": {
     "status": "即將推出",
-    "platform": "已有 iOS TestFlight,Android 稍後推出",
+    "platform": "iOS · Android",
     "pricing": "App 內購買一次解鎖全部。主題包與贊助另售。",
     "tagline": "把 3 塊方塊放上 8x8 的盤面並消除整行。黃昏時分、單手就能玩的安靜方塊拼圖。",
     "pros": [
@@ -336,16 +336,16 @@
       "length": "—",
       "difficulty": "—",
       "players": "單人",
-      "platform": "已有 iOS TestFlight,Android 準備中",
+      "platform": "iOS · Android",
       "offline": "—",
       "pricing": "App 內購買一次解鎖全部。主題包與贊助另售。",
       "languages": "—",
-      "status": "即將推出。TestFlight 版準備中"
+      "status": "即將推出"
     }
   },
   "bottledmarbles": {
     "status": "即將推出",
-    "platform": "已有 iOS TestFlight,Android 稍後推出",
+    "platform": "iOS · Android",
     "pricing": "可免費試玩 15 關。一次購買解鎖全部。贊助另售。",
     "tagline": "把彩色彈珠分進玻璃瓶。一款安靜、清楚的分類謎題。",
     "pros": [
@@ -379,11 +379,11 @@
       "length": "—",
       "difficulty": "—",
       "players": "單人",
-      "platform": "已有 iOS TestFlight,Android 準備中",
+      "platform": "iOS · Android",
       "offline": "—",
       "pricing": "可免費試玩 15 關。一次購買解鎖全部。贊助另售。",
       "languages": "—",
-      "status": "即將推出。TestFlight 版準備中"
+      "status": "即將推出"
     }
   },
   "blushlab": {
@@ -516,8 +516,8 @@
     }
   },
   "mongsil": {
-    "status": "iOS TestFlight 測試版",
-    "platform": "iOS TestFlight・Android 內部測試",
+    "status": "即將推出",
+    "platform": "iOS · Android",
     "pricing": "推出計畫 · 有應用程式內購買，無廣告。",
     "tagline": "餵 Mongsil 吃飯、陪牠玩，再哄牠睡覺。需要照顧時，Mongsil 就會睡著。",
     "pros": [
@@ -551,16 +551,16 @@
       "length": "有空時玩幾分鐘",
       "difficulty": "留意寵物何時餓了或累了",
       "players": "單人",
-      "platform": "iOS TestFlight・Android 內部測試",
+      "platform": "iOS · Android",
       "offline": "基本照顧可離線進行",
       "pricing": "推出計畫 · 有應用程式內購買，無廣告。",
       "languages": "12",
-      "status": "iOS TestFlight 測試版"
+      "status": "即將推出"
     }
   },
   "petalrampart": {
-    "status": "TestFlight",
-    "platform": "iPhone・iPad",
+    "status": "即將推出",
+    "platform": "iOS · Android",
     "pricing": "推出計畫 · 基本花園免費，可選購季節花園組合",
     "tagline": "從田鼠到大象，野生動物沿著小徑朝花圃而來。把塔放在路旁，合併相同的塔，守住每一朵花。",
     "pros": [
@@ -593,11 +593,11 @@
       "length": "一局守一座花園",
       "difficulty": "依來襲的動物配置與合併防禦塔",
       "players": "單人",
-      "platform": "iPhone・iPad",
+      "platform": "iOS · Android",
       "offline": "稍後公布",
       "pricing": "推出計畫 · 基本花園免費，可選購季節花園組合",
       "languages": "2",
-      "status": "TestFlight"
+      "status": "即將推出"
     }
   },
   "stampost": {

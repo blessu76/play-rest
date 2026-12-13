@@ -302,7 +302,7 @@
  },
  "duskblocks": {
   "status": "Sắp ra mắt",
-  "platform": "iOS TestFlight đã có, Android sau",
+  "platform": "iOS · Android",
   "pricing": "Mua một lần trong ứng dụng để mở khóa tất cả. Gói chủ đề và ủng hộ bán riêng.",
   "tagline": "Đặt 3 khối lên bàn 8x8 và xóa hàng. Trò xếp khối nhẹ nhàng, chơi một tay, lúc hoàng hôn.",
   "pros": [
@@ -336,16 +336,16 @@
    "length": "—",
    "difficulty": "—",
    "players": "Một mình",
-   "platform": "iOS TestFlight đã có, Android đang hoàn thiện",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Mua một lần trong ứng dụng để mở khóa tất cả. Gói chủ đề và ủng hộ bán riêng.",
    "languages": "—",
-   "status": "Sắp ra mắt. Bản TestFlight đang hoàn thiện"
+   "status": "Sắp ra mắt"
   }
  },
  "bottledmarbles": {
   "status": "Sắp ra mắt",
-  "platform": "iOS TestFlight đã có, Android sau",
+  "platform": "iOS · Android",
   "pricing": "Chơi thử miễn phí 15 màn. Mua một lần mở khóa tất cả. Ủng hộ bán riêng.",
   "tagline": "Phân loại những viên bi nhiều màu vào chai thủy tinh. Trò phân loại nhẹ nhàng, rõ ràng.",
   "pros": [
@@ -379,11 +379,11 @@
    "length": "—",
    "difficulty": "—",
    "players": "Một mình",
-   "platform": "iOS TestFlight đã có, Android đang hoàn thiện",
+   "platform": "iOS · Android",
    "offline": "—",
    "pricing": "Chơi thử miễn phí 15 màn. Mua một lần mở khóa tất cả. Ủng hộ bán riêng.",
    "languages": "—",
-   "status": "Sắp ra mắt. Bản TestFlight đang hoàn thiện"
+   "status": "Sắp ra mắt"
   }
  },
  "blushlab": {
@@ -516,8 +516,8 @@
   }
  },
  "mongsil": {
-  "status": "Bản beta iOS trên TestFlight",
-  "platform": "iOS TestFlight · thử nghiệm nội bộ trên Android",
+  "status": "Sắp ra mắt",
+  "platform": "iOS · Android",
   "pricing": "Kế hoạch khi ra mắt · Có giao dịch mua trong ứng dụng. Không quảng cáo.",
   "tagline": "Cho Mongsil ăn, chơi cùng và dỗ bé ngủ. Bé sẽ ngủ thiếp đi khi cần được chăm sóc.",
   "pros": [
@@ -551,16 +551,16 @@
    "length": "Mỗi lần vài phút",
    "difficulty": "Để ý khi Mongsil đói hoặc mệt",
    "players": "Một người",
-   "platform": "iOS TestFlight · thử nghiệm nội bộ trên Android",
+   "platform": "iOS · Android",
    "offline": "Chăm sóc cơ bản khi không có mạng",
    "pricing": "Kế hoạch khi ra mắt · Có giao dịch mua trong ứng dụng. Không quảng cáo.",
    "languages": "12",
-   "status": "Bản beta iOS trên TestFlight"
+   "status": "Sắp ra mắt"
   }
  },
  "petalrampart": {
-  "status": "TestFlight",
-  "platform": "iPhone và iPad",
+  "status": "Sắp ra mắt",
+  "platform": "iOS · Android",
   "pricing": "Kế hoạch khi ra mắt · Vườn cơ bản miễn phí, có gói vườn theo mùa tùy chọn",
   "tagline": "Từ chuột đồng đến voi, các loài thú men theo đường đất về phía khu vườn. Hãy đặt tháp ven đường, gộp các tháp giống nhau và bảo vệ từng bông hoa.",
   "pros": [
@@ -593,11 +593,11 @@
    "length": "Mỗi lượt bảo vệ một khu vườn",
    "difficulty": "Đặt và ghép tháp tùy theo đàn thú",
    "players": "Một người",
-   "platform": "iPhone và iPad",
+   "platform": "iOS · Android",
    "offline": "Sẽ thông báo sau",
    "pricing": "Kế hoạch khi ra mắt · Vườn cơ bản miễn phí, có gói vườn theo mùa tùy chọn",
    "languages": "2",
-   "status": "TestFlight"
+   "status": "Sắp ra mắt"
   }
  },
  "stampost": {

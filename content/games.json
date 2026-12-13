@@ -1224,13 +1224,14 @@
    "genre": [
     "Puzzle"
    ],
+   "use_app_status": true,
    "status": {
     "en": "Coming soon",
     "ko": "출시 예정"
    },
    "platform": {
-    "en": "iOS TestFlight now, Android later",
-    "ko": "iOS TestFlight 먼저, Android는 그 다음"
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
    },
    "pricing": {
     "en": "In-app purchase unlocks everything. Theme pack and support sold separately.",
@@ -1344,8 +1345,8 @@
      "ko": "혼자"
     },
     "platform": {
-     "en": "iOS TestFlight now, Android in progress",
-     "ko": "iOS TestFlight 먼저, Android 진행 중"
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
     },
     "offline": {
      "en": "—",
@@ -1360,8 +1361,8 @@
      "ko": "—"
     },
     "status": {
-     "en": "Coming soon. TestFlight build in progress",
-     "ko": "출시 예정. TestFlight 빌드 진행 중"
+     "en": "Coming soon",
+     "ko": "출시 예정"
     }
    }
   },
@@ -1392,13 +1393,14 @@
    "genre": [
     "Puzzle"
    ],
+   "use_app_status": true,
    "status": {
     "en": "Coming soon",
     "ko": "출시 예정"
    },
    "platform": {
-    "en": "iOS TestFlight now, Android later",
-    "ko": "iOS TestFlight 먼저, Android는 그 다음"
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
    },
    "pricing": {
     "en": "Free to try with 15 levels. One purchase unlocks everything. Support sold separately.",
@@ -1522,8 +1524,8 @@
      "ko": "혼자"
     },
     "platform": {
-     "en": "iOS TestFlight now, Android in progress",
-     "ko": "iOS TestFlight 먼저, Android 진행 중"
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
     },
     "offline": {
      "en": "—",
@@ -1538,8 +1540,8 @@
      "ko": "—"
     },
     "status": {
-     "en": "Coming soon. TestFlight build in progress",
-     "ko": "출시 예정. TestFlight 빌드 진행 중"
+     "en": "Coming soon",
+     "ko": "출시 예정"
     }
    }
   },
@@ -2119,13 +2121,14 @@
     "Simulation"
    ],
    "beta": true,
+   "use_app_status": true,
    "status": {
-    "en": "iOS TestFlight beta",
-    "ko": "iOS TestFlight 베타"
+    "en": "Coming soon",
+    "ko": "출시 예정"
    },
    "platform": {
-    "en": "iOS TestFlight · Android internal testing",
-    "ko": "iOS TestFlight · Android 내부 테스트"
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
    },
    "pricing": {
     "en": "Launch plan · In-app purchases. No ads.",
@@ -2259,8 +2262,8 @@
      "ko": "혼자"
     },
     "platform": {
-     "en": "iOS TestFlight · Android internal testing",
-     "ko": "iOS TestFlight · Android 내부 테스트"
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
     },
     "offline": {
      "en": "Basic care works offline",
@@ -2275,8 +2278,8 @@
      "ko": "12"
     },
     "status": {
-     "en": "iOS TestFlight beta",
-     "ko": "iOS TestFlight 베타"
+     "en": "Coming soon",
+     "ko": "출시 예정"
     }
    },
    "icon_version": "d8f492bf"
@@ -2306,19 +2309,21 @@
     "#8cb395"
    ],
    "platforms": [
-    "iOS"
+    "iOS",
+    "Android"
    ],
    "genre": [
     "Tower defense"
    ],
    "testflight": true,
+   "use_app_status": true,
    "status": {
-    "en": "TestFlight",
-    "ko": "TestFlight"
+    "en": "Coming soon",
+    "ko": "출시 예정"
    },
    "platform": {
-    "en": "iPhone and iPad",
-    "ko": "iPhone·iPad"
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
    },
    "pricing": {
     "en": "Launch plan · Free base gardens, optional seasonal garden pack",
@@ -2409,8 +2414,8 @@
      "ko": "혼자"
     },
     "platform": {
-     "en": "iPhone and iPad",
-     "ko": "iPhone·iPad"
+     "en": "iOS · Android",
+     "ko": "iOS · Android"
     },
     "offline": {
      "en": "Updates to come",
@@ -2425,8 +2430,8 @@
      "ko": "2"
     },
     "status": {
-     "en": "TestFlight",
-     "ko": "TestFlight"
+     "en": "Coming soon",
+     "ko": "출시 예정"
     }
    }
   },
