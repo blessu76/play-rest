@@ -852,5 +852,90 @@
    "languages": "Por anunciar",
    "status": "Sitio web en preparación"
   }
+ },
+ "gullseye": {
+  "status": "Sitio web en preparación",
+  "platform": "iOS",
+  "pricing": "Plan de lanzamiento por anunciar",
+  "tagline": "Un juego de tiro con arco de arte de píxeles junto al mar. Tiende, apunta y suelta con un dedo, lee el viento en las gaviotas, las banderas y las olas, y vence a un rival en tres flechas.",
+  "pros": [
+   {
+    "h": "Un dedo, un disparo.",
+    "p": "Mantén pulsado para tensar el arco, arrastra para apuntar y suelta para disparar. Una ronda de tres flechas dura uno o dos minutos."
+   },
+   {
+    "h": "Lee el viento del mar.",
+    "p": "Las gaviotas a la deriva, las banderas ondeando y las filas de espuma en las olas son las pistas del viento. Léelas y la puntería sigue."
+   },
+   {
+    "h": "Un rival en tres flechas.",
+    "p": "Cada ronda son tres flechas contra un rival, así que termina rápido y puedes volver a jugar."
+   }
+  ],
+  "cons": [
+   {
+    "h": "¿Buscas una descarga pública?",
+    "p": "La versión de iOS está en TestFlight interno y la web aún no está disponible."
+   },
+   {
+    "h": "¿Buscas multijugador?",
+    "p": "Las rondas de tiro con arco se juegan en solitario contra rivales."
+   }
+  ],
+  "compare": {
+   "oneline": "Leer el viento junto al mar",
+   "style": "Tiro con arco de píxeles con un dedo",
+   "length": "Una ronda son tres flechas, de uno a tres minutos (objetivo)",
+   "difficulty": "El viento arrecía en las últimas rondas",
+   "players": "Un jugador",
+   "platform": "iOS",
+   "offline": "Por anunciar",
+   "pricing": "Plan de lanzamiento por anunciar",
+   "languages": "12",
+   "status": "Sitio web en preparación"
+  }
+ },
+ "rallydot": {
+  "status": "Próximamente",
+  "platform": "iOS · Android",
+  "pricing": "Juego lateral gratis · Anota 30 o más en una ronda lateral para desbloquear 3 rondas de prueba en la Pista Pro · Pase de Pista Pro (compra única) · Sin anuncios",
+  "tagline": "Recibe el balón, remata al espacio libre y deja que los balones que van fuera caigan sin tocar.",
+  "pros": [
+   {
+    "h": "Rally con un dedo.",
+    "p": "Arrastra para colocarte y recibir, luego toca para rematar."
+   },
+   {
+    "h": "Rondas cortas, una marca que batir.",
+    "p": "Colócate justo bajo el balón para un PERFECT y apunta tu remate lejos del defensor para buscar un ACE."
+   },
+   {
+    "h": "Dos vistas de la pista.",
+    "p": "Juega desde el lateral en horizontal y mira la Pista Pro desde arriba en vertical."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si quieres partidos largos",
+    "p": "Una ronda dura de uno a tres minutos y se centra en batir tu marca."
+   },
+   {
+    "h": "Si quieres partidos en línea o una historia",
+    "p": "Es un reto de puntuación en solitario, sin partidos en línea, modo historia ni gestión de equipo."
+   }
+  ],
+  "journal_label": "Diario de desarrollo",
+  "compare": {
+   "oneline": "Voleibol de píxeles con un dedo",
+   "style": "Voleibol de píxeles con un dedo y una marca que perseguir",
+   "length": "De uno a tres minutos por ronda",
+   "difficulty": "La velocidad del balón y de la puntería sube con rallyes más largos y más puntos",
+   "players": "Reto de puntuación en solitario",
+   "platform": "iOS · Android",
+   "offline": "Por anunciar",
+   "pricing": "Juego lateral gratis · Anota 30 o más en una ronda lateral para desbloquear 3 rondas de prueba en la Pista Pro · Pase de Pista Pro (compra única) · Sin anuncios",
+   "languages": "12",
+   "status": "Próximamente"
+  }
  }
 }

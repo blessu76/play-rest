@@ -3395,7 +3395,7 @@
     "ko": "Gullseye · Seaside Archery"
    },
    "site": {
-    "url": "https://gullseye.ipe.rest/en/",
+    "url": "https://gullseye.ipe.rest",
     "live": false
    },
    "icon": "gullseye.png",
@@ -3411,14 +3411,13 @@
     "Archery"
    ],
    "testflight": true,
-   "use_app_status": true,
    "status": {
-    "en": "TestFlight",
-    "ko": "TestFlight"
+    "en": "Website in preparation",
+    "ko": "웹사이트 준비 중"
    },
    "platform": {
-    "en": "iOS first, internal TestFlight",
-    "ko": "iOS 먼저, 내부 TestFlight"
+    "en": "iOS",
+    "ko": "iOS"
    },
    "pricing": {
     "en": "Launch plan to be announced",
@@ -3451,12 +3450,12 @@
     },
     {
      "h": {
-      "en": "A story, and a bow workshop.",
-      "ko": "이야기와 활 공방."
+      "en": "A rival over three arrows.",
+      "ko": "세 발로 겨루는 라이벌."
      },
      "p": {
-      "en": "Win a round over three arrows to earn coins, then spend them at grandpa's bow workshop on the bow, fletching and string. Story chapters tie the rounds together.",
-      "ko": "세 발 합계로 라이벌을 이기면 엽전을 받고, 그 돈으로 할아버지 활 공방에서 활·깃·시위 부품을 강화합니다. 장이 이어지며 이야기가 붙습니다."
+      "en": "Every match is three arrows against a rival, so a round ends quickly and you can go again.",
+      "ko": "모든 판은 라이벌과의 세 발 승부라 짧게 끝나고 바로 다시 겨룰 수 있습니다."
      }
     }
    ],
@@ -3505,8 +3504,8 @@
      "ko": "혼자"
     },
     "platform": {
-     "en": "iOS first, internal TestFlight",
-     "ko": "iOS 먼저, 내부 TestFlight"
+     "en": "iOS",
+     "ko": "iOS"
     },
     "offline": {
      "en": "Updates to come",
@@ -3521,8 +3520,8 @@
      "ko": "12개"
     },
     "status": {
-     "en": "TestFlight",
-     "ko": "TestFlight"
+     "en": "Website in preparation",
+     "ko": "웹사이트 준비 중"
     }
    }
   },
@@ -3556,14 +3555,13 @@
     "Sports"
    ],
    "testflight": true,
-   "use_app_status": true,
    "status": {
-    "en": "TestFlight",
-    "ko": "TestFlight"
+    "en": "Coming soon",
+    "ko": "출시 예정"
    },
    "platform": {
-    "en": "iOS and Android coming soon",
-    "ko": "iOS·Android 출시 준비 중"
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
    },
    "pricing": {
     "en": "Free side-view play · Score 30 or more in a side-view round to unlock 3 Pro Court trial rounds · Pro Court Pass (one-time purchase) · No ads",
@@ -3631,9 +3629,9 @@
     "en": "https://rallydot.ipe.rest/terms/",
     "ko": "https://rallydot.ipe.rest/ko/terms/",
     "ja": "https://rallydot.ipe.rest/ja/terms/",
-    "zh-Hant": "https://rallydot.ipe.rest/zh-hant/terms/",
+    "zh-Hant": "https://rallydot.ipe.rest/zh-Hant/terms/",
     "es": "https://rallydot.ipe.rest/es/terms/",
-    "pt": "https://rallydot.ipe.rest/pt/terms/",
+    "pt": "https://rallydot.ipe.rest/pt-BR/terms/",
     "fr": "https://rallydot.ipe.rest/fr/terms/",
     "de": "https://rallydot.ipe.rest/de/terms/",
     "id": "https://rallydot.ipe.rest/id/terms/",
@@ -3645,9 +3643,9 @@
     "en": "https://rallydot.ipe.rest/privacy/",
     "ko": "https://rallydot.ipe.rest/ko/privacy/",
     "ja": "https://rallydot.ipe.rest/ja/privacy/",
-    "zh-Hant": "https://rallydot.ipe.rest/zh-hant/privacy/",
+    "zh-Hant": "https://rallydot.ipe.rest/zh-Hant/privacy/",
     "es": "https://rallydot.ipe.rest/es/privacy/",
-    "pt": "https://rallydot.ipe.rest/pt/privacy/",
+    "pt": "https://rallydot.ipe.rest/pt-BR/privacy/",
     "fr": "https://rallydot.ipe.rest/fr/privacy/",
     "de": "https://rallydot.ipe.rest/de/privacy/",
     "id": "https://rallydot.ipe.rest/id/privacy/",
@@ -3707,8 +3705,8 @@
      "ko": "12개"
     },
     "status": {
-     "en": "TestFlight",
-     "ko": "TestFlight"
+     "en": "Coming soon",
+     "ko": "출시 예정"
     }
    }
   }

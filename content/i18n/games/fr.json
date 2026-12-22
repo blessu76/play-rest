@@ -852,5 +852,90 @@
    "languages": "À confirmer",
    "status": "Site officiel en préparation"
   }
+ },
+ "gullseye": {
+  "status": "Site officiel en préparation",
+  "platform": "iOS",
+  "pricing": "Plan de lancement à confirmer",
+  "tagline": "Un jeu de tir à l'arc en pixel art au bord de la mer. Bande, vise et lâche d'un doigt, lis le vent dans les mouettes, les drapeaux et les vagues, et bats un rival en trois flèches.",
+  "pros": [
+   {
+    "h": "Un doigt, un tir.",
+    "p": "Maintiens pour bander l'arc, fais glisser pour viser et relâche pour tirer. Une manche de trois flèches dure une à deux minutes."
+   },
+   {
+    "h": "Lis le vent marin.",
+    "p": "Les mouettes qui dérivent, les drapeaux qui claquent et les lignes d'écume sur les vagues trahissent le vent. Lis-les et la visée suit."
+   },
+   {
+    "h": "Un rival en trois flèches.",
+    "p": "Chaque manche se joue en trois flèches contre un rival : elle finit vite et on peut rejouer."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Vous cherchez un téléchargement public ?",
+    "p": "La version iOS est en TestFlight interne et le site n'est pas encore en ligne."
+   },
+   {
+    "h": "Vous cherchez du multijoueur ?",
+    "p": "Les manches de tir à l'arc se jouent seul contre des rivaux."
+   }
+  ],
+  "compare": {
+   "oneline": "Lire le vent au bord de la mer",
+   "style": "Tir à l'arc pixel art d'un doigt",
+   "length": "Une manche, trois flèches, une à trois minutes (objectif)",
+   "difficulty": "Le vent forcit dans les dernières manches",
+   "players": "Solo",
+   "platform": "iOS",
+   "offline": "À confirmer",
+   "pricing": "Plan de lancement à confirmer",
+   "languages": "12",
+   "status": "Site officiel en préparation"
+  }
+ },
+ "rallydot": {
+  "status": "Prochainement",
+  "platform": "iOS · Android",
+  "pricing": "Jeu en vue latérale gratuit · Marque 30 points ou plus en vue latérale pour débloquer 3 manches d'essai au Court Pro · Pass Court Pro (achat unique) · Sans publicité",
+  "tagline": "Réceptionne la balle, smashe dans l'espace libre et laisse les balles qui sortent retomber sans être touchées.",
+  "pros": [
+   {
+    "h": "Un échange d'un doigt.",
+    "p": "Fais glisser pour te placer pour la réception, puis touche pour smasher."
+   },
+   {
+    "h": "Des manches courtes, un record à battre.",
+    "p": "Place-toi juste sous la balle pour un PERFECT, puis vise ton smash loin du défenseur pour chercher un ACE."
+   },
+   {
+    "h": "Deux vues du court.",
+    "p": "Joue depuis le côté en paysage et regarde le Court Pro d'en haut en portrait."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Si tu veux des matchs longs",
+    "p": "Une manche dure une à trois minutes et vise à battre ton record."
+   },
+   {
+    "h": "Si tu veux des matchs en ligne ou une histoire",
+    "p": "C'est un défi de score en solo, sans match en ligne, mode histoire ni gestion d'équipe."
+   }
+  ],
+  "journal_label": "Journal de développement",
+  "compare": {
+   "oneline": "Volley pixel art d'un doigt",
+   "style": "Volley pixel art d'un doigt avec un record à battre",
+   "length": "Une à trois minutes par manche",
+   "difficulty": "La vitesse de balle et de visée augmente avec des échanges plus longs et des scores plus élevés",
+   "players": "Défi de score en solo",
+   "platform": "iOS · Android",
+   "offline": "À confirmer",
+   "pricing": "Jeu en vue latérale gratuit · Marque 30 points ou plus en vue latérale pour débloquer 3 manches d'essai au Court Pro · Pass Court Pro (achat unique) · Sans publicité",
+   "languages": "12",
+   "status": "Prochainement"
+  }
  }
 }

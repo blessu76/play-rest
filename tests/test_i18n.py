@@ -149,7 +149,7 @@ class AllLanguages(unittest.TestCase):
         def mark(l, text):
             m = self.i18n[l]["en_mark"]
             return text + (m if m.startswith("（") else " " + m)
-        english_feed_fallback = {"iltonggi", "inkisle", "sunmeld", "claimball", "blushlab", "mossgarden"}
+        english_feed_fallback = {"iltonggi", "inkisle", "sunmeld", "claimball", "blushlab", "mossgarden", "rallydot"}
         for lang in bs.LANGS:
             h = self.read(pre(lang) + "index.html")
             made = h.split('id="made"')[1].split("</section>")[0]
@@ -158,7 +158,7 @@ class AllLanguages(unittest.TestCase):
                 r'<a class="textlink" href="https://(\w+)\.ipe\.rest/[\w/-]*feed\.xml" rel="noopener"([^>]*)>([^<]+)</a>',
                 made,
             )
-            self.assertEqual(len(feeds), 8, lang)
+            self.assertEqual(len(feeds), 9, lang)
             expected = english_feed_fallback if lang in bs.MT_LANGS else {"iltonggi"} if lang == "ko" else set()
             self.assertEqual({game for game, attrs, _ in feeds if attrs == en}, expected, lang)
             label = self.i18n[lang]["made_feed"]

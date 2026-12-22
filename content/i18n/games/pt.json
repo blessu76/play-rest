@@ -852,5 +852,90 @@
    "languages": "A anunciar",
    "status": "Site em preparação"
   }
+ },
+ "gullseye": {
+  "status": "Site em preparação",
+  "platform": "iOS",
+  "pricing": "Plano de lançamento a anunciar",
+  "tagline": "Um jogo de arco e flecha em pixel art à beira-mar. Retese, mire e solte com um dedo, leia o vento nas gaivotas, bandeiras e ondas, e vença um rival em três flechas.",
+  "pros": [
+   {
+    "h": "Um dedo, um tiro.",
+    "p": "Segure para retesar o arco, arraste para mirar e solte para atirar. Uma rodada de três flechas dura um ou dois minutos."
+   },
+   {
+    "h": "Leia o vento do mar.",
+    "p": "Gaivotas à deriva, bandeiras tremulando e fileiras de espuma nas ondas são as pistas do vento. Leia-as e a mira acompanha."
+   },
+   {
+    "h": "Um rival em três flechas.",
+    "p": "Cada rodada são três flechas contra um rival, então termina rápido e você pode jogar de novo."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Procurando um download público?",
+    "p": "A versão de iOS está no TestFlight interno e o site ainda não está no ar."
+   },
+   {
+    "h": "Procurando multijogador?",
+    "p": "As rodadas de arco e flecha são jogadas sozinho contra rivais."
+   }
+  ],
+  "compare": {
+   "oneline": "Ler o vento à beira-mar",
+   "style": "Arco e flecha em pixel art com um dedo",
+   "length": "Uma rodada são três flechas, um a três minutos (meta)",
+   "difficulty": "O vento fica mais forte nas rodadas finais",
+   "players": "Um jogador",
+   "platform": "iOS",
+   "offline": "A anunciar",
+   "pricing": "Plano de lançamento a anunciar",
+   "languages": "12",
+   "status": "Site em preparação"
+  }
+ },
+ "rallydot": {
+  "status": "Em breve",
+  "platform": "iOS · Android",
+  "pricing": "Visão lateral grátis · Faça 30 pontos ou mais numa rodada lateral para liberar 3 rodadas de teste na Quadra Pro · Passe da Quadra Pro (compra única) · Sem anúncios",
+  "tagline": "Receba a bola, ataque no espaço vazio e deixe as bolas que vão para fora caírem sem toque.",
+  "pros": [
+   {
+    "h": "Rally com um dedo.",
+    "p": "Arraste para se posicionar e receber, depois toque para atacar."
+   },
+   {
+    "h": "Rodadas curtas, um recorde a bater.",
+    "p": "Fique bem embaixo da bola para um PERFECT e mire o ataque longe do defensor para buscar um ACE."
+   },
+   {
+    "h": "Duas visões da quadra.",
+    "p": "Jogue de lado em paisagem e veja a Quadra Pro de cima em retrato."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Se você quer partidas longas",
+    "p": "Uma rodada dura cerca de um a três minutos e foca em bater seu recorde."
+   },
+   {
+    "h": "Se você quer partidas online ou uma história",
+    "p": "É um desafio de pontos sozinho, sem partidas online, modo história ou montagem de time."
+   }
+  ],
+  "journal_label": "Diário de desenvolvimento",
+  "compare": {
+   "oneline": "Vôlei em pixel art com um dedo",
+   "style": "Vôlei em pixel art com um dedo e um recorde a perseguir",
+   "length": "Um a três minutos por rodada",
+   "difficulty": "A velocidade da bola e da mira sobe conforme os ralis ficam mais longos e os pontos sobem",
+   "players": "Desafio de pontos sozinho",
+   "platform": "iOS · Android",
+   "offline": "A anunciar",
+   "pricing": "Visão lateral grátis · Faça 30 pontos ou mais numa rodada lateral para liberar 3 rodadas de teste na Quadra Pro · Passe da Quadra Pro (compra única) · Sem anúncios",
+   "languages": "12",
+   "status": "Em breve"
+  }
  }
 }

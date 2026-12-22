@@ -19,8 +19,9 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "mongsil": "https://mongsil.ipe.rest/en/", "petalrampart": "https://petalrampart.ipe.rest/en/",
          "stampost": "https://stampost.ipe.rest/?lang=en", "shoopa": "https://shoopa.ipe.rest/?lang=en",
          "strawmaze": "https://strawmaze.ipe.rest", "acornvoy": "https://acornvoy.ipe.rest",
-         "railthump": "https://railthump.ipe.rest", "pongdang": "https://pongdang.ipe.rest"}
-NOT_LIVE = ("strawmaze", "acornvoy", "railthump")
+         "railthump": "https://railthump.ipe.rest", "pongdang": "https://pongdang.ipe.rest",
+         "gullseye": "https://gullseye.ipe.rest", "rallydot": "https://rallydot.ipe.rest"}
+NOT_LIVE = ("strawmaze", "acornvoy", "railthump", "gullseye")
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
 APP_STATUS_IDS = {"duskblocks", "bottledmarbles", "mongsil", "petalrampart"}
 APP_STATUS = {"en": "Coming soon", "ko": "출시 예정", "ja": "配信予定", "zh-Hant": "即將推出",
@@ -59,6 +60,8 @@ def expected_game_home(gid, lang):
         return f"{base}/{lang}/"
     if gid == "todaydate" and lang != "en":
         return f"{base}/{lang.lower()}/"
+    if gid == "rallydot" and lang != "en":
+        return f"{base}/{lang}/"
     return base
 
 
@@ -240,6 +243,8 @@ class Built(unittest.TestCase):
             gid = g["id"]
             wanted = {"url", "live"}
             if gid == "tentrunk":
+                wanted.add("localized")
+            elif gid == "rallydot":
                 wanted.add("localized")
             elif gid == "todaydate":
                 wanted.add("localized_paths")
@@ -474,7 +479,8 @@ class Built(unittest.TestCase):
         status_lines = [line for line in llms.split("\n") if "Status:" in line]
         self.assertEqual(len(status_lines), len(GAMES))
         for gid, line in zip(GAMES, status_lines):
-            self.assertIn("Status: Coming soon." if gid in LIVE else "Status: Website in preparation.", line)
+            expected = "Status: Coming soon." if gid in LIVE else "Status: Website in preparation."
+            self.assertIn(expected, line)
             if gid in APP_STATUS_IDS:
                 self.assertIn("Status: Coming soon. Platform: iOS · Android.", line)
 

@@ -852,5 +852,90 @@
    "languages": "Sẽ thông báo sau",
    "status": "Đang chuẩn bị trang chính thức"
   }
+ },
+ "gullseye": {
+  "status": "Đang chuẩn bị trang chính thức",
+  "platform": "iOS",
+  "pricing": "Kế hoạch phát hành sẽ thông báo sau",
+  "tagline": "Trò bắn cung đồ họa pixel bên bờ biển. Kéo, ngắm và thả bằng một ngón tay, đọc hướng gió từ hải âu, cờ và sóng, rồi thắng đối thủ trong ba mũi tên.",
+  "pros": [
+   {
+    "h": "Một ngón, một phát.",
+    "p": "Giữ để kéo cung, kéo để ngắm và thả để bắn. Một ván ba mũi tên kéo dài một hai phút."
+   },
+   {
+    "h": "Đọc gió biển.",
+    "p": "Hải âu trôi dạt, cờ phần phật và những dải bọt trên sóng là manh mối của gió. Đọc được chúng thì đường ngắm theo sau."
+   },
+   {
+    "h": "Một đối thủ trong ba mũi tên.",
+    "p": "Mỗi ván là ba mũi tên với một đối thủ, nên kết thúc nhanh và bạn có thể chơi lại ngay."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Đang tìm bản tải công khai?",
+    "p": "Bản iOS đang ở TestFlight nội bộ, và trang web chưa mở."
+   },
+   {
+    "h": "Đang tìm chế độ nhiều người?",
+    "p": "Các ván bắn cung chơi một mình với đối thủ."
+   }
+  ],
+  "compare": {
+   "oneline": "Đọc gió bên bờ biển",
+   "style": "Bắn cung pixel một ngón",
+   "length": "Một ván ba mũi tên, một đến ba phút (mục tiêu)",
+   "difficulty": "Gió mạnh dần ở các ván sau",
+   "players": "Một người",
+   "platform": "iOS",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Kế hoạch phát hành sẽ thông báo sau",
+   "languages": "12",
+   "status": "Đang chuẩn bị trang chính thức"
+  }
+ },
+ "rallydot": {
+  "status": "Sắp ra mắt",
+  "platform": "iOS · Android",
+  "pricing": "Chế độ nhìn ngang miễn phí · Ghi 30 điểm trở lên trong một ván nhìn ngang để mở 3 ván thử Sân Pro · Vé Sân Pro (mua một lần) · Không quảng cáo",
+  "tagline": "Đỡ bóng, đập vào khoảng trống và để bóng bay ra ngoài rơi xuống mà không chạm.",
+  "pros": [
+   {
+    "h": "Rally bằng một ngón.",
+    "p": "Kéo để vào vị trí đỡ bóng, rồi chạm để đập."
+   },
+   {
+    "h": "Ván ngắn, có kỷ lục để phá.",
+    "p": "Vào ngay dưới bóng để có PERFECT, rồi nhắm cú đập ra xa hậu vệ để tìm ACE."
+   },
+   {
+    "h": "Hai góc nhìn sân đấu.",
+    "p": "Chơi từ bên hông khi nằm ngang và nhìn Sân Pro từ trên xuống khi dựng dọc."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Nếu bạn muốn trận dài",
+    "p": "Một ván kéo dài khoảng một đến ba phút và tập trung vào việc phá kỷ lục của bạn."
+   },
+   {
+    "h": "Nếu bạn muốn đấu trực tuyến hoặc cốt truyện",
+    "p": "Đây là thử thách điểm một mình, không có đấu trực tuyến, chế độ cốt truyện hay xây dựng đội."
+   }
+  ],
+  "journal_label": "Nhật ký phát triển",
+  "compare": {
+   "oneline": "Bóng chuyền pixel một ngón",
+   "style": "Bóng chuyền pixel một ngón với kỷ lục để theo đuổi",
+   "length": "Một đến ba phút mỗi ván",
+   "difficulty": "Tốc độ bóng và ngắm tăng khi rally dài hơn và điểm số cao lên",
+   "players": "Thử thách điểm một mình",
+   "platform": "iOS · Android",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Chế độ nhìn ngang miễn phí · Ghi 30 điểm trở lên trong một ván nhìn ngang để mở 3 ván thử Sân Pro · Vé Sân Pro (mua một lần) · Không quảng cáo",
+   "languages": "12",
+   "status": "Sắp ra mắt"
+  }
  }
 }

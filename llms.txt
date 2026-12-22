@@ -1,8 +1,8 @@
 # ipe() Games
 
-> 20 small games from ipe(). Explore the lineup and visit official game sites as they open.
+> 22 small games from ipe(). Explore the lineup and visit official game sites as they open.
 
-play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It lists 20 games and links to 17 official game sites. The portal has no accounts or ads and collects only basic visit statistics through Google Analytics. The footer links to the common ipe() terms. The journal covers turn-based games, games for short breaks and how ipe() makes games.
+play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It lists 22 games and links to 18 official game sites. The portal has no accounts or ads and collects only basic visit statistics through Google Analytics. The footer links to the common ipe() terms. The journal covers turn-based games, games for short breaks and how ipe() makes games.
 
 ## The games
 
@@ -26,6 +26,8 @@ play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It 
 - Acornvoy: Send squirrels past owl towers to bring acorns home before sunset. Status: Website in preparation. Platform: iOS · Android.
 - Railthump: Switch between three rails, chain crate breaks and dodge rocks as the mine cart speeds up. Status: Website in preparation. Platform: iOS · Android.
 - [Pongdang Lotus Hop](https://pongdang.ipe.rest): Leap diagonally across lily pads and lotus flowers. Link blooms and stay ahead of the wave. Status: Coming soon. Platform: iOS · Android.
+- Gullseye: A dot-art archery game by the sea. Draw, aim and release with one finger, read the wind from gulls, flags and waves, and beat a rival over three arrows. Status: Website in preparation. Platform: iOS. Pricing: Launch plan to be announced.
+- [Rallydot](https://rallydot.ipe.rest): Dig the ball, spike into open space, and let balls headed out land untouched. Status: Coming soon. Platform: iOS · Android. Pricing: Free side-view play · Score 30 or more in a side-view round to unlock 3 Pro Court trial rounds · Pro Court Pass (one-time purchase) · No ads.
 
 ## How ipe makes games
 
@@ -39,6 +41,9 @@ play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It 
 
 RSS: https://play.ipe.rest/journal/feed.xml
 
+- [Showing how hard a level really is](https://play.ipe.rest/journal/2026-12-22-showing-how-hard-a-level-really-is/): How Inkisle measures level difficulty with bots, and why that is not the same as human players. What the numbers can tell you and what they cannot.
+- [Sorting as a way to rest](https://play.ipe.rest/journal/2026-12-18-sorting-as-a-way-to-rest/): Bottled Marbles is a sorting puzzle: put marbles of one color into each bottle. Why tidying can feel restful, and how we want levels to stay fair.
+- [A calm puzzle, not a hurried one](https://play.ipe.rest/journal/2026-12-15-a-puzzle-without-a-hurry/): Dusk Blocks is a block puzzle we want to feel calm. Why a calm pace suits a short break, and why we aim for pieces that can be placed.
 - [A game that grows while you are away](https://play.ipe.rest/journal/2026-12-11-a-game-that-grows-while-you-are-away/): Moss Garden is an idle garden game. What it means for a game to keep going without you, and the three things we want it not to do: nag, punish or pile up.
 - [One tap, one minute](https://play.ipe.rest/journal/2026-12-08-one-tap-one-minute/): Tottertop is a tower game with one input, aiming at rounds of about a minute. Why a very small control suits a very small break, and how the tower should fall.
 - [How our games make money, said plainly](https://play.ipe.rest/journal/2026-12-04-how-our-games-are-paid-for/): Tottertop is free, with no ads and no in-app purchases. Other games state their prices on their cards, and where a price is not set, we say so.

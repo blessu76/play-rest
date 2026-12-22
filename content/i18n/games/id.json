@@ -852,5 +852,90 @@
    "languages": "Akan diumumkan",
    "status": "Situs resmi sedang disiapkan"
   }
+ },
+ "gullseye": {
+  "status": "Situs resmi sedang disiapkan",
+  "platform": "iOS",
+  "pricing": "Rencana peluncuran akan diumumkan",
+  "tagline": "Permainan panahan pixel art di tepi laut. Tarik, bidik, dan lepaskan dengan satu jari, baca arah angin dari camar, bendera, dan ombak, lalu kalahkan rival dalam tiga anak panah.",
+  "pros": [
+   {
+    "h": "Satu jari, satu tembakan.",
+    "p": "Tahan untuk menarik busur, geser untuk membidik, dan lepaskan untuk menembak. Satu ronde tiga anak panah selesai dalam satu dua menit."
+   },
+   {
+    "h": "Baca angin laut.",
+    "p": "Camar yang terbawa arus, bendera yang berkibar, dan baris buih di ombak adalah petunjuk angin. Bacalah, dan bidikan mengikuti."
+   },
+   {
+    "h": "Rival dalam tiga anak panah.",
+    "p": "Setiap ronde adalah tiga anak panah melawan rival, cepat selesai dan bisa langsung dicoba lagi."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Mencari unduhan publik?",
+    "p": "Versi iOS ada di TestFlight internal, dan situsnya belum dibuka."
+   },
+   {
+    "h": "Mencari mode multipemain?",
+    "p": "Ronde panahan dimainkan sendiri melawan rival."
+   }
+  ],
+  "compare": {
+   "oneline": "Membaca angin di tepi laut",
+   "style": "Panahan pixel art satu jari",
+   "length": "Satu ronde tiga anak panah, satu sampai tiga menit (target)",
+   "difficulty": "Angin makin kencang di ronde-ronde akhir",
+   "players": "Satu pemain",
+   "platform": "iOS",
+   "offline": "Akan diumumkan",
+   "pricing": "Rencana peluncuran akan diumumkan",
+   "languages": "12",
+   "status": "Situs resmi sedang disiapkan"
+  }
+ },
+ "rallydot": {
+  "status": "Segera hadir",
+  "platform": "iOS · Android",
+  "pricing": "Mode samping gratis · Cetak 30 poin atau lebih dalam satu ronde mode samping untuk membuka 3 ronde uji Lapangan Pro · Lapangan Pro Pass (sekali beli) · Tanpa iklan",
+  "tagline": "Terima bola, spike ke ruang kosong, dan biarkan bola yang keluar jatuh sendiri tanpa disentuh.",
+  "pros": [
+   {
+    "h": "Rally dengan satu jari.",
+    "p": "Geser untuk mengambil posisi menerima bola, lalu ketuk untuk spike."
+   },
+   {
+    "h": "Ronde singkat, ada rekor untuk dikalahkan.",
+    "p": "Tepat di bawah bola untuk PERFECT, lalu arahkan spike jauh dari pemain bertahan untuk mengejar ACE."
+   },
+   {
+    "h": "Dua sudut pandang lapangan.",
+    "p": "Main dari samping dalam mode lanskap, dan lihat Lapangan Pro dari atas dalam mode potret."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Jika ingin pertandingan panjang",
+    "p": "Satu ronde berlangsung sekitar satu sampai tiga menit dan fokus mengalahkan rekormu."
+   },
+   {
+    "h": "Jika ingin pertandingan daring atau cerita",
+    "p": "Ini tantangan skor sendiri tanpa pertandingan daring, mode cerita, atau pembinaan tim."
+   }
+  ],
+  "journal_label": "Jurnal pengembangan",
+  "compare": {
+   "oneline": "Bola voli pixel satu jari",
+   "style": "Bola voli pixel satu jari dengan rekor untuk dikejar",
+   "length": "Satu sampai tiga menit per ronde",
+   "difficulty": "Kecepatan bola dan bidikan naik seiring rally memanjang dan skor menanjak",
+   "players": "Tantangan skor sendiri",
+   "platform": "iOS · Android",
+   "offline": "Akan diumumkan",
+   "pricing": "Mode samping gratis · Cetak 30 poin atau lebih dalam satu ronde mode samping untuk membuka 3 ronde uji Lapangan Pro · Lapangan Pro Pass (sekali beli) · Tanpa iklan",
+   "languages": "12",
+   "status": "Segera hadir"
+  }
  }
 }

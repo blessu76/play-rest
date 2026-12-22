@@ -852,5 +852,90 @@
    "languages": "Wird noch bekannt gegeben",
    "status": "Offizielle Website in Vorbereitung"
   }
+ },
+ "gullseye": {
+  "status": "Offizielle Website in Vorbereitung",
+  "platform": "iOS",
+  "pricing": "Startplan wird noch angekündigt",
+  "tagline": "Ein Dot-Art-Bogenschießen am Meer. Mit einem Finger spannen, zielen und loslassen, den Wind an Möwen, Flaggen und Wellen ablesen und einen Rivalen über drei Pfeile schlagen.",
+  "pros": [
+   {
+    "h": "Ein Finger, ein Schuss.",
+    "p": "Gedrückt halten spannt den Bogen, ziehen zielt, loslassen schießt. Eine Runde aus drei Pfeilen dauert ein bis zwei Minuten."
+   },
+   {
+    "h": "Den Wind am Meer lesen.",
+    "p": "Treibende Möwen, flatternde Flaggen und Schaumreihen auf den Wellen verraten den Wind. Wer sie liest, trifft besser."
+   },
+   {
+    "h": "Ein Rivale über drei Pfeile.",
+    "p": "Jede Runde geht über drei Pfeile gegen einen Rivalen, sie ist schnell vorbei und gleich wieder spielbar."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Suchst du einen öffentlichen Download?",
+    "p": "Die iOS-Version läuft im internen TestFlight, die Website ist noch nicht online."
+   },
+   {
+    "h": "Suchst du Mehrspieler?",
+    "p": "Die Bogenschieß-Runden spielst du allein gegen Rivalen."
+   }
+  ],
+  "compare": {
+   "oneline": "Den Wind am Meer lesen",
+   "style": "Dot-Art-Bogenschießen mit einem Finger",
+   "length": "Eine Runde sind drei Pfeile, ein bis drei Minuten (Ziel)",
+   "difficulty": "Der Wind wird in späteren Runden stärker",
+   "players": "Solo",
+   "platform": "iOS",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Startplan wird noch angekündigt",
+   "languages": "12",
+   "status": "Offizielle Website in Vorbereitung"
+  }
+ },
+ "rallydot": {
+  "status": "Demnächst",
+  "platform": "iOS · Android",
+  "pricing": "Seitenansicht kostenlos · 30 Punkte oder mehr in einer Runde aus der Seitenansicht schalten 3 Testrunden im Pro Court frei · Pro-Court-Pass (Einmalkauf) · Keine Werbung",
+  "tagline": "Nimm den Ball an, schlage in den freien Raum und lass Bälle, die ins Aus gehen, einfach landen.",
+  "pros": [
+   {
+    "h": "Rallye mit einem Finger.",
+    "p": "Ziehe, um dich für die Ballannahme zu positionieren, und tippe, um zu schmettern."
+   },
+   {
+    "h": "Kurze Runden, eine Bestmarke zu schlagen.",
+    "p": "Geh genau unter den Ball für ein PERFECT und ziele beim Schmettern weit weg vom Verteidiger für ein ACE."
+   },
+   {
+    "h": "Zwei Ansichten des Platzes.",
+    "p": "Spiele im Querformat von der Seite und sieh den Pro Court im Hochformat von oben."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Wenn du lange Matches möchtest",
+    "p": "Eine Runde dauert etwa ein bis drei Minuten und zielt auf deine Bestmarke."
+   },
+   {
+    "h": "Wenn du Online-Duelle oder eine Geschichte möchtest",
+    "p": "Das ist eine Solo-Punktejagd ohne Online-Duelle, Storymodus oder Teamaufbau."
+   }
+  ],
+  "journal_label": "Entwicklungstagebuch",
+  "compare": {
+   "oneline": "Pixel-Volleyball mit einem Finger",
+   "style": "Pixel-Volleyball mit einem Finger und Bestmarken-Jagd",
+   "length": "Ein bis drei Minuten pro Runde",
+   "difficulty": "Ball- und Zielgeschwindigkeit steigen mit längeren Rallyes und höheren Punkten",
+   "players": "Solo-Bestmarkenjagd",
+   "platform": "iOS · Android",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Seitenansicht kostenlos · 30 Punkte oder mehr in einer Runde aus der Seitenansicht schalten 3 Testrunden im Pro Court frei · Pro-Court-Pass (Einmalkauf) · Keine Werbung",
+   "languages": "12",
+   "status": "Demnächst"
+  }
  }
 }

@@ -429,49 +429,49 @@
       "status": "Yakında. Geliştirme aşamasında"
     }
   },
- "todaydate": {
-  "status": "Çok yakında",
-  "platform": "iOS için TestFlight testi sürüyor",
-  "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
-  "tagline": "Üç yanıttan birini seç ve sahnenin nasıl devam ettiğini gör.",
-  "pros": [
-   {
-    "h": "Bir buluşmada üç yanıt",
-    "p": "How’s Today’de her buluşma sahnesi bir durum ve üç yanıt seçeneği sunar. Birini seçip sonrasında ne olduğunu oku. Yanıtın sahnenin gidişini değiştirebilir."
-   },
-   {
-    "h": "Önce durumu oku",
-    "p": "Seçim yapmadan önce neler olduğunu oku. Bir sonraki oyunda aynı sahneye denk gelirsen başka bir yanıt seçip nelerin değiştiğine bak."
-   },
-   {
-    "h": "İsteğe bağlı ek içerik",
-    "p": "Daha fazla sahne ya da süsleme istersen uygulama içinden satın aldığın puanlarla bunları açabilirsin. Temel oyunu satın alma yapmadan da oynayabilirsin."
-   }
-  ],
-  "cons": [
-   {
-    "h": "Aksiyon mu arıyorsun?",
-    "p": "Oyun, hikâye okumaya ve seçim yapmaya odaklanıyor."
-   },
-   {
-    "h": "Bugün indirmek mi istiyorsun?",
-    "p": "iOS sürümü TestFlight’ta test ediliyor."
-   }
-  ],
-  "journal_label": "Geliştirme günlüğü",
-  "compare": {
-   "oneline": "Bir buluşmada üç yanıt",
-   "style": "Hikâye ve seçimler",
-   "length": "—",
-   "difficulty": "—",
-   "players": "Tek oyunculu",
-   "platform": "iOS için TestFlight testi sürüyor",
-   "offline": "—",
-   "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
-   "languages": "12",
-   "status": "iOS için TestFlight testi sürüyor"
-  }
- },
+  "todaydate": {
+    "status": "Çok yakında",
+    "platform": "iOS için TestFlight testi sürüyor",
+    "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
+    "tagline": "Üç yanıttan birini seç ve sahnenin nasıl devam ettiğini gör.",
+    "pros": [
+      {
+        "h": "Bir buluşmada üç yanıt",
+        "p": "How’s Today’de her buluşma sahnesi bir durum ve üç yanıt seçeneği sunar. Birini seçip sonrasında ne olduğunu oku. Yanıtın sahnenin gidişini değiştirebilir."
+      },
+      {
+        "h": "Önce durumu oku",
+        "p": "Seçim yapmadan önce neler olduğunu oku. Bir sonraki oyunda aynı sahneye denk gelirsen başka bir yanıt seçip nelerin değiştiğine bak."
+      },
+      {
+        "h": "İsteğe bağlı ek içerik",
+        "p": "Daha fazla sahne ya da süsleme istersen uygulama içinden satın aldığın puanlarla bunları açabilirsin. Temel oyunu satın alma yapmadan da oynayabilirsin."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Aksiyon mu arıyorsun?",
+        "p": "Oyun, hikâye okumaya ve seçim yapmaya odaklanıyor."
+      },
+      {
+        "h": "Bugün indirmek mi istiyorsun?",
+        "p": "iOS sürümü TestFlight’ta test ediliyor."
+      }
+    ],
+    "journal_label": "Geliştirme günlüğü",
+    "compare": {
+      "oneline": "Bir buluşmada üç yanıt",
+      "style": "Hikâye ve seçimler",
+      "length": "—",
+      "difficulty": "—",
+      "players": "Tek oyunculu",
+      "platform": "iOS için TestFlight testi sürüyor",
+      "offline": "—",
+      "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
+      "languages": "12",
+      "status": "iOS için TestFlight testi sürüyor"
+    }
+  },
   "tentrunk": {
     "status": "Çok yakında",
     "platform": "iOS · Android",
@@ -851,6 +851,91 @@
       "pricing": "Daha sonra açıklanacak",
       "languages": "Daha sonra açıklanacak",
       "status": "Resmî site hazırlanıyor"
+    }
+  },
+  "gullseye": {
+    "status": "Resmî site hazırlanıyor",
+    "platform": "iOS",
+    "pricing": "Çıkış planı duyurulacak",
+    "tagline": "Deniz kıyısında geçen piksel sanatlı bir okçuluk oyunu. Tek parmakla ger, nişan al ve bırak, rüzgârı martılardan, bayraklardan ve dalgalardan oku ve bir rakibi üç okla yen.",
+    "pros": [
+      {
+        "h": "Tek parmak, tek atış.",
+        "p": "Yayı germek için basılı tut, nişan almak için sürükle ve atmak için bırak. Üç okluk bir raund bir iki dakika sürer."
+      },
+      {
+        "h": "Deniz kıyısı rüzgârını oku.",
+        "p": "Sürüklenen martılar, dalgalanan bayraklar ve dalgalardaki köpük sıraları rüzgârın ipuçlarıdır. Oku, nişan da peşinden gelir."
+      },
+      {
+        "h": "Üç okluk bir rakip.",
+        "p": "Her raund bir rakibe karşı üç oktur; çabuk biter ve hemen yeniden oynayabilirsin."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Herkese açık indirme mi arıyorsun?",
+        "p": "iOS sürümü dahili TestFlight'ta ve site henüz açılmadı."
+      },
+      {
+        "h": "Çok oyunculu mu arıyorsun?",
+        "p": "Okçuluk raundları rakiplere karşı tek başına oynanır."
+      }
+    ],
+    "compare": {
+      "oneline": "Deniz kıyısında rüzgârı okumak",
+      "style": "Tek parmaklı piksel okçuluk",
+      "length": "Bir raund üç ok, bir ile üç dakika (hedef)",
+      "difficulty": "Rüzgâr son raundlarda güçlenir",
+      "players": "Tek oyuncu",
+      "platform": "iOS",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Çıkış planı duyurulacak",
+      "languages": "12",
+      "status": "Resmî site hazırlanıyor"
+    }
+  },
+  "rallydot": {
+    "status": "Yakında",
+    "platform": "iOS · Android",
+    "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
+    "tagline": "Topu karşıla, boş alana smaç yap ve dışarı giden topların dokunulmadan düşmesine izin ver.",
+    "pros": [
+      {
+        "h": "Tek parmakla ralli.",
+        "p": "Topu karşılamak için konumlanmak üzere sürükle, sonra smaç için dokun."
+      },
+      {
+        "h": "Kısa raundlar, kırılacak bir rekor.",
+        "p": "PERFECT için topun tam altına geç, sonra ACE için smacını savunucudan uzağa nişanla."
+      },
+      {
+        "h": "Kortun iki görünümü.",
+        "p": "Yatayda yandan oyna, dikeyde Pro Kort'u yukarıdan gör."
+      }
+    ],
+    "cons": [
+      {
+        "h": "Uzun maçlar istiyorsan",
+        "p": "Bir raund bir ile üç dakika sürer ve rekorunu kırmaya odaklanır."
+      },
+      {
+        "h": "Çevrimiçi maç ya da hikâye istiyorsan",
+        "p": "Bu, çevrimiçi maç, hikâye modu veya takım kurma olmadan tek başına puan yarışıdır."
+      }
+    ],
+    "journal_label": "Geliştirme günlüğü",
+    "compare": {
+      "oneline": "Tek parmakla piksel voleybol",
+      "style": "Tek parmaklı piksel voleybol, kovalanacak bir rekorla",
+      "length": "Raund başına bir ile üç dakika",
+      "difficulty": "Ralliler uzayıp puanlar yükseldikçe top ve nişan hızı artar",
+      "players": "Tek başına puan yarışı",
+      "platform": "iOS · Android",
+      "offline": "Daha sonra açıklanacak",
+      "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
+      "languages": "12",
+      "status": "Yakında"
     }
   }
 }
