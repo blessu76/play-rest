@@ -3382,6 +3382,335 @@
     }
    },
    "icon_version": "d85ef877"
+  },
+  {
+   "id": "gullseye",
+   "category": "arcade",
+   "name": {
+    "en": "Gullseye",
+    "ko": "물새포 궁사"
+   },
+   "sub": {
+    "en": "Seaside Archery",
+    "ko": "Gullseye · Seaside Archery"
+   },
+   "site": {
+    "url": "https://gullseye.ipe.rest/en/",
+    "live": false
+   },
+   "icon": "gullseye.png",
+   "icon_version": "86e41de3",
+   "accent": [
+    "#1b6ea8",
+    "#7ec4e6"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "genre": [
+    "Archery"
+   ],
+   "testflight": true,
+   "use_app_status": true,
+   "status": {
+    "en": "TestFlight",
+    "ko": "TestFlight"
+   },
+   "platform": {
+    "en": "iOS first, internal TestFlight",
+    "ko": "iOS 먼저, 내부 TestFlight"
+   },
+   "pricing": {
+    "en": "Launch plan to be announced",
+    "ko": "출시 계획 추후 안내"
+   },
+   "tagline": {
+    "en": "A dot-art archery game by the sea. Draw, aim and release with one finger, read the wind from gulls, flags and waves, and beat a rival over three arrows.",
+    "ko": "바닷가를 배경으로 한 도트 양궁 게임. 한 손가락으로 당겨 조준하고 떼어 쏘며, 갈매기·깃발·파도로 바람을 읽고 세 발로 라이벌과 겨룹니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "One finger, one shot.",
+      "ko": "한 손가락으로 한 발."
+     },
+     "p": {
+      "en": "Press and hold to draw the bow, drag to aim, and release to shoot. A round of three arrows takes a minute or two.",
+      "ko": "누르고 있으면 시위를 당기고, 끌어서 조준하고, 떼면 화살이 나갑니다. 세 발 한 판은 1~2분이면 끝납니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Read the seaside wind.",
+      "ko": "바닷바람을 읽습니다."
+     },
+     "p": {
+      "en": "Drifting gulls, flapping flags and rows of foam on the waves are the clues to the wind. Read them and the aim follows.",
+      "ko": "갈매기가 밀려가는 방향, 깃발이 펄럭이는 세기, 파도 거품 줄이 바람의 단서입니다. 단서를 읽으면 조준이 따라옵니다."
+     }
+    },
+    {
+     "h": {
+      "en": "A story, and a bow workshop.",
+      "ko": "이야기와 활 공방."
+     },
+     "p": {
+      "en": "Win a round over three arrows to earn coins, then spend them at grandpa's bow workshop on the bow, fletching and string. Story chapters tie the rounds together.",
+      "ko": "세 발 합계로 라이벌을 이기면 엽전을 받고, 그 돈으로 할아버지 활 공방에서 활·깃·시위 부품을 강화합니다. 장이 이어지며 이야기가 붙습니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Looking for a public download?",
+      "ko": "공개 다운로드를 찾는 분"
+     },
+     "p": {
+      "en": "The iOS build is in internal TestFlight, and the website is not up yet.",
+      "ko": "iOS 빌드는 내부 TestFlight 단계이고, 웹사이트는 아직 열리지 않았습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Looking for multiplayer?",
+      "ko": "멀티플레이를 찾는 분"
+     },
+     "p": {
+      "en": "The archery rounds are played alone against rivals.",
+      "ko": "양궁 한 판은 라이벌과 혼자 겨룹니다."
+     }
+    }
+   ],
+   "journal": null,
+   "compare": {
+    "oneline": {
+     "en": "Reading the wind by the sea",
+     "ko": "바닷바람을 읽는 양궁"
+    },
+    "style": {
+     "en": "One-finger dot archery",
+     "ko": "한 손가락 도트 양궁"
+    },
+    "length": {
+     "en": "A round is three arrows, one to three minutes (target)",
+     "ko": "한 판 세 발, 1~3분 (목표)"
+    },
+    "difficulty": {
+     "en": "The wind grows stronger in later rounds",
+     "ko": "뒤 라운드일수록 바람이 셈"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS first, internal TestFlight",
+     "ko": "iOS 먼저, 내부 TestFlight"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Launch plan to be announced",
+     "ko": "출시 계획 추후 안내"
+    },
+    "languages": {
+     "en": "12",
+     "ko": "12개"
+    },
+    "status": {
+     "en": "TestFlight",
+     "ko": "TestFlight"
+    }
+   }
+  },
+  {
+   "id": "rallydot",
+   "category": "arcade",
+   "name": {
+    "en": "Rallydot",
+    "ko": "랠리닷 배구"
+   },
+   "sub": {
+    "en": "Pixel Volley Arcade",
+    "ko": "Rallydot · Pixel Volley Arcade"
+   },
+   "site": {
+    "url": "https://rallydot.ipe.rest",
+    "live": true,
+    "localized": true
+   },
+   "icon": "rallydot.png",
+   "icon_version": "a6978bf1",
+   "accent": [
+    "#1f6f8b",
+    "#7cc7de"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Sports"
+   ],
+   "testflight": true,
+   "use_app_status": true,
+   "status": {
+    "en": "TestFlight",
+    "ko": "TestFlight"
+   },
+   "platform": {
+    "en": "iOS and Android coming soon",
+    "ko": "iOS·Android 출시 준비 중"
+   },
+   "pricing": {
+    "en": "Free side-view play · Score 30 or more in a side-view round to unlock 3 Pro Court trial rounds · Pro Court Pass (one-time purchase) · No ads",
+    "ko": "옆 시점 무료 · 옆 시점 한 판에서 30점 이상을 기록하면 프로 코트 체험 3판 · 프로 코트 패스 1회 구매 · 광고 없음"
+   },
+   "tagline": {
+    "en": "Dig the ball, spike into open space, and let balls headed out land untouched.",
+    "ko": "공을 받아 빈 곳으로 스파이크하고, 아웃될 공은 그대로 두세요."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Rally with one finger.",
+      "ko": "한 손가락으로 랠리."
+     },
+     "p": {
+      "en": "Drag to move into position for a dig, then tap to spike.",
+      "ko": "손가락을 끌어 공을 받을 위치로 이동하고, 화면을 톡 눌러 스파이크하세요."
+     }
+    },
+    {
+     "h": {
+      "en": "Short rounds, a high score to beat.",
+      "ko": "짧은 한 판, 기록 도전."
+     },
+     "p": {
+      "en": "Get right under the ball for a PERFECT, then aim your spike well away from the defender to go for an ACE.",
+      "ko": "공 바로 아래에서 받으면 PERFECT. 수비수와 거리가 먼 빈 곳으로 스파이크해 ACE를 노리세요."
+     }
+    },
+    {
+     "h": {
+      "en": "Two views of the court.",
+      "ko": "두 시점으로 즐기는 배구."
+     },
+     "p": {
+      "en": "Play from the side in landscape, and see the Pro Court from above in portrait.",
+      "ko": "가로 화면에서는 옆에서, 세로 화면의 프로 코트에서는 위에서 코트를 보며 플레이하세요."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "If you want long matches",
+      "ko": "긴 경기를 원한다면"
+     },
+     "p": {
+      "en": "A round lasts about one to three minutes and is focused on beating your high score.",
+      "ko": "한 판은 1~3분 정도로, 짧게 최고 점수에 도전합니다."
+     }
+    },
+    {
+     "h": {
+      "en": "If you want online matches or a story",
+      "ko": "온라인 대전이나 스토리를 원한다면"
+     },
+     "p": {
+      "en": "This is a solo score challenge with no online matches, story mode or team-building.",
+      "ko": "혼자 점수를 겨루는 게임으로, 온라인 대전이나 스토리, 팀 육성은 없습니다."
+     }
+    }
+   ],
+   "terms": {
+    "en": "https://rallydot.ipe.rest//terms/",
+    "ko": "https://rallydot.ipe.rest/ko//terms/",
+    "ja": "https://rallydot.ipe.rest/ja//terms/",
+    "zh-Hant": "https://rallydot.ipe.rest/zh-hant//terms/",
+    "es": "https://rallydot.ipe.rest/es//terms/",
+    "pt": "https://rallydot.ipe.rest/pt//terms/",
+    "fr": "https://rallydot.ipe.rest/fr//terms/",
+    "de": "https://rallydot.ipe.rest/de//terms/",
+    "id": "https://rallydot.ipe.rest/id//terms/",
+    "th": "https://rallydot.ipe.rest/th//terms/",
+    "vi": "https://rallydot.ipe.rest/vi//terms/",
+    "tr": "https://rallydot.ipe.rest/tr//terms/"
+   },
+   "privacy": {
+    "en": "https://rallydot.ipe.rest//privacy/",
+    "ko": "https://rallydot.ipe.rest/ko//privacy/",
+    "ja": "https://rallydot.ipe.rest/ja//privacy/",
+    "zh-Hant": "https://rallydot.ipe.rest/zh-hant//privacy/",
+    "es": "https://rallydot.ipe.rest/es//privacy/",
+    "pt": "https://rallydot.ipe.rest/pt//privacy/",
+    "fr": "https://rallydot.ipe.rest/fr//privacy/",
+    "de": "https://rallydot.ipe.rest/de//privacy/",
+    "id": "https://rallydot.ipe.rest/id//privacy/",
+    "th": "https://rallydot.ipe.rest/th//privacy/",
+    "vi": "https://rallydot.ipe.rest/vi//privacy/",
+    "tr": "https://rallydot.ipe.rest/tr//privacy/"
+   },
+   "journal": {
+    "label": {
+     "en": "Development journal",
+     "ko": "제작 저널"
+    },
+    "url": {
+     "en": "https://rallydot.ipe.rest/journal/",
+     "ko": "https://rallydot.ipe.rest/ko/journal/"
+    },
+    "feed": {
+     "en": "https://rallydot.ipe.rest/journal/feed.xml",
+     "ko": "https://rallydot.ipe.rest/ko/journal/feed.xml"
+    }
+   },
+   "compare": {
+    "oneline": {
+     "en": "Pixel volleyball, one finger",
+     "ko": "손가락 하나로 하는 도트 배구"
+    },
+    "style": {
+     "en": "One-finger pixel volleyball with a high score to chase",
+     "ko": "한 손가락으로 즐기는 픽셀 배구 점수 도전"
+    },
+    "length": {
+     "en": "One to three minutes a round",
+     "ko": "한 판 1~3분"
+    },
+    "difficulty": {
+     "en": "Ball and aiming speed rise as rallies get longer and scores climb",
+     "ko": "랠리가 길어지고 점수가 오르면 공과 조준이 빨라짐"
+    },
+    "players": {
+     "en": "Solo high-score challenge",
+     "ko": "혼자 최고 점수에 도전"
+    },
+    "platform": {
+     "en": "iOS and Android coming soon",
+     "ko": "iOS·Android 출시 준비 중"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Free side-view play · Score 30 or more in a side-view round to unlock 3 Pro Court trial rounds · Pro Court Pass (one-time purchase) · No ads",
+     "ko": "옆 시점 무료 · 옆 시점 한 판에서 30점 이상을 기록하면 프로 코트 체험 3판 · 프로 코트 패스 1회 구매 · 광고 없음"
+    },
+    "languages": {
+     "en": "12",
+     "ko": "12개"
+    },
+    "status": {
+     "en": "TestFlight",
+     "ko": "TestFlight"
+    }
+   }
   }
  ]
 }
