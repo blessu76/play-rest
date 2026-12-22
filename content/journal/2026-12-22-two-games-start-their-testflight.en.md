@@ -5,6 +5,7 @@ title: "Two games start their TestFlight"
 alt_title: "두 게임이 TestFlight를 시작합니다"
 description: "Gullseye and Rallydot have entered internal TestFlight testing. A short note on where each stands and what that stage does and does not mean."
 excerpt: "Gullseye and Rallydot are now in internal TestFlight. This is where we test the build, not a release."
+copy_review: iris 2026-12-22
 published_at: 2026-12-22T15:30+09:00
 category: games
 original: en
@@ -12,7 +13,7 @@ author: ipe()
 keywords: Gullseye, Rallydot, TestFlight, internal testing, ipe() games
 ---
 
-Two of the games we have been building have reached internal TestFlight builds. Gullseye (물새포 궁사) is up as build 1, with build 2 following, and Rallydot (랠리닷 배구) is up as build 17. Both are on the internal test track, so this stage is for the team to open and test the builds.
+Two of the games we have been building have reached internal TestFlight builds. Gullseye is up as build 2, and Rallydot is up as build 17. Both are on the internal test track, so this stage is for the team to open and test the builds.
 
 ## Gullseye
 

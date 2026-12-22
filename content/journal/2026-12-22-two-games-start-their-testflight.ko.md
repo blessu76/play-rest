@@ -5,6 +5,7 @@ title: "두 게임이 TestFlight를 시작합니다"
 alt_title: "Two games start their TestFlight"
 description: "물새포 궁사와 랠리닷 배구가 내부 TestFlight 테스트에 들어갔습니다. 각 게임의 지금 자리와, 이 단계가 무엇을 뜻하고 무엇을 뜻하지 않는지 짧게 적습니다."
 excerpt: "물새포 궁사와 랠리닷 배구가 내부 TestFlight에 올랐습니다. 빌드를 시험하는 자리이고, 출시는 아닙니다."
+copy_review: iris 2026-12-22
 published_at: 2026-12-22T15:30+09:00
 category: games
 original: en
@@ -12,7 +13,7 @@ author: ipe()
 keywords: 물새포 궁사, 랠리닷 배구, Gullseye, Rallydot, TestFlight, 내부 테스트
 ---
 
-만들고 있던 게임 두 개가 내부 TestFlight 빌드에 올랐습니다. 물새포 궁사(Gullseye)는 빌드 1에 이어 빌드 2까지 올랐고, 랠리닷 배구(Rallydot)는 빌드 17입니다. 둘 다 내부 테스트 트랙이라, 이 단계는 팀이 빌드를 열어 시험하는 자리입니다.
+만들고 있던 게임 두 개가 내부 TestFlight 빌드에 올랐습니다. 물새포 궁사(Gullseye)는 빌드 2, 랠리닷 배구(Rallydot)는 빌드 17입니다. 둘 다 내부 테스트 트랙이라, 이 단계는 팀이 빌드를 열어 시험하는 자리입니다.
 
 ## 물새포 궁사
 
