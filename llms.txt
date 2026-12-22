@@ -41,6 +41,7 @@ play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It 
 
 RSS: https://play.ipe.rest/journal/feed.xml
 
+- [Two games start their TestFlight](https://play.ipe.rest/journal/2026-12-22-two-games-start-their-testflight/): Gullseye and Rallydot have entered internal TestFlight testing. A short note on where each stands and what that stage does and does not mean.
 - [Showing how hard a level really is](https://play.ipe.rest/journal/2026-12-22-showing-how-hard-a-level-really-is/): How Inkisle measures level difficulty with bots, and why that is not the same as human players. What the numbers can tell you and what they cannot.
 - [Sorting as a way to rest](https://play.ipe.rest/journal/2026-12-18-sorting-as-a-way-to-rest/): Bottled Marbles is a sorting puzzle: put marbles of one color into each bottle. Why tidying can feel restful, and how we want levels to stay fair.
 - [A calm puzzle, not a hurried one](https://play.ipe.rest/journal/2026-12-15-a-puzzle-without-a-hurry/): Dusk Blocks is a block puzzle we want to feel calm. Why a calm pace suits a short break, and why we aim for pieces that can be placed.
