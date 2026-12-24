@@ -403,7 +403,8 @@ class Built(unittest.TestCase):
                     href = expected_game_home(gid, lang)
                     fallback = gid == "petalrampart" and lang not in ("en", "ko")
                     attrs = ' hreflang="en"' if fallback else ""
-                    self.assertIn('<a class="btn" href="%s" rel="noopener" data-game="%s" data-placement="card"%s>' % (href, gid, attrs),
+                    button_class = "btn ghost" if gid in RELEASED else "btn"
+                    self.assertIn('<a class="%s" href="%s" rel="noopener" data-game="%s" data-placement="card"%s>' % (button_class, href, gid, attrs),
                                   card, (lang_dir, gid))
                     if fallback:
                         self.assertIn(bs.esc(self.ctx.t(lang, "en_mark")), card, lang)

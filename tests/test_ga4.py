@@ -56,7 +56,7 @@ class Ga4(unittest.TestCase):
         want = sorted(g["id"] for g in self.ctx.games if g["site"]["live"])  # a site not up yet gets no visit button
         for lang in LANGS:
             home = self.page(lang, "")
-            ids = re.findall(r'<a class="btn" href="https://[^"]+" rel="noopener" data-game="([a-z]+)"', home)
+            ids = re.findall(r'<a class="btn(?: ghost)?" href="https://[^"]+" rel="noopener" data-game="([a-z]+)"', home)
             with self.subTest(lang):
                 self.assertEqual(sorted(ids), want)
         self.assertIn("'select_game'", self.page("en", ""))

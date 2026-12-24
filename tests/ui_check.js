@@ -1,4 +1,5 @@
 // UI gate: no horizontal overflow at 375 / 320 / 768 / 1280 px, no console errors, text >= 16px (.badge/.updated >= 14px),
+// aligned card action buttons, single-line en/ko badges at 320px, equal action-group tops on wide card rows,
 // touch targets >= 44x44 on the home and journal pages at 375px, screenshots, in all three themes (light, dark, noir).
 // Theme checks: data-theme + aria-pressed match the saved choice, the 3 switch buttons are 44x44, the page background is the theme's --bg,
 // a click switches theme and persists it, and the device setting is followed when nothing is saved (also with JS off, where the switch is hidden).
@@ -70,7 +71,7 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
       const m = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth,
         wide: [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > window.innerWidth + 1 && !e.closest('.cmp-wide') && getComputedStyle(e).position !== 'fixed')
           .slice(0, 3).map(e => e.tagName + '.' + e.className) }));
-      const clipped = await page.evaluate(() => [...document.querySelectorAll('body *')].filter(e => { const c = getComputedStyle(e); return (c.overflowX !== 'visible' && !e.closest('.cmp-wide') && e.tagName !== 'PRE' && e.scrollWidth > e.clientWidth + 1) || (c.textOverflow === 'ellipsis'); }).slice(0, 3).map(e => e.tagName + '.' + e.className));
+      const clipped = await page.evaluate(() => [...document.querySelectorAll('body *')].filter(e => { const c = getComputedStyle(e); return (c.overflowX !== 'visible' && !e.closest('.cmp-wide, .sr-only') && e.tagName !== 'PRE' && e.scrollWidth > e.clientWidth + 1) || (c.textOverflow === 'ellipsis'); }).slice(0, 3).map(e => e.tagName + '.' + e.className));
       // theme: applied before first paint, buttons reflect it, switch is 44x44, page background is the theme's --bg
       const th = await page.evaluate(() => ({ attr: document.documentElement.getAttribute('data-theme'), bg: getComputedStyle(document.body).backgroundColor,
         meta: [...document.querySelectorAll('meta[name=theme-color]')].map(m => m.content),
@@ -97,6 +98,44 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
         return out.slice(0, 5);
       });
       for (const e of small) bad.push(`${scheme} ${w}px ${pth}: text smaller than the 16px floor: ${e}`);
+      // every card has one aligned action column; on wide grids neighbouring action groups start on the same row
+      if (isHome(pth)) {
+        const cards = await page.evaluate(() => [...document.querySelectorAll('.game')].map(card => {
+          const actions = card.querySelector(':scope > .game-actions');
+          const rect = e => { const r = e.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, height: r.height }; };
+          const badges = [...card.querySelectorAll('.game-head .badge')].map(b => {
+            const walker = document.createTreeWalker(b, NodeFilter.SHOW_TEXT);
+            let lines = 0, node;
+            while ((node = walker.nextNode())) {
+              if (!node.nodeValue.trim()) continue;
+              const range = document.createRange(); range.selectNodeContents(node);
+              lines += [...range.getClientRects()].filter(r => r.width > 0 && r.height > 0).length;
+            }
+            return { text: b.textContent.trim(), lines };
+          });
+          return { id: card.id, cardTop: card.getBoundingClientRect().top, badges,
+            group: actions ? rect(actions) : null,
+            buttons: actions ? [...actions.querySelectorAll(':scope > .btn')].map(rect) : [] };
+        }));
+        const rows = [];
+        for (const card of cards) {
+          if (card.buttons.length) {
+            const first = card.buttons[0];
+            for (const b of card.buttons.slice(1)) {
+              for (const key of ['left', 'right', 'height']) if (Math.abs(b[key] - first[key]) > 0.5)
+                bad.push(`${scheme} ${w}px ${pth} #${card.id}: action ${key} ${b[key]} != ${first[key]}`);
+            }
+          }
+          if (w === 320 && (pth === '/' || pth === '/ko/')) for (const badge of card.badges)
+            if (badge.lines !== 1) bad.push(`${scheme} ${w}px ${pth} #${card.id}: badge wraps to ${badge.lines} lines: ${badge.text}`);
+          if (w >= 768 && card.group) {
+            const row = rows.find(r => Math.abs(r.cardTop - card.cardTop) <= 0.5);
+            if (!row) rows.push({ cardTop: card.cardTop, actionTop: card.group.top, id: card.id });
+            else if (Math.abs(row.actionTop - card.group.top) > 0.5)
+              bad.push(`${scheme} ${w}px ${pth} #${card.id}: action group top ${card.group.top} != #${row.id} ${row.actionTop}`);
+          }
+        }
+      }
       // touch targets >= 44x44 on the home and journal pages at phone width
       if (w === 375 && isTouchPage(pth)) {
         const tiny = await page.evaluate(() => [...document.querySelectorAll('a[href], button')].map(e => {
@@ -206,5 +245,5 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
   await b.close(); server.close();
   console.log(`ui_check: ${n} page views, screenshots in ${OUT}`);
   if (bad.length) { console.error('ui_check FAILED:\n  ' + bad.join('\n  ')); process.exit(1); }
-  console.log('ui_check: OK — no horizontal overflow or clipped content at 375/320/768/1280 (light + dark + noir), theme switch works, no console errors');
+  console.log('ui_check: OK — no overflow/clipping, card actions aligned, en/ko badges on one line at 320px, 4 widths × 3 themes, theme switch works, no console errors');
 })();
