@@ -105,7 +105,8 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
         const cards = await page.evaluate(() => [...document.querySelectorAll('.game')].map(card => {
           const actions = card.querySelector(':scope > .game-actions');
           const links = card.querySelector(':scope > .links');
-          const details = card.querySelector(':scope > .game-details > summary');
+          const detailBox = card.querySelector(':scope > .game-details');
+          const details = detailBox && detailBox.querySelector(':scope > summary');
           const rect = e => { const r = e.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom, width: r.width, height: r.height }; };
           const cardRect = card.getBoundingClientRect(), style = getComputedStyle(card);
           const badges = [...card.querySelectorAll('.game-head .badge')].map(b => {
@@ -128,6 +129,10 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
         const rows = [];
         let actionSize = null, badgeSize = null;
         for (const card of cards) {
+          if (!card.detail)
+            bad.push(`${scheme} ${w}px ${pth} #${card.id}: card has no direct-child details summary`);
+          else if (card.detail.width <= 0 || card.detail.height <= 0)
+            bad.push(`${scheme} ${w}px ${pth} #${card.id}: details summary has zero size ${card.detail.width}x${card.detail.height}`);
           if (PUBLIC_GAMES.has(card.id) && (!card.group || !card.buttons.length))
             bad.push(`${scheme} ${w}px ${pth} #${card.id}: public card has no action group/button`);
           if (PUBLIC_GAMES.has(card.id) && !card.link)
@@ -236,6 +241,105 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
       await page.close();
     }
     await ctx.close();
+  }
+  // card structure behaviour: expanded details, filtered rows, one-column spacing and a test-forced no-subgrid stylesheet
+  {
+    const auditCards = async (page, label, aligned, oneColumn = false) => {
+      const result = await page.evaluate(({ aligned, oneColumn }) => {
+        const errors = [], rows = [];
+        const cards = [...document.querySelectorAll('.game')].filter(card => !card.hidden);
+        for (const card of cards) {
+          const detailBox = card.querySelector(':scope > .game-details');
+          const summary = detailBox && detailBox.querySelector(':scope > summary');
+          const intro = card.querySelector(':scope > .game-intro');
+          if (!detailBox || !summary || !intro) {
+            errors.push(`#${card.id}: direct-child intro/details is missing`);
+            continue;
+          }
+          const cardRect = card.getBoundingClientRect(), detailRect = summary.getBoundingClientRect();
+          const introRect = intro.getBoundingClientRect(), gap = parseFloat(getComputedStyle(card).rowGap);
+          const detailGap = detailBox.getBoundingClientRect().top - introRect.bottom;
+          if (Math.abs(detailGap - gap) > 0.5)
+            errors.push(`#${card.id}: intro/details gap ${detailGap} != ${gap}`);
+          const links = card.querySelector(':scope > .links'), button = card.querySelector(':scope > .game-actions > .btn');
+          if (aligned) rows.push({ id: card.id, top: cardRect.top, detail: detailRect.top,
+            link: links ? links.getBoundingClientRect().top : null,
+            button: button ? button.getBoundingClientRect().top : null });
+          if (oneColumn) {
+            const style = getComputedStyle(card);
+            const bottoms = [...card.children].filter(e => getComputedStyle(e).display !== 'none')
+              .map(e => e.getBoundingClientRect().bottom);
+            const contentBottom = cardRect.bottom - parseFloat(style.paddingBottom) - parseFloat(style.borderBottomWidth);
+            if (Math.abs(contentBottom - Math.max(...bottoms)) > 0.5)
+              errors.push(`#${card.id}: one-column content ends ${contentBottom - Math.max(...bottoms)}px below its last child`);
+          }
+        }
+        if (aligned) {
+          const groups = [];
+          for (const row of rows) {
+            let group = groups.find(g => Math.abs(g.top - row.top) <= 0.5);
+            if (!group) { group = { top: row.top, cards: [] }; groups.push(group); }
+            group.cards.push(row);
+          }
+          for (const group of groups) for (const key of ['detail', 'link', 'button']) {
+            const base = group.cards.find(card => card[key] !== null);
+            if (!base) continue;
+            for (const card of group.cards) if (card[key] !== null && Math.abs(card[key] - base[key]) > 0.5)
+              errors.push(`#${card.id}: ${key} top ${card[key]} != #${base.id} ${base[key]}`);
+          }
+        }
+        return { count: cards.length, errors, sw: document.documentElement.scrollWidth, iw: window.innerWidth };
+      }, { aligned, oneColumn });
+      if (!result.count) bad.push(`${label}: no visible cards`);
+      if (result.sw > result.iw) bad.push(`${label}: horizontal overflow ${result.sw} > ${result.iw}`);
+      for (const error of result.errors) bad.push(`${label}: ${error}`);
+    };
+    const ctx = await b.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await ctx.newPage();
+    await page.goto(origin + '/de/', { waitUntil: 'load' });
+    await page.evaluate(() => { for (const d of document.querySelectorAll('.game-details')) d.open = true; });
+    if (!await page.evaluate(() => [...document.querySelectorAll('.game-details')].every(d => d.open && d.querySelector('.cols').getBoundingClientRect().height > 0)))
+      bad.push('expanded 1280px: some details content is not visible');
+    await auditCards(page, 'expanded 1280px /de/', true);
+    for (const category of ['strategy', 'puzzle', 'arcade', 'casual']) {
+      await page.click(`[data-filter="${category}"]`);
+      const filtered = await page.evaluate(category => {
+        const cards = [...document.querySelectorAll('.game')];
+        return cards.some(card => !card.hidden) && cards.every(card => card.hidden === (card.dataset.category !== category)) &&
+          document.querySelector(`[data-filter="${category}"]`).getAttribute('aria-pressed') === 'true';
+      }, category);
+      if (!filtered) bad.push(`filtered ${category}: wrong visibility or pressed state`);
+      await auditCards(page, `filtered+expanded ${category} 1280px /de/`, true);
+    }
+    await page.click('[data-filter="all"]');
+    if (!await page.evaluate(() => [...document.querySelectorAll('.game')].every(card => !card.hidden) &&
+      document.querySelector('[data-filter="all"]').getAttribute('aria-pressed') === 'true'))
+      bad.push('filter all: not all cards are visible or the all button is not pressed');
+    await page.setViewportSize({ width: 375, height: 812 });
+    await auditCards(page, 'expanded 375px /de/', false, true);
+    if (!await page.evaluate(() => [...document.querySelectorAll('.game > .links:empty')].every(e => getComputedStyle(e).display === 'none')))
+      bad.push('expanded 375px /de/: an empty links row takes space');
+    await ctx.close();
+    n++;
+    const fc = await b.newContext({ viewport: { width: 1280, height: 800 } });
+    let fallbackRewritten = false;
+    await fc.route('**/assets/play.css*', async route => {
+      const response = await route.fetch(), body = await response.text();
+      const fallbackBody = body.replace('@supports (grid-template-rows:subgrid)', '@supports not (grid-template-rows:subgrid)');
+      fallbackRewritten = fallbackRewritten || fallbackBody !== body;
+      await route.fulfill({ response, body: fallbackBody });
+    });
+    const fp = await fc.newPage();
+    await fp.goto(origin + '/de/', { waitUntil: 'load' });
+    if (!fallbackRewritten) bad.push('no-subgrid fallback: test stylesheet was not rewritten');
+    await fp.evaluate(() => { for (const d of document.querySelectorAll('.game-details')) d.open = true; });
+    if (await fp.locator('.game').first().evaluate(e => getComputedStyle(e).display) !== 'flex')
+      bad.push('no-subgrid fallback: card is not flex');
+    await auditCards(fp, 'no-subgrid expanded 1280px /de/', false);
+    await fp.setViewportSize({ width: 700, height: 900 });
+    await auditCards(fp, 'no-subgrid expanded 700px /de/', false, true);
+    await fc.close();
+    n++;
   }
   // behaviour: click switches + persists + survives reload and a language switch; no saved choice follows the device (also with JS off)
   {

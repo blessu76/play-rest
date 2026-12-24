@@ -58,7 +58,7 @@ except ImportError:
 
 SITE = "https://play.ipe.rest"
 KST = dt.timezone(dt.timedelta(hours=9))
-ASSET_V = "20261225a"  # keep in sync: bump when assets/play.css or play.js change
+ASSET_V = "20261225b"  # keep in sync: bump when assets/play.css or play.js change
 SITE_UPDATED = "2026-11-11"  # Last edited date for shared pages without their own source date.
 HOME_UPDATED = "2026-12-24"  # Last edited date for the home catalog, independent of the journal.
 OPERATOR = "Davy Kim (ipe Studio)"
@@ -893,7 +893,7 @@ def game_card(ctx, lang, g):
     link_group = '<p class="links">%s</p>' % " ".join(links)
     return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
             '<div class="game-heading"><h3>%s</h3>%s</div><p class="meta"><span class="game-category">%s</span><span class="badge">%s</span>%s%s<span class="plat">%s</span></p></header>'
-            '<div class="game-intro"><p class="tagline">%s</p>%s%s</div>%s%s</article>') % (
+            '<div class="game-intro"><p class="tagline">%s</p>%s</div>%s%s%s</article>') % (
         g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
         ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), esc(status),
         pre, beta, esc(g["platform"][lang]),

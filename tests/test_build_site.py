@@ -371,6 +371,21 @@ class Built(unittest.TestCase):
             for badge in badges:
                 self.assertNotIn("style=", badge, (lang, badge))
 
+    def test_card_details_are_direct_children_in_subgrid_order(self):
+        structure = re.compile(
+            r'^<article class="game" .*?<header class="game-head">.*?</header>'
+            r'<div class="game-intro">.*?</div>'
+            r'<details class="game-details">.*?</details>'
+            r'<p class="links">.*?</p>'
+            r'(?:<div class="game-actions">.*?</div>)?</article>$', re.S)
+        for lang in bs.LANGS:
+            page = self.read(bs.path_home(lang).lstrip("/") + "index.html")
+            cards = re.findall(r'<article class="game".*?</article>', page, re.S)
+            self.assertEqual(len(cards), len(GAMES), lang)
+            for card in cards:
+                gid = re.search(r' id="([^"]+)"', card).group(1)
+                self.assertRegex(card, structure, (lang, gid))
+
     def test_released_game_platform_cell_says_ios_out_not_coming_soon_in_every_language(self):
         """a released game (storeUrl) is out on iOS; its compare platform cell says so, unlike an unreleased game's cell
         (which still reads the plain "iOS and Android, coming soon" wording)."""
