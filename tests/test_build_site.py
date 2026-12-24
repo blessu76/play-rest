@@ -363,6 +363,14 @@ class Built(unittest.TestCase):
                     mobile_value = mobile[g["name"][lang]].partition(f"<dt>{label}</dt><dd>")[2].split("</dd>")[0]
                     self.assertEqual((cells[i], mobile_value), (platform, platform))
 
+    def test_card_badges_use_the_shared_font_style_in_every_language(self):
+        for lang in bs.LANGS:
+            page = self.read(bs.path_home(lang).lstrip("/") + "index.html")
+            badges = re.findall(r'<span class="badge(?: [^"]+)?"[^>]*>', page)
+            self.assertTrue(badges, lang)
+            for badge in badges:
+                self.assertNotIn("style=", badge, (lang, badge))
+
     def test_released_game_platform_cell_says_ios_out_not_coming_soon_in_every_language(self):
         """a released game (storeUrl) is out on iOS; its compare platform cell says so, unlike an unreleased game's cell
         (which still reads the plain "iOS and Android, coming soon" wording)."""

@@ -1,5 +1,6 @@
 // UI gate: no horizontal overflow at 375 / 320 / 740 / 768 / 1280 px, no console errors, text >= 16px (.badge/.updated >= 14px),
-// aligned card link/action rows, no empty action space in one column, English-site marks visible, single-line en/ko badges at 320px,
+// cross-card action sizes, aligned detail/link/action rows, uniform badge fonts, secondary-button border contrast >= 3:1,
+// no empty action space in one column, English-site marks visible, single-line en/ko badges at 320px,
 // touch targets >= 44x44 on the home and journal pages at 375px, screenshots, in all three themes (light, dark, noir).
 // Theme checks: data-theme + aria-pressed match the saved choice, the 3 switch buttons are 44x44, the page background is the theme's --bg,
 // a click switches theme and persists it, and the device setting is followed when nothing is saved (also with JS off, where the switch is hidden).
@@ -104,7 +105,8 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
         const cards = await page.evaluate(() => [...document.querySelectorAll('.game')].map(card => {
           const actions = card.querySelector(':scope > .game-actions');
           const links = card.querySelector(':scope > .links');
-          const rect = e => { const r = e.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom, height: r.height }; };
+          const details = card.querySelector(':scope > .game-details > summary');
+          const rect = e => { const r = e.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom, width: r.width, height: r.height }; };
           const cardRect = card.getBoundingClientRect(), style = getComputedStyle(card);
           const badges = [...card.querySelectorAll('.game-head .badge')].map(b => {
             const walker = document.createTreeWalker(b, NodeFilter.SHOW_TEXT);
@@ -114,15 +116,17 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
               const range = document.createRange(); range.selectNodeContents(node);
               lines += [...range.getClientRects()].filter(r => r.width > 0 && r.height > 0).length;
             }
-            return { text: b.textContent.trim(), lines };
+            return { text: b.textContent.trim(), lines, fontSize: parseFloat(getComputedStyle(b).fontSize) };
           });
           return { id: card.id, cardTop: cardRect.top, contentBottom: cardRect.bottom - parseFloat(style.paddingBottom) - parseFloat(style.borderBottomWidth), badges,
             link: links ? rect(links) : null,
+            detail: details ? rect(details) : null,
             group: actions ? rect(actions) : null,
             buttons: actions ? [...actions.querySelectorAll(':scope > .btn')].map(rect) : [],
             marks: [...card.querySelectorAll('.site-lang')].map(e => ({ text: e.textContent.trim(), ...rect(e) })) };
         }));
         const rows = [];
+        let actionSize = null, badgeSize = null;
         for (const card of cards) {
           if (PUBLIC_GAMES.has(card.id) && (!card.group || !card.buttons.length))
             bad.push(`${scheme} ${w}px ${pth} #${card.id}: public card has no action group/button`);
@@ -136,6 +140,11 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
               for (const key of ['left', 'right', 'height']) if (Math.abs(b[key] - first[key]) > 0.5)
                 bad.push(`${scheme} ${w}px ${pth} #${card.id}: action ${key} ${b[key]} != ${first[key]}`);
             }
+            for (const b of card.buttons) {
+              if (!actionSize) actionSize = { width: b.width, height: b.height, id: card.id };
+              else for (const key of ['width', 'height']) if (Math.abs(b[key] - actionSize[key]) > 0.5)
+                bad.push(`${scheme} ${w}px ${pth} #${card.id}: action ${key} ${b[key]} != #${actionSize.id} ${actionSize[key]}`);
+            }
             if (w < 706 && PUBLIC_GAMES.has(card.id)) {
               if (Math.abs(card.group.bottom - last.bottom) > 0.5)
                 bad.push(`${scheme} ${w}px ${pth} #${card.id}: empty action space ${card.group.bottom - last.bottom}px below the last button`);
@@ -143,11 +152,21 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
                 bad.push(`${scheme} ${w}px ${pth} #${card.id}: card content ends ${card.contentBottom - last.bottom}px below the last button`);
             }
           }
-          if (w === 320 && (pth === '/' || pth === '/ko/')) for (const badge of card.badges)
-            if (badge.lines !== 1) bad.push(`${scheme} ${w}px ${pth} #${card.id}: badge wraps to ${badge.lines} lines: ${badge.text}`);
+          for (const badge of card.badges) {
+            if (!badgeSize) badgeSize = { fontSize: badge.fontSize, id: card.id };
+            else if (Math.abs(badge.fontSize - badgeSize.fontSize) > 0.01)
+              bad.push(`${scheme} ${w}px ${pth} #${card.id}: badge font ${badge.fontSize}px != #${badgeSize.id} ${badgeSize.fontSize}px`);
+            if (w === 320 && (pth === '/' || pth === '/ko/') && badge.lines !== 1)
+              bad.push(`${scheme} ${w}px ${pth} #${card.id}: badge wraps to ${badge.lines} lines: ${badge.text}`);
+          }
           if (w >= 706) {
             let row = rows.find(r => Math.abs(r.cardTop - card.cardTop) <= 0.5);
-            if (!row) { row = { cardTop: card.cardTop, linkTop: null, buttonTop: null, id: card.id }; rows.push(row); }
+            if (!row) { row = { cardTop: card.cardTop, detailTop: null, linkTop: null, buttonTop: null, id: card.id }; rows.push(row); }
+            if (card.detail) {
+              if (row.detailTop === null) row.detailTop = card.detail.top;
+              else if (Math.abs(row.detailTop - card.detail.top) > 0.5)
+                bad.push(`${scheme} ${w}px ${pth} #${card.id}: details top ${card.detail.top} != #${row.id} ${row.detailTop}`);
+            }
             if (card.link) {
               if (row.linkTop === null) row.linkTop = card.link.top;
               else if (Math.abs(row.linkTop - card.link.top) > 0.5)
@@ -160,6 +179,24 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
                 bad.push(`${scheme} ${w}px ${pth} #${card.id}: button top ${buttonTop} != #${row.id} ${row.buttonTop}`);
             }
           }
+        }
+        if (pth === '/') {
+          const ghost = await page.evaluate(() => {
+            const button = document.querySelector('#tottertop > .game-actions > .btn.ghost');
+            if (!button) return null;
+            const canvas = document.createElement('canvas'); canvas.width = canvas.height = 1;
+            const context = canvas.getContext('2d', { willReadFrequently: true });
+            const pixel = color => { context.clearRect(0, 0, 1, 1); context.fillStyle = color; context.fillRect(0, 0, 1, 1); return [...context.getImageData(0, 0, 1, 1).data]; };
+            const luminance = rgba => { const c = rgba.slice(0, 3).map(v => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+            const contrast = (a, b) => { const x = luminance(a), y = luminance(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+            const card = getComputedStyle(button.closest('.game')), root = getComputedStyle(document.documentElement);
+            const border = pixel(getComputedStyle(button).borderTopColor), cardBg = pixel(card.backgroundColor);
+            const surfaces = [pixel(root.getPropertyValue('--bg')), pixel(root.getPropertyValue('--tint'))];
+            if (cardBg[3]) surfaces.push(cardBg);
+            return { ratio: Math.min(...surfaces.map(s => contrast(border, s))), border: border.slice(0, 3).join(','), surfaces: surfaces.map(s => s.slice(0, 3).join(',')) };
+          });
+          if (!ghost) bad.push(`${scheme} ${w}px ${pth}: released game has no secondary site button`);
+          else if (ghost.ratio < 3) bad.push(`${scheme} ${w}px ${pth} #tottertop: secondary button border contrast ${ghost.ratio.toFixed(2)}:1 (border ${ghost.border}; surfaces ${ghost.surfaces.join(' / ')})`);
         }
       }
       // touch targets >= 44x44 on the home and journal pages at phone width
@@ -271,5 +308,5 @@ const SHOT = new Set(['/', '/about/', '/privacy/', '/contact/', '/ko/', '/ko/abo
   await b.close(); server.close();
   console.log(`ui_check: ${n} page views, screenshots in ${OUT}`);
   if (bad.length) { console.error('ui_check FAILED:\n  ' + bad.join('\n  ')); process.exit(1); }
-  console.log('ui_check: OK — no overflow/clipping, public actions present, card link/button rows aligned, no one-column action gap, English-site marks visible, en/ko badges on one line at 320px, 5 widths × 3 themes, theme switch works, no console errors');
+  console.log('ui_check: OK — no overflow/clipping, public actions present, cross-card action sizes and detail/link/button rows aligned, badges uniform, secondary-button border >= 3:1, no one-column action gap, English-site marks visible, en/ko badges on one line at 320px, 5 widths × 3 themes, theme switch works, no console errors');
 })();

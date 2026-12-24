@@ -114,6 +114,35 @@ class Theme(unittest.TestCase):
         self.assertNotIn("var(--ac) 5%,var(--tint)", self.css)
         self.assertIn("color:color-mix(in srgb,var(--a2) 78%,var(--ink))", self.css)
 
+    def test_secondary_game_button_border_contrast(self):
+        def rgb(value):
+            value = value.lstrip("#")
+            return tuple(int(value[i:i + 2], 16) / 255 for i in (0, 2, 4))
+
+        def contrast(a, b):
+            def luminance(color):
+                values = [v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4 for v in color]
+                return .2126 * values[0] + .7152 * values[1] + .0722 * values[2]
+            x, y = luminance(a), luminance(b)
+            return (max(x, y) + .05) / (min(x, y) + .05)
+
+        def mix(a, b, weight):
+            return tuple(weight * x + (1 - weight) * y for x, y in zip(rgb(a), rgb(b)))
+
+        border_var = re.search(r"\.btn\.ghost\{[^}]*?border-color:var\((--[\w-]+)\)", self.css).group(1)
+        game = next(g for g in json.loads((REPO / "content" / "games.json").read_text(encoding="utf-8"))["games"] if g["id"] == "tottertop")
+        surfaces = {}
+        for theme, selector, accent, tint, weight in (
+                ("light", r"\n:root", game["accent"][0], "--bg", .07),
+                ("dark", r':root\[data-theme="dark"\]', game["accent"][1], "--bg", .07),
+                ("noir", r':root\[data-theme="noir"\]', game["accent"][1], "--tint", .03)):
+            block = re.search(selector + r"\{([^}]*)\}", self.css).group(1)
+            tokens = dict(re.findall(r"(--[\w-]+):(#[0-9a-fA-F]{6})", block))
+            surfaces[theme] = (rgb(tokens[border_var]), mix(accent, tokens[tint], weight))
+        for theme, (border, surface) in surfaces.items():
+            with self.subTest(theme=theme):
+                self.assertGreaterEqual(contrast(border, surface), 3)
+
     def test_switch_css_is_44px(self):
         self.assertRegex(self.css, r"\.themesw button\{[^}]*width:44px;height:44px")
 

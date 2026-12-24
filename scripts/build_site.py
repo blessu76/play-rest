@@ -58,7 +58,7 @@ except ImportError:
 
 SITE = "https://play.ipe.rest"
 KST = dt.timezone(dt.timedelta(hours=9))
-ASSET_V = "20261224c"  # keep in sync: bump when assets/play.css or play.js change
+ASSET_V = "20261225a"  # keep in sync: bump when assets/play.css or play.js change
 SITE_UPDATED = "2026-11-11"  # Last edited date for shared pages without their own source date.
 HOME_UPDATED = "2026-12-24"  # Last edited date for the home catalog, independent of the journal.
 OPERATOR = "Davy Kim (ipe Studio)"
@@ -882,7 +882,6 @@ def game_card(ctx, lang, g):
         status = (g.get("app_status") or {}).get(lang) or t("g_released")
     else:
         status = game_status(ctx, g, lang)
-    status_style = ' style="font-size:inherit"' if g.get("use_app_status") else ""
     pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span>' % esc(t("g_prerelease"))
     beta = '<span class="badge beta">%s</span>' % esc(t("g_testflight")) if "testflight" in g["status"]["en"].lower() else ""
     # a released game's store button: the App Store link with its campaign token, tracked like every other card button
@@ -893,10 +892,10 @@ def game_card(ctx, lang, g):
     action_group = '<div class="game-actions">%s</div>' % "".join(buttons) if buttons else ""
     link_group = '<p class="links">%s</p>' % " ".join(links)
     return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
-            '<div class="game-heading"><h3>%s</h3>%s</div><p class="meta"><span class="game-category">%s</span><span class="badge"%s>%s</span>%s%s<span class="plat">%s</span></p></header>'
+            '<div class="game-heading"><h3>%s</h3>%s</div><p class="meta"><span class="game-category">%s</span><span class="badge">%s</span>%s%s<span class="plat">%s</span></p></header>'
             '<div class="game-intro"><p class="tagline">%s</p>%s%s</div>%s%s</article>') % (
         g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
-        ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), status_style, esc(status),
+        ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), esc(status),
         pre, beta, esc(g["platform"][lang]),
         esc(g["tagline"][lang]), price, details, link_group, action_group)
 
