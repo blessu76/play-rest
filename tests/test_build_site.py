@@ -412,6 +412,21 @@ class Built(unittest.TestCase):
                     self.assertNotIn('href=', card, (lang_dir, gid))
                     self.assertIn(bs.esc(g["status"][lang]), card, (lang_dir, gid))
 
+    def test_english_site_mark_is_visible_and_game_name_stays_sr_only(self):
+        for lang in bs.LANGS:
+            if lang in ("en", "ko"):
+                continue
+            with self.subTest(lang=lang):
+                lang_dir = lang + "/"
+                card = self.read(lang_dir + "index.html").partition('id="petalrampart"')[2].split("</article>")[0]
+                g = next(g for g in self.ctx.games if g["id"] == "petalrampart")
+                raw_mark = self.ctx.t(lang, "en_mark")
+                mark = raw_mark if raw_mark.startswith("（") else " " + raw_mark
+                split = '<span class="sr-only">: %s</span><span class="site-lang">%s</span>' % (
+                    bs.esc(g["name"][lang]), bs.esc(mark))
+                self.assertIn(split, card)
+                self.assertNotIn('<span class="sr-only">: %s</span>' % bs.esc(g["name"][lang] + mark), card)
+
     def test_tentrunk_card_uses_versioned_icon_and_localized_terms(self):
         icon = "assets/games/tentrunk.png"
         digest = hashlib.sha256((REPO / icon).read_bytes()).hexdigest()[:8]

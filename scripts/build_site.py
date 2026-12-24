@@ -58,7 +58,7 @@ except ImportError:
 
 SITE = "https://play.ipe.rest"
 KST = dt.timezone(dt.timedelta(hours=9))
-ASSET_V = "20261224b"  # keep in sync: bump when assets/play.css or play.js change
+ASSET_V = "20261224c"  # keep in sync: bump when assets/play.css or play.js change
 SITE_UPDATED = "2026-11-11"  # Last edited date for shared pages without their own source date.
 HOME_UPDATED = "2026-12-24"  # Last edited date for the home catalog, independent of the journal.
 OPERATOR = "Davy Kim (ipe Studio)"
@@ -864,8 +864,9 @@ def game_card(ctx, lang, g):
             elif site.get("localized_paths"):
                 url = f"{url.rstrip('/')}/{lang.lower()}/"
         button_class = "btn ghost" if g.get("storeUrl") else "btn"
-        buttons.append('<a class="%s" href="%s" rel="noopener" data-game="%s" data-placement="card"%s>%s<span class="sr-only">: %s</span> <span aria-hidden="true">→</span></a>' % (
-            button_class, esc(url), esc(g["id"]), attrs, esc(t("g_visit")), esc(g["name"][lang] + mark)))
+        mark_html = '<span class="site-lang">%s</span>' % esc(mark) if mark else ""
+        buttons.append('<a class="%s" href="%s" rel="noopener" data-game="%s" data-placement="card"%s><span class="btn-label">%s<span class="sr-only">: %s</span>%s</span> <span aria-hidden="true">→</span></a>' % (
+            button_class, esc(url), esc(g["id"]), attrs, esc(t("g_visit")), esc(g["name"][lang]), mark_html))
     if j:
         h, a, m = loc_link(ctx, j["url"], lang)
         links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc("%s: %s%s" % (j["label"][lang], t("g_blog"), m))))
@@ -890,14 +891,14 @@ def game_card(ctx, lang, g):
     if store:
         buttons.insert(0, store)
     action_group = '<div class="game-actions">%s</div>' % "".join(buttons) if buttons else ""
+    link_group = '<p class="links">%s</p>' % " ".join(links)
     return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
             '<div class="game-heading"><h3>%s</h3>%s</div><p class="meta"><span class="game-category">%s</span><span class="badge"%s>%s</span>%s%s<span class="plat">%s</span></p></header>'
-            '<p class="tagline">%s</p>%s%s%s%s</article>') % (
+            '<div class="game-intro"><p class="tagline">%s</p>%s%s</div>%s%s</article>') % (
         g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
         ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), status_style, esc(status),
         pre, beta, esc(g["platform"][lang]),
-        esc(g["tagline"][lang]), price, details,
-        ('<p class="links">%s</p>' % " ".join(links)) if links else "", action_group)
+        esc(g["tagline"][lang]), price, details, link_group, action_group)
 
 
 def compare_cell(ctx, g, row, lang):
