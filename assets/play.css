@@ -152,8 +152,8 @@ img{max-width:100%;height:auto}
 .btn:hover{text-decoration:underline}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--muted)}
 .btn.ghost:hover{border-color:var(--cobalt);color:var(--cobalt);text-decoration:none}
-.game-actions{display:grid;grid-auto-rows:minmax(44px,1fr);align-content:start;gap:12px;margin-top:0}
-.game-actions .btn{width:100%;min-width:0;min-height:44px;padding:4px 16px;line-height:1.4}
+.game-actions{display:grid;grid-auto-rows:minmax(56px,1fr);align-content:start;gap:12px;margin-top:0}
+.game-actions .btn{width:100%;min-width:0;min-height:56px;padding:4px 16px;line-height:1.4}
 .game-actions .btn-label{min-width:0}
 .game .links:not(:empty),.game .links:empty+.game-actions{margin-top:auto}
 .game .btn:not(.ghost){background:var(--cobalt);border-color:var(--cobalt);color:var(--oncobalt)}
