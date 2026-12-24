@@ -46,6 +46,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "vendor"))  # ipe_web_kit (private kit, installed from vendor/ipe_web_kit.lock by scripts/kit_lock.py)
 try:
@@ -169,7 +170,20 @@ TEMPLATE_KEYS = ("filter_results",)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # a released game's store link (games.json storeUrl): an App Store app page only. This is the one place a store link may
 # appear on the hub -- the card's download button, click-tracked with a campaign token (ct=hub_card), never a ratings/price card.
-STORE_URL_RE = re.compile(r"^https://apps\.apple\.com/app/[^\s]+$")
+# The value lands in an href, in JSON-LD sameAs and in llms.txt, so it must be an exact, unbroken string: fullmatch + \Z
+# reject a trailing newline, and the negative class rejects control characters, spaces, quotes, angle brackets and non-ASCII.
+STORE_URL_RE = re.compile(r"\Ahttps://apps\.apple\.com/app/[A-Za-z0-9._~:/?#\[\]@!$&'()*+,;=%-]+\Z")
+# the clean App Store link (campaign tokens stripped) for JSON-LD sameAs and llms.txt; the card button keeps ct=hub_card
+STORE_QUERY_KEEP = ("id",)
+
+
+def store_display_url(url):
+    """the store link with campaign params (ct=, mt=, ...) dropped: only the path and the app id stay"""
+    base, sep, query = url.partition("?")
+    if not sep:
+        return url
+    kept = [(k, v) for k, v in parse_qsl(query, keep_blank_values=True) if k in STORE_QUERY_KEEP]
+    return base + ("?" + urlencode(kept) if kept else "")
 # link targets that may become an href: http(s), a site path (not protocol-relative), a fragment, mailto
 HREF_OK = re.compile(r"^(?:https?://[^\s/]|/(?![/\\])|#|mailto:[^\s])", re.I)
 FENCE = re.compile(r"^(`{3,})[ \t]*[\w+-]*[ \t]*$")
@@ -797,7 +811,7 @@ def game_ld(g, lang):
     site = g["site"]
     return {"@type": "VideoGame", "@id": SITE + "/#" + g["id"], "name": g["name"]["en"],
             **({"url": site["url"]} if site["live"] else {}),
-            **({"sameAs": g["storeUrl"]} if g.get("storeUrl") else {}),
+            **({"sameAs": store_display_url(g["storeUrl"])} if g.get("storeUrl") else {}),
             "description": g["tagline"][lang], "inLanguage": lang, "genre": g["genre"],
             "applicationCategory": "GameApplication", "gamePlatform": g["platforms"],
             "image": SITE + game_icon(g), "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}
@@ -814,10 +828,14 @@ def game_icon(g):
 
 
 def game_status(ctx, g, lang, *, comparison=False):
+    # a released game (storeUrl) says so, not "coming soon", in the card badge, the compare table and the compare cards alike
+    # (the badge uses game_card's own app_status path; these callers share this one so no cell can drift from the badge)
+    if g.get("storeUrl"):
+        fields = g["compare"] if comparison else g
+        return fields["status"][lang]
     if g["site"]["live"] and not g.get("use_app_status"):
         return ctx.t(lang, "g_live")
-    fields = g["compare"] if comparison else g
-    return fields["status"][lang]
+    return g["status"][lang]
 
 
 def game_card(ctx, lang, g):
@@ -1139,8 +1157,9 @@ def build_llms(ctx):
         title = "[%s](%s)" % (name, site["url"]) if site["live"] else name
         if g.get("storeUrl"):
             status = g["app_status"]["en"] if g.get("app_status") else ctx.t("en", "g_released")
-            if "appstore" in g["storeUrl"] or "apps.apple.com" in g["storeUrl"]:
-                status += " — %s" % g["storeUrl"]
+            store = store_display_url(g["storeUrl"])
+            if "appstore" in store or "apps.apple.com" in store:
+                status += " — %s" % store
         else:
             status = game_status(ctx, g, "en")
         pricing = g["pricing"]["en"]

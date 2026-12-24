@@ -132,23 +132,35 @@ class Built(unittest.TestCase):
 
     def test_games_listed_and_live_ones_link_to_their_own_sites_without_store_links(self):
         self.assertEqual([g["id"] for g in self.ctx.games], list(GAMES))
-        for lang_dir in ("", "ko/"):
-            h = self.read(lang_dir + "index.html")
+        for lang in bs.LANGS:
+            h = self.read(("" if lang == "en" else lang + "/") + "index.html")
             for gid in LIVE:
-                href = expected_game_home(gid, lang_dir.rstrip("/") or "en")
-                self.assertIn('href="%s"' % href, h, (lang_dir, gid))
+                href = expected_game_home(gid, lang)
+                self.assertIn('href="%s"' % href, h, (lang, gid))
             # a store link appears only for a game that is released (storeUrl); nothing else on the hub points at a store
             for gid in RELEASED:
                 card = h.partition('id="%s"' % gid)[2].split("</article>")[0]
-                self.assertIn('href="%s"' % bs.esc(SOURCE["games"][gid]["storeUrl"]), card, (lang_dir, gid))
+                self.assertIn('href="%s"' % bs.esc(SOURCE["games"][gid]["storeUrl"]), card, (lang, gid))
         # no store links other than the released games' App Store pages (Google Play / iTunes / TestFlight never appear)
-        # no store links other than the released games' App Store pages (one card button each; JSON-LD sameAs adds a second copy)
-        for lang_dir in ("", "ko/"):
+        # the card button carries the campaign token (ct=hub_card); JSON-LD sameAs and llms.txt carry the clean store link
+        clean = {gid: bs.store_display_url(SOURCE["games"][gid]["storeUrl"]) for gid in RELEASED}
+        for lang in bs.LANGS:
+            lang_dir = "" if lang == "en" else lang + "/"
             h = self.read(lang_dir + "index.html")
             for store in ("play.google.com", "itunes.apple.com", "testflight.apple.com"):
-                self.assertNotIn(store, h.lower(), lang_dir)
+                self.assertNotIn(store, h.lower(), (lang_dir, "store host"))
             self.assertEqual(h.count('href="https://apps.apple.com/'), len(RELEASED), lang_dir)
+            # card button = campaign link, JSON-LD sameAs = clean link: 2 occurrences per released game, none with ct=
             self.assertEqual(h.lower().count("apps.apple.com"), 2 * len(RELEASED), lang_dir)
+            self.assertEqual(h.count("ct=hub_card"), len(RELEASED), lang_dir)
+            for gid in RELEASED:
+                self.assertNotIn('"sameAs":"%s' % bs.esc(SOURCE["games"][gid]["storeUrl"]), h, (lang_dir, gid))
+                self.assertIn('"sameAs":"%s"' % bs.esc(clean[gid]), h, (lang_dir, gid))
+        llms = self.read("llms.txt")
+        self.assertNotIn("ct=", llms, "llms.txt")
+        for gid in RELEASED:
+            self.assertIn(clean[gid], llms, gid)
+            self.assertNotIn(SOURCE["games"][gid]["storeUrl"], llms, gid)
 
     def test_patchland_has_terms_and_a_journal_without_a_feed(self):
         g = {x["id"]: x for x in self.ctx.games}["patchland"]
@@ -304,7 +316,9 @@ class Built(unittest.TestCase):
             cards = {c.partition("<h3>")[2].split("</h3>")[0]: c for c in compare.split('<article class="cmp-card"')[1:]}
             for i, g in enumerate(self.ctx.games):
                 with self.subTest(lang=lang, game=g["id"]):
-                    if g["id"] in APP_STATUS_IDS:
+                    if g["id"] in RELEASED:  # a released game (storeUrl) reads released in the table and the cards
+                        expected = g["compare"]["status"][lang]
+                    elif g["id"] in APP_STATUS_IDS:
                         expected = APP_STATUS[lang]
                     elif g["site"]["live"]:
                         expected = self.ctx.t(lang, "g_live")
@@ -312,6 +326,19 @@ class Built(unittest.TestCase):
                         expected = g["compare"]["status"][lang]
                     card_status = cards[g["name"][lang]].partition("<dt>%s</dt><dd>" % self.ctx.t(lang, "row_status"))[2].split("</dd>")[0]
                     self.assertEqual((cells[i], card_status), (expected, expected))
+        # the compare cell and the card badge must not disagree: a released game is released in both
+        tt = [g["id"] for g in self.ctx.games].index("tottertop")
+        for lang in bs.LANGS:
+            lang_dir = "" if lang == "en" else lang + "/"
+            page = html.unescape(self.read(lang_dir + "index.html"))
+            compare = page.partition('id="compare"')[2].split("</section>")[0]
+            card = page.partition('<article class="game" id="tottertop"')[2].split("</article>")[0]
+            badge = re.findall(r'<span class="badge"[^>]*>([^<]+)</span>', card)[0]
+            row = compare.partition('>%s</th>' % self.ctx.t(lang, "row_status"))[2].split("</tr>")[0]
+            cells = [c.split("</td>")[0] for c in row.split("<td>")[1:]]
+            self.assertNotEqual(badge, self.ctx.t(lang, "g_live"), lang)
+            self.assertNotEqual(cells[tt], self.ctx.t(lang, "g_live"), lang)
+            self.assertEqual(cells[tt], self.ctx.games[tt]["compare"]["status"][lang], lang)
 
     def test_app_status_opt_in_and_platform_copy(self):
         self.assertEqual(set(APP_STATUS), set(bs.LANGS))
@@ -502,7 +529,9 @@ class Built(unittest.TestCase):
             if gid in RELEASED:
                 label = (SOURCE["games"][gid].get("app_status") or {}).get("en") or self.ctx.t("en", "g_released")
                 self.assertIn("Status: %s" % label, line, gid)
-                self.assertIn(SOURCE["games"][gid]["storeUrl"], line, gid)
+                # llms.txt carries the clean store link, never the card's campaign token
+                self.assertIn(bs.store_display_url(SOURCE["games"][gid]["storeUrl"]), line, gid)
+                self.assertNotIn("ct=", line, gid)
             elif gid in LIVE:
                 self.assertIn("Status: Coming soon.", line, gid)
             else:
@@ -555,6 +584,37 @@ class Validation(unittest.TestCase):
         f.write_text(json.dumps(d), encoding="utf-8")
         _, errs = bs.load_games(root)
         self.assertTrue(any("storeUrl must be an App Store link" in e for e in errs), errs)
+
+    def test_store_url_rejects_trailing_newline_control_and_quote(self):
+        """the storeUrl lands in an href, JSON-LD sameAs and llms.txt: it must be an exact, unbroken App Store string."""
+        bad = [
+            "https://apps.apple.com/app/id6833187967\n",   # trailing newline (the old `$` let this through)
+            "https://apps.apple.com/app/id6833187967\r\n",
+            "https://apps.apple.com/app/id68\x003183967",  # NUL
+            "https://apps.apple.com/app/\u202eid6833187967",  # RLO
+            " https://apps.apple.com/app/id6833187967",
+            "https://apps.apple.com/app/id6833187967 ",
+            'https://apps.apple.com/app/id6833187967"',
+            "https://apps.apple.com/app/id6833187967\u200bid",  # zero-width space
+            "https://apps.apple.com/app/id6 833187967",
+            "https://apps.apple.com/app/id6833187967<script>",
+            "https://apps.apple.com/app/id6833187967\u00e9",  # non-ASCII
+            "https://apps.apple.com/app/",
+            "https://apps.apple.com/app/id6833187967#frag\n>",
+        ]
+        for i, url in enumerate(bad):
+            with self.subTest(url=repr(url)):
+                self.assertIsNone(bs.STORE_URL_RE.match(url), url)
+        for ok in ("https://apps.apple.com/app/apple-store/id6833187967?ct=hub_card&mt=8",
+                   "https://apps.apple.com/app/id6833187967"):
+            self.assertIsNotNone(bs.STORE_URL_RE.match(ok), ok)
+
+    def test_store_display_url_strips_campaign_params(self):
+        self.assertEqual(bs.store_display_url("https://apps.apple.com/app/apple-store/id6833187967?ct=hub_card&mt=8"),
+                         "https://apps.apple.com/app/apple-store/id6833187967")
+        self.assertEqual(bs.store_display_url("https://apps.apple.com/app/id6833187967"), "https://apps.apple.com/app/id6833187967")
+        self.assertEqual(bs.store_display_url("https://apps.apple.com/app/id6833187967?id=1&ct=c"),
+                         "https://apps.apple.com/app/id6833187967?id=1")
 
     def test_app_status_override_requires_a_boolean(self):
         root = make_site()
