@@ -363,6 +363,26 @@ class Built(unittest.TestCase):
                     mobile_value = mobile[g["name"][lang]].partition(f"<dt>{label}</dt><dd>")[2].split("</dd>")[0]
                     self.assertEqual((cells[i], mobile_value), (platform, platform))
 
+    def test_released_game_platform_cell_says_ios_out_not_coming_soon_in_every_language(self):
+        """a released game (storeUrl) is out on iOS; its compare platform cell says so, unlike an unreleased game's cell
+        (which still reads the plain "iOS and Android, coming soon" wording)."""
+        tt, mg = ([g["id"] for g in self.ctx.games].index(x) for x in ("tottertop", "mossgarden"))
+        for lang in bs.LANGS:
+            lang_dir = "" if lang == "en" else lang + "/"
+            page = html.unescape(self.read(lang_dir + "index.html"))
+            compare = page.partition('id="compare"')[2].split("</section>")[0]
+            label = self.ctx.t(lang, "row_platform")
+            row = compare.partition(f">{label}</th>")[2].split("</tr>")[0]
+            cells = re.findall(r"<td>(.*?)</td>", row)
+            mobile = {c.partition("<h3>")[2].split("</h3>")[0]: c for c in compare.split('<article class="cmp-card"')[1:]}
+            want = self.ctx.games[tt]["compare"]["platform"][lang]
+            with self.subTest(lang=lang):
+                mobile_value = mobile[self.ctx.games[tt]["name"][lang]].partition(f"<dt>{label}</dt><dd>")[2].split("</dd>")[0]
+                self.assertEqual((cells[tt], mobile_value), (want, want))
+                self.assertIn("iOS", want)  # names the iOS platform
+                # the released game no longer shares the unreleased "coming soon" platform cell
+                self.assertNotEqual(want, self.ctx.games[mg]["compare"]["platform"][lang])
+
     def test_each_language_lists_all_games_and_only_live_sites_get_a_visit_link(self):
         for lang in bs.LANGS:
             lang_dir = "" if lang == "en" else lang + "/"

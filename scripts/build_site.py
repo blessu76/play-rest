@@ -835,7 +835,8 @@ def game_status(ctx, g, lang, *, comparison=False):
         return fields["status"][lang]
     if g["site"]["live"] and not g.get("use_app_status"):
         return ctx.t(lang, "g_live")
-    return g["status"][lang]
+    fields = g["compare"] if comparison else g
+    return fields["status"][lang]
 
 
 def game_card(ctx, lang, g):
