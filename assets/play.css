@@ -150,6 +150,7 @@ img{max-width:100%;height:auto}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn.ghost:hover{border-color:var(--cobalt);color:var(--cobalt);text-decoration:none}
 .game .btn{background:var(--cobalt);border-color:var(--cobalt);color:var(--oncobalt)}
+.game .btn.store{background:var(--ink);border-color:var(--ink);color:var(--bg);margin-top:8px}
 
 /* compare */
 .cmp-wide{overflow-x:auto}

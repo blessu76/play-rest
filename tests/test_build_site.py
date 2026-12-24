@@ -23,6 +23,9 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "gullseye": "https://gullseye.ipe.rest", "rallydot": "https://rallydot.ipe.rest"}
 NOT_LIVE = ("strawmaze", "acornvoy", "railthump", "gullseye")
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
+# the raw games.json, keyed by id: a released game carries a storeUrl (App Store) and a per-game app_status badge
+SOURCE = {"games": {g["id"]: g for g in json.loads((REPO / "content" / "games.json").read_text(encoding="utf-8"))["games"]}}
+RELEASED = sorted(gid for gid, g in SOURCE["games"].items() if g.get("storeUrl"))
 APP_STATUS_IDS = {"duskblocks", "bottledmarbles", "mongsil", "petalrampart"}
 APP_STATUS = {"en": "Coming soon", "ko": "출시 예정", "ja": "配信予定", "zh-Hant": "即將推出",
               "es": "Próximamente", "pt-BR": "Em breve", "fr": "Prochainement", "de": "Demnächst",
@@ -134,8 +137,18 @@ class Built(unittest.TestCase):
             for gid in LIVE:
                 href = expected_game_home(gid, lang_dir.rstrip("/") or "en")
                 self.assertIn('href="%s"' % href, h, (lang_dir, gid))
-            for store in ("apps.apple.com", "play.google.com", "itunes.apple.com", "testflight.apple.com"):
-                self.assertNotIn(store, h.lower())
+            # a store link appears only for a game that is released (storeUrl); nothing else on the hub points at a store
+            for gid in RELEASED:
+                card = h.partition('id="%s"' % gid)[2].split("</article>")[0]
+                self.assertIn('href="%s"' % bs.esc(SOURCE["games"][gid]["storeUrl"]), card, (lang_dir, gid))
+        # no store links other than the released games' App Store pages (Google Play / iTunes / TestFlight never appear)
+        # no store links other than the released games' App Store pages (one card button each; JSON-LD sameAs adds a second copy)
+        for lang_dir in ("", "ko/"):
+            h = self.read(lang_dir + "index.html")
+            for store in ("play.google.com", "itunes.apple.com", "testflight.apple.com"):
+                self.assertNotIn(store, h.lower(), lang_dir)
+            self.assertEqual(h.count('href="https://apps.apple.com/'), len(RELEASED), lang_dir)
+            self.assertEqual(h.lower().count("apps.apple.com"), 2 * len(RELEASED), lang_dir)
 
     def test_patchland_has_terms_and_a_journal_without_a_feed(self):
         g = {x["id"]: x for x in self.ctx.games}["patchland"]
@@ -273,8 +286,13 @@ class Built(unittest.TestCase):
                 card = html.unescape(self.read(lang_dir + "index.html")).partition('id="%s"' % g["id"])[2].split("</article>")[0]
                 self.assertNotIn("in development", card.lower(), (lang_dir, g["id"]))
                 self.assertNotIn('class="badge pre"', card, (lang_dir, g["id"]))
-                status = APP_STATUS[lang] if g["id"] in APP_STATUS_IDS else self.ctx.t(lang, "g_live")
-                self.assertEqual(re.findall(r'<span class="badge"[^>]*>([^<]+)</span>', card), [status], (lang, g["id"]))
+                if g["id"] in RELEASED:  # a released game says so instead of the live/coming-soon badge
+                    expected = (g.get("app_status") or {}).get(lang) or self.ctx.t(lang, "g_released")
+                elif g["id"] in APP_STATUS_IDS:
+                    expected = APP_STATUS[lang]
+                else:
+                    expected = self.ctx.t(lang, "g_live")
+                self.assertEqual(re.findall(r'<span class="badge"[^>]*>([^<]+)</span>', card), [expected], (lang, g["id"]))
 
     def test_comparison_status_in_table_and_cards_in_every_language(self):
         for lang in bs.LANGS:
@@ -323,7 +341,7 @@ class Built(unittest.TestCase):
             lang_dir = "" if lang == "en" else lang + "/"
             h = self.read(lang_dir + "index.html")
             self.assertEqual(re.findall(r'<article class="game" id="([^"]+)"', h), list(GAMES), lang)
-            self.assertEqual(h.count('data-placement="card"'), len(LIVE), lang)
+            self.assertEqual(h.count('data-placement="card"'), len(LIVE) + len(RELEASED), lang)
             self.assertEqual(h.count('<article class="cmp-card"'), len(GAMES), lang)
             choose = h.partition('<ul class="choose"')[2].partition("</ul>")[0]
             self.assertEqual(re.findall(r'href="#([^"]+)"', choose), list(GAMES), lang)
@@ -472,15 +490,23 @@ class Built(unittest.TestCase):
     def test_llms_txt_says_only_site_live_not_launched_or_playable(self):
         llms = self.read("llms.txt")
         head = llms.partition("## How ipe makes games")[0].lower()
+        # the only release claim allowed is a released game's own App Store note (its storeUrl); the rest never claims launch
+        head_wo_store = re.sub(r"https://apps\.apple\.com/\S+", "", head)
         for word in ("launched", "released", "out now", "play now", "playable", "can be played", "in the browser", "browser", "..",
                      "none of the"):
-            self.assertNotIn(word, head, word)
+            self.assertNotIn(word, head_wo_store, word)
         self.assertIn("lists %d games and links to %d official game sites" % (len(GAMES), len(LIVE)), head)
         status_lines = [line for line in llms.split("\n") if "Status:" in line]
         self.assertEqual(len(status_lines), len(GAMES))
         for gid, line in zip(GAMES, status_lines):
-            expected = "Status: Coming soon." if gid in LIVE else "Status: Website in preparation."
-            self.assertIn(expected, line)
+            if gid in RELEASED:
+                label = (SOURCE["games"][gid].get("app_status") or {}).get("en") or self.ctx.t("en", "g_released")
+                self.assertIn("Status: %s" % label, line, gid)
+                self.assertIn(SOURCE["games"][gid]["storeUrl"], line, gid)
+            elif gid in LIVE:
+                self.assertIn("Status: Coming soon.", line, gid)
+            else:
+                self.assertIn("Status: Website in preparation.", line, gid)
             if gid in APP_STATUS_IDS:
                 self.assertIn("Status: Coming soon. Platform: iOS · Android.", line)
 
@@ -505,6 +531,31 @@ class Built(unittest.TestCase):
 
 
 class Validation(unittest.TestCase):
+    def test_released_card_shows_store_button_and_release_badge(self):
+        """a game with a storeUrl (released) gets an App Store button next to its site link, in every language."""
+        root = make_site()
+        self.addCleanup(shutil.rmtree, root, True)
+        build(root)
+        url = bs.esc(SOURCE["games"]["tottertop"]["storeUrl"])
+        for lang in bs.LANGS:
+            lang_dir = "" if lang == "en" else lang + "/"
+            h = (root / (lang_dir + "index.html")).read_text(encoding="utf-8")
+            card = h.partition('id="tottertop"')[2].split("</article>")[0]
+            self.assertIn('class="btn store" href="%s" rel="noopener"' % url, card, lang)
+            self.assertIn('data-store="appstore"', card, lang)
+            self.assertIn('href="https://tottertop.ipe.rest"', card, lang)  # the site link stays too
+            self.assertNotIn("Coming soon", card, lang)  # a released card never says coming soon
+
+    def test_store_url_must_be_an_app_store_link(self):
+        root = make_site()
+        self.addCleanup(shutil.rmtree, root, True)
+        f = root / "content" / "games.json"
+        d = json.loads(f.read_text(encoding="utf-8"))
+        d["games"][0]["storeUrl"] = "https://play.google.com/store/apps/details?id=x"
+        f.write_text(json.dumps(d), encoding="utf-8")
+        _, errs = bs.load_games(root)
+        self.assertTrue(any("storeUrl must be an App Store link" in e for e in errs), errs)
+
     def test_app_status_override_requires_a_boolean(self):
         root = make_site()
         self.addCleanup(shutil.rmtree, root, True)

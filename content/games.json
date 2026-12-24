@@ -869,6 +869,7 @@
     "url": "https://tottertop.ipe.rest",
     "live": true
    },
+   "storeUrl": "https://apps.apple.com/app/apple-store/id6833187967?ct=hub_card&mt=8",
    "icon": "tottertop.png",
    "accent": [
     "#a55b2b",
@@ -881,9 +882,13 @@
    "genre": [
     "Casual"
    ],
+   "app_status": {
+    "en": "Available on the App Store",
+    "ko": "App Store에서 만나보세요"
+   },
    "status": {
-    "en": "Coming soon",
-    "ko": "출시 예정"
+    "en": "Released",
+    "ko": "출시됨"
    },
    "platform": {
     "en": "iOS and Android",
@@ -989,8 +994,8 @@
      "ko": "11개 언어"
     },
     "status": {
-     "en": "Coming soon, release date TBD",
-     "ko": "출시 예정, 출시일 미정"
+     "en": "Released — on the App Store",
+     "ko": "출시됨 — App Store에서"
     }
    },
    "terms": {

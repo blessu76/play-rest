@@ -110,13 +110,15 @@ class Ga4(unittest.TestCase):
 
     def test_footer_links_out_to_ipe_rest_and_terms_and_card_buttons_are_tracked(self):
         live = sorted(g["id"] for g in self.ctx.games if g["site"]["live"])
+        released = sorted(g["id"] for g in self.ctx.games if g.get("storeUrl"))
         for lang in LANGS:
             foot = re.search(r"<footer.*</footer>", self.page(lang, ""), re.S).group(0)
             with self.subTest(lang):  # hub-0018: the external hrefs in the footer are ipe.rest and the common terms
                 self.assertEqual(re.findall(r'href="(https?://[^"]+)"', foot), ["https://ipe.rest/", "https://ipe.rest/legal/terms/"])
                 self.assertNotIn("data-game", foot)
         self.assertIn("a.getAttribute('data-placement')||'card'", self.page("en", ""))
-        self.assertEqual(self.page("en", "").count('data-placement="card"'), len(live))
+        # each live card has a site button; a released card adds a second, tracked App Store button
+        self.assertEqual(self.page("en", "").count('data-placement="card"'), len(live) + len(released))
 
     def test_snippet_skips_local_previews(self):
         text = self.page("en", "")

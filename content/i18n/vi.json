@@ -51,6 +51,8 @@
  "g_prerelease": "Sắp ra mắt",
  "g_live": "Sắp ra mắt",
  "g_testflight": "Bản beta TestFlight",
+ "g_appstore": "Tải trên App Store",
+ "g_released": "Đã có trên App Store",
  "compare_h": "So sánh",
  "compare_lead": "Thông tin so sánh dựa trên trang chính thức, các bản game đã kiểm chứng và kế hoạch hiện tại. Chi tiết có thể thay đổi trước khi ra mắt. Dấu gạch ngang hoặc dòng “Sẽ thông báo sau” chỉ thông tin đang chờ xác nhận.",
  "compare_note": "Xem dòng số người chơi để biết chế độ của từng trò.",

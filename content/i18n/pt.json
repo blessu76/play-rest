@@ -51,6 +51,8 @@
  "g_prerelease": "Em breve",
  "g_live": "Em breve",
  "g_testflight": "Beta do TestFlight",
+ "g_appstore": "Baixe na App Store",
+ "g_released": "Disponível na App Store",
  "compare_h": "Lado a lado",
  "compare_lead": "Comparação baseada em sites oficiais, versões verificadas e planos atuais. Os detalhes podem mudar antes do lançamento. Um traço ou «A anunciar» indica que o dado ainda aguarda confirmação.",
  "compare_note": "Veja a linha de jogadores para conhecer o modo de cada jogo.",

@@ -1,941 +1,941 @@
 {
-  "iltonggi": {
-    "status": "Yakında",
-    "platform": "Önce iPhone",
-    "pricing": "Reklam yok, takip yok",
-    "tagline": "Kore'nin Üç Krallık dönemini konu alan, kısa, hızlı, klasik bir toprak fethi strateji oyunu.",
-    "pros": [
-      {
-        "h": "Molaya sığan bir tur.",
-        "p": "Bir tur 5 ila 10 dakika sürer, uygulamayı kapatınca oyununuz otomatik kaydedilir ve hiçbir şey sizi her gün giriş yapmaya zorlamaz."
-      },
-      {
-        "h": "Yalnızca görebildiğiniz kadarını bildiğiniz bir harita.",
-        "p": "Henüz gitmediğiniz topraklar, bir casus gönderene kadar sisin içinde kalır. Savaşa doğrudan komutayla katılabilir ya da otomatiğe bırakabilirsiniz."
-      },
-      {
-        "h": "Sakin, açık bir uygulama.",
-        "p": "Kişisel bilgi toplamaz, reklam ya da takip içermez ve temel özellikleri çevrimdışı çalışır. Oyunun sitesi 11 dilde mevcuttur."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Hızlı, gerçek zamanlı oyun istiyorsanız.",
-        "p": "Iltonggi sıra tabanlıdır, bu yüzden ağırlık refleks hızında değil, nereye saldıracağınızı seçmektedir."
-      },
-      {
-        "h": "Şu an Android'de oynamak istiyorsanız.",
-        "p": "Önce iPhone sürümü çıkar, diğer platformlar daha sonra duyurulacaktır. Üç Krallık bir tarih dersi değil, bir dekordur: oyunun koşulları, gerçek tarihi olaylardan farklı olabileceğini belirtir."
-      }
-    ],
-    "journal_label": "Blog",
-    "compare": {
-      "oneline": "Üç Krallık'ta toprak kapma",
-      "style": "Sıra tabanlı strateji",
-      "length": "5 ila 10 dakika",
-      "difficulty": "Krallığı ve zorluğu seçersiniz",
-      "players": "Tek başına, yapay zekaya karşı",
-      "platform": "Önce iPhone",
-      "offline": "Temel özellikler çevrimdışı çalışır (yalnızca hava durumu isteğe bağlı olarak çevrimiçidir)",
-      "pricing": "Reklam yok, takip yok",
-      "languages": "11 dil",
-      "status": "Yakında. TestFlight sürümleri mevcut"
-    }
-  },
-  "inkisle": {
-    "status": "Geliştiriliyor",
-    "platform": "Önce iOS, Android paralel",
-    "pricing": "Yayın öncesi · fiyat belirlenmedi",
-    "tagline": "Telefon için sakin bir ada fethi strateji oyunu: adalar arasında filo gönderin ve denizi kendi renginize boyayın.",
-    "pros": [
-      {
-        "h": "Birkaç dakika, tek el.",
-        "p": "Bir tur 3 ila 5 dakika sürer ve dikey modda yalnızca başparmağınızla sürüklersiniz. Hesap gerekmez, internet gerekmez."
-      },
-      {
-        "h": "Kurallar tek sayfaya sığar.",
-        "p": "Adalar asker üretir ve ulaşan daha büyük kuvvet adayı ele geçirir. Bu yüzden kazanılmış bir tur uzayıp gitmez, açıkça öne geçtiğiniz anda biter."
-      },
-      {
-        "h": "Renkleri ayırt etmekte zorlansanız bile okunaklıdır.",
-        "p": "Her tarafın kendi rengi ve bayrak şekli vardır. Bir turu geçince sonraki açılır ve her deniz bir kural ekler."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Hikâye ve karakter istiyorsanız.",
-        "p": "Inkisle bilerek hikâyesizdir. Keyif, adaları ele geçirmekte ve sonraki denizi açmak istemektedir."
-      },
-      {
-        "h": "Yavaş sıra tabanlı oyun ya da şimdi çevrimiçi rekabet istiyorsanız.",
-        "p": "Bir tur gerçek zamanlı akar; çevrimiçi oyun ise oyuncu geri bildirimlerine göre sonra kararlaştırılacaktır."
-      }
-    ],
-    "journal_label": "Günlük",
-    "compare": {
-      "oneline": "Adaları ele geçir, mürekkeple boya",
-      "style": "Gerçek zamanlı strateji",
-      "length": "3 ila 5 dakika",
-      "difficulty": "Her yeni deniz bir kural ekler",
-      "players": "Tek başına ve çevrimdışı. Çevrimiçi oyun sonra kararlaştırılacak",
-      "platform": "Önce iOS, Android paralel",
-      "offline": "Çevrimdışı, hesap gerekmez",
-      "pricing": "Yayın öncesi · fiyat belirlenmedi",
-      "languages": "12 dil",
-      "status": "Geliştiriliyor. TestFlight sürümleri mevcut"
-    }
-  },
-  "sunmeld": {
-    "status": "Geliştiriliyor",
-    "platform": "iOS ve Android",
-    "pricing": "Ücretsiz deneme, tek seferlik satın alımla tümü açılır, reklam yok",
-    "tagline": "Ortak bir kazanda yapay zeka rakibe karşı taş birleştirme maçı. Bir taş bırakın, aynı taşları bir üst seviyeye birleştirin ve puan alın. Kazan taşarsa kaybedersiniz.",
-    "pros": [
-      {
-        "h": "Dört satırda kurallar.",
-        "p": "Sırayla taş bırakılır, aynı seviyedeki taşlar birleşir, birleştiren puanı alır ve kazan taşarsa son taşı koyan kaybeder."
-      },
-      {
-        "h": "Dizdiğiniz şekil, rakibin boşluğu olur.",
-        "p": "İki taraf aynı kazanı paylaşır; bu yüzden ardınızda ne bıraktığınızı hesaplamanın keyfi vardır."
-      },
-      {
-        "h": "Her rakibin kendine özgü alışkanlıkları var.",
-        "p": "Aynı kazan, ama her seferinde farklı ilerler. Ücretsiz deneme, tek seferlik satın alımla tümü açılır ve reklam yoktur."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Kendi rekorunuzu kovalamak ya da arkadaşlarla oynamak istiyorsanız.",
-        "p": "Her maç yapay zeka rakibe karşı bir düellodur; bu yüzden yüksek skor peşinde koştuğunuz bir bulmacadan ya da gerçek insanlarla oynamaktan farklı hissettirir."
-      },
-      {
-        "h": "Bambaşka bir oyun türü bekliyorsanız.",
-        "p": "Bırak ve birleştir tanıdık bir oyun biçimidir. Farklı olan, ortak kazan ve karşısında oynadığınız yapay zekadır."
-      }
-    ],
-    "journal_label": "Günlük",
-    "compare": {
-      "oneline": "Kozmik taş birleştirme düellosu",
-      "style": "Sırayla oynanan düello",
-      "length": "—",
-      "difficulty": "Her rakibin kendine özgü alışkanlıkları var",
-      "players": "Yapay zekaya karşı 1'e 1",
-      "platform": "iOS ve Android, geliştiriliyor",
-      "offline": "—",
-      "pricing": "Ücretsiz deneme, tek seferlik satın alımla tümü açılır, reklam yok",
-      "languages": "İngilizce, Korece",
-      "status": "Geliştiriliyor"
-    }
-  },
-  "claimball": {
-    "status": "Yakında",
-    "platform": "iOS ve Android",
-    "pricing": "Ücretsiz deneme. Tek seferlik satın alımla tümü açılır. Reklam yok, abonelik yok.",
-    "tagline": "Kareli defter ızgarasında yapay zeka rakibe karşı sakin bir maç. Topunuzun sektiği kare sizin toprağınız olur. Topu kaçırırsanız toprağı kaybedersiniz.",
-    "pros": [
-      {
-        "h": "Maç başına yaklaşık 90 saniye.",
-        "p": "Kısa boşluklara bile sığar ve son saniyeler karar anıdır. (Bu, yayından önceki bir öneridir ve değişebilir.)"
-      },
-      {
-        "h": "Tahta bir bakışta anlaşılır.",
-        "p": "6 x 10'luk kareli defter ızgarasında sizin ve rakibin kareleri renkle ayrılır. Raketin ortasıyla düz bir vuruş aynı anda 3 kare kapar."
-      },
-      {
-        "h": "Rakipler adım adım güçlenir.",
-        "p": "Yayında 2 turnuvada 6 yapay zeka rakip olacak (yayından önceki bir öneri, değişebilir) ve güncellemelerle daha fazlası planlanıyor. Ücretsiz deneme. Tek seferlik satın alımla tümü açılır. Reklam yok, abonelik yok."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Elleri meşgul eden oyunlar sizi yoruyorsa.",
-        "p": "Topu gerçek zamanlı karşılarsınız; bu yüzden üzerinde rahatça düşünebileceğiniz bir oyundan farklıdır."
-      },
-      {
-        "h": "Gerçek insanlarla çevrimiçi oynamak istiyorsanız.",
-        "p": "Her maç, sizin bir yapay zeka rakibe karşı oynadığınız bir maçtır."
-      }
-    ],
-    "journal_label": "Günlük",
-    "compare": {
-      "oneline": "Defter sayfasında toprak kapma",
-      "style": "Gerçek zamanlı top düellosu",
-      "length": "Yaklaşık 90 saniye (yayından önceki öneri, değişebilir)",
-      "difficulty": "Yayında 2 turnuvada 6 yapay zeka rakip (yayından önceki öneri, değişebilir), güncellemelerle daha fazlası",
-      "players": "Yapay zekaya karşı 1'e 1",
-      "platform": "iOS ve Android, yakında",
-      "offline": "—",
-      "pricing": "Ücretsiz deneme. Tek seferlik satın alımla tümü açılır. Reklam yok, abonelik yok.",
-      "languages": "İngilizce, Korece",
-      "status": "Yakında, çıkış tarihi belirlenmedi"
-    }
-  },
-  "patchland": {
-    "status": "Yakında",
-    "platform": "iOS ve Android",
-    "pricing": "Reklam yok, aylık abonelik yok",
-    "tagline": "Renkli kâğıt parçalarıyla, çevrimdışı oynanan hızlı ve hafif bir toprak kapma oyunu. Altı kendine özgü yapay zeka lordundan toprağı bölge bölge, üç yolla alın: Çiz, Yerleştir ve Yay.",
-    "pros": [
-      {
-        "h": "Toprak kapmanın üç yolu.",
-        "p": "Bir çizgi çizin ve çevrelediğiniz toprağı almak için geri dönün. Altıgen tahtaya taş yerleştirin. Ya da bir renk seçin ve yayılmasına izin verin. Her mod farklı oynanır."
-      },
-      {
-        "h": "Sizinle birlikte büyüyen bir harita.",
-        "p": "Kâğıt harita 24 bölgeden oluşur ve her bölgenin bir lordu vardır. Patron lordlar bir taraf iki tur kazanana dek düello yapar ve siz yokken toprağınız yavaş yavaş parça parça toplanır."
-      },
-      {
-        "h": "Her gün geri dönmek için bir sebep.",
-        "p": "Bugünün Toprağı herkes için aynı tahtadır ve korunacak bir gün serisi içerir. Lord Albümü'nde 24 lord kartının tamamını ücretsiz toplayabilirsiniz."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Gerçek insanlarla çevrimiçi oynamak istiyorsanız.",
-        "p": "Maçlar yapay zeka lordlara karşıdır ve oyun internet olmadan da oynanır."
-      },
-      {
-        "h": "Uzun bir hikâye istiyorsanız.",
-        "p": "Her tur kısa ve hafiftir, hızlı oyun anları içindir."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Renkli kâğıt parçalarıyla toprak kapma",
-      "style": "Üç mod: Çiz, Yerleştir, Yay",
-      "length": "—",
-      "difficulty": "Antrenman modunda Kolay, Normal, Zor; haritada patron lordlar",
-      "players": "Yapay zekaya karşı 1'e 1",
-      "platform": "iOS ve Android, geliştiriliyor",
-      "offline": "İnternet olmadan oynanır",
-      "pricing": "Reklam yok, aylık abonelik yok",
-      "languages": "İngilizce, Korece",
-      "status": "Yakında. TestFlight sürümleri üzerinde çalışılıyor"
-    }
-  },
-  "tottertop": {
-    "status": "Yakında",
-    "platform": "iOS ve Android",
-    "pricing": "Ücretsiz. Reklam ve uygulama içi satın alma yok.",
-    "tagline": "Tek dokunuşluk bir fizik oyunu. Sallanan vinç blokları bırakır ve siz her blokla daha da sallanan bir kule inşa edersiniz.",
-    "pros": [
-      {
-        "h": "Tek dokunuş, oyunun tamamı.",
-        "p": "Vinç kendiliğinden sallanır; bloğu bırakmak için siz dokunursunuz."
-      },
-      {
-        "h": "Bir tur yaklaşık bir dakika.",
-        "p": "Bir mola için yeterince kısa, tur tur."
-      },
-      {
-        "h": "Oynaması ücretsiz.",
-        "p": "Reklam ve uygulama içi satın alma yok."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Sabit ve kusursuz bir kule istiyorsanız.",
-        "p": "Hem vinç hem kule sallanır, bu yüzden her blok fiziğin karar verdiği yere düşer."
-      },
-      {
-        "h": "Başkalarına karşı oynamak istiyorsanız.",
-        "p": "Bu tek kişilik bir oyundur."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Sallanan kule inşası",
-      "style": "Fizik tabanlı istifleme, tek dokunuş",
-      "length": "Yaklaşık bir dakika",
-      "difficulty": "—",
-      "players": "Tek başına",
-      "platform": "iOS ve Android, yakında",
-      "offline": "—",
-      "pricing": "Ücretsiz · reklam yok · uygulama içi satın alma yok",
-      "languages": "11 dil",
-      "status": "Yakında, çıkış tarihi belirlenmedi"
-    }
-  },
-  "mossgarden": {
-    "status": "Yakında",
-    "platform": "iOS ve Android",
-    "pricing": "Uygulama içi satın alma · fiyat belirlenmedi",
-    "tagline": "Telefonda bir boşta bahçe. Sekiz bitki türü dikin, büyütün ve bıraktıkları çiy damlalarını toplayın.",
-    "pros": [
-      {
-        "h": "Bakılacak sekiz bitki türü.",
-        "p": "Sekiz bitki türünü dikin ve büyütün, her birinin bıraktığı çiy damlalarını toplayın."
-      },
-      {
-        "h": "Günle ve mevsimle değişen bir bahçe.",
-        "p": "Arka plan günün saatine ve yılın mevsimine göre değişir."
-      },
-      {
-        "h": "Sizi geri getiren bir bahçe.",
-        "p": "Bir bitki defteri her türle birlikte dolar ve prestij sıfırlaması bahçeyi baştan başlatır."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Sürekli elle oynamak istiyorsanız.",
-        "p": "Bu bir boşta bahçedir: bitkiler kendiliğinden büyür ve siz çiy damlalarını toplamak için geri dönersiniz."
-      },
-      {
-        "h": "Geniş bir bitki listesi istiyorsanız.",
-        "p": "Bahçede sekiz bitki türü vardır."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Çiy toplayan bir bahçe",
-      "style": "Boşta bahçe",
-      "length": "—",
-      "difficulty": "—",
-      "players": "Tek başına",
-      "platform": "iOS ve Android, yakında",
-      "offline": "—",
-      "pricing": "Uygulama içi satın alma · fiyat belirlenmedi",
-      "languages": "11 dil",
-      "status": "Yakında, çıkış tarihi belirlenmedi"
-    }
-  },
-  "duskblocks": {
-    "status": "Yakında",
-    "platform": "iOS · Android",
-    "pricing": "Uygulama içi satın alımla her şey açılır. Tema paketi ve destek ayrı satılır.",
-    "tagline": "8x8'lik bir tahtaya 3 parça bırakın ve satırları temizleyin. Alacakaranlıkta, tek elle oynanan sakin bir blok bulmacası.",
-    "pros": [
-      {
-        "h": "Üç parça, tek tahta.",
-        "p": "8x8'lik bir tahtaya üç parça bırakır, tamamladıkları satırları temizlersiniz. Oyunun tamamı bu, ve ilk turdan itibaren kolayca anlaşılır."
-      },
-      {
-        "h": "Tek el için yapıldı.",
-        "p": "Oyun alacakaranlıkta geçer ve tek elle oynanmak için yapıldı: sakin bir tempo ve bir molaya sığan bir tur."
-      },
-      {
-        "h": "Hesap yok.",
-        "p": "Hesap açmanız gerekmez ve kart, yayın durumunun tam olarak ne olduğunu söyler: iOS sürümü TestFlight'ta, mağaza sayfaları ardından gelecek."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Şu an Android'de oynamak istiyorsanız.",
-        "p": "iOS TestFlight sürümü önce gelir ve Android sürümü hâlâ tamamlanıyor."
-      },
-      {
-        "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
-        "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "8x8'lik tahtada satır temizlemek",
-      "style": "Blok bulmacası, üç parça",
-      "length": "—",
-      "difficulty": "—",
-      "players": "Tek başına",
-      "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "Uygulama içi satın alımla her şey açılır. Tema paketi ve destek ayrı satılır.",
-      "languages": "—",
-      "status": "Yakında"
-    }
-  },
-  "bottledmarbles": {
-    "status": "Yakında",
-    "platform": "iOS · Android",
-    "pricing": "15 bölümle ücretsiz deneyin. Tek satın alımla hepsi açılır. Destek ayrı satılır.",
-    "tagline": "Renkli misketleri cam şişelere ayırın. Sakin ve net bir ayırma bulmacası.",
-    "pros": [
-      {
-        "h": "Oyunun tamamı ayırmak.",
-        "p": "Hedef açıkça görünür: renkli misketleri doğru cam şişelere ayırmak. Oyun da bunu böyle sade tutar."
-      },
-      {
-        "h": "Sakin ve net.",
-        "p": "Sakin ve net kalan bir ayırma bulmacası; her seferinde birkaç dakika oynamak için yapıldı."
-      },
-      {
-        "h": "Hesap yok.",
-        "p": "Hesap açmanız gerekmez ve kart, yayın durumunun tam olarak ne olduğunu söyler: iOS sürümü TestFlight'ta, oyunun sitesi yayında."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Şu an Android'de oynamak istiyorsanız.",
-        "p": "iOS TestFlight sürümü önce gelir ve Android sürümü hâlâ tamamlanıyor."
-      },
-      {
-        "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
-        "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Misketleri cam şişelere ayırmak",
-      "style": "Ayırma bulmacası",
-      "length": "—",
-      "difficulty": "—",
-      "players": "Tek başına",
-      "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "15 bölümle ücretsiz deneyin. Tek satın alımla hepsi açılır. Destek ayrı satılır.",
-      "languages": "—",
-      "status": "Yakında"
-    }
-  },
-  "blushlab": {
-    "status": "Yakında",
-    "platform": "iOS ve Android, geliştirme aşamasında",
-    "pricing": "Ücretsiz başlanır. Uygulama içi satın almalar var, reklam yok.",
-    "tagline": "İki modlu bir makyaj oyunu: Makyaj stüdyosunda bir yüzde, Yüzüm modunda ise kendi fotoğrafınızda bir görünüm deneyin.",
-    "pros": [
-      {
-        "h": "Adım adım uygulayın, sonra karşılaştırın.",
-        "p": "Far, eyeliner, kirpik, allık, ruj, kaş ve lensleri bir yüze adım adım uygulayın ve sonucu karşılaştırın."
-      },
-      {
-        "h": "Fotoğrafınız cihazınızda işlenir.",
-        "p": "Yüzüm, kendi yüzünüzün bir fotoğrafını kullanır. Fotoğraf cihazınızda işlenir ve bir sunucuya gönderilmez."
-      },
-      {
-        "h": "İki mod, tek oyun.",
-        "p": "Makyaj stüdyosu ve Yüzüm tek bir oyunda; aralarında istediğiniz gibi geçiş yaparsınız. Ücretsiz başlanır, reklam yoktur."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Hemen oynamak istiyorsanız.",
-        "p": "Oyun hâlâ iOS ve Android için geliştirme aşamasında; henüz mağaza sayfası ya da çıkış tarihi yok."
-      },
-      {
-        "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
-        "p": "Hâlâ geliştirme aşamasında, bu yüzden özellikler yayından önce değişebilir."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Bir yüzde ya da kendi fotoğrafınızda makyaj denemek",
-      "style": "Makyaj, iki mod",
-      "length": "—",
-      "difficulty": "—",
-      "players": "Tek başına",
-      "platform": "iOS ve Android geliştirme aşamasında",
-      "offline": "—",
-      "pricing": "Ücretsiz başlanır. Uygulama içi satın almalar var, reklam yok.",
-      "languages": "—",
-      "status": "Yakında. Geliştirme aşamasında"
-    }
-  },
-  "todaydate": {
-    "status": "Çok yakında",
-    "platform": "iOS için TestFlight testi sürüyor",
-    "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
-    "tagline": "Üç yanıttan birini seç ve sahnenin nasıl devam ettiğini gör.",
-    "pros": [
-      {
-        "h": "Bir buluşmada üç yanıt",
-        "p": "How’s Today’de her buluşma sahnesi bir durum ve üç yanıt seçeneği sunar. Birini seçip sonrasında ne olduğunu oku. Yanıtın sahnenin gidişini değiştirebilir."
-      },
-      {
-        "h": "Önce durumu oku",
-        "p": "Seçim yapmadan önce neler olduğunu oku. Bir sonraki oyunda aynı sahneye denk gelirsen başka bir yanıt seçip nelerin değiştiğine bak."
-      },
-      {
-        "h": "İsteğe bağlı ek içerik",
-        "p": "Daha fazla sahne ya da süsleme istersen uygulama içinden satın aldığın puanlarla bunları açabilirsin. Temel oyunu satın alma yapmadan da oynayabilirsin."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Aksiyon mu arıyorsun?",
-        "p": "Oyun, hikâye okumaya ve seçim yapmaya odaklanıyor."
-      },
-      {
-        "h": "Bugün indirmek mi istiyorsun?",
-        "p": "iOS sürümü TestFlight’ta test ediliyor."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Bir buluşmada üç yanıt",
-      "style": "Hikâye ve seçimler",
-      "length": "—",
-      "difficulty": "—",
-      "players": "Tek oyunculu",
-      "platform": "iOS için TestFlight testi sürüyor",
-      "offline": "—",
-      "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
-      "languages": "12",
-      "status": "iOS için TestFlight testi sürüyor"
-    }
-  },
-  "tentrunk": {
-    "status": "Çok yakında",
-    "platform": "iOS · Android",
-    "pricing": "Ücretsiz başla. Reklam yok. İsteğe bağlı uygulama içi satın almalar var.",
-    "tagline": "Eşyalarını döndürüp bagajdaki karelere sığdır, sonra yanına aldıklarınla kamp kur. Açık havada bir gece geçir ve sonraki yolculuk için ekipman biriktir.",
-    "pros": [
-      {
-        "h": "Her eşyaya uygun bir yer",
-        "p": "Çadırı, sandalyeleri ve diğer eşyaları döndürerek bagajı doldur. Listedekilere de yer ayır."
-      },
-      {
-        "h": "Kendi kampını kur",
-        "p": "Ekipmanını yerleştir ve çadırı kurduğun andan ertesi sabaha kadar 45 etkinlik keşfet. Yağmura, rüzgâra ya da kara hazırlıklı ol."
-      },
-      {
-        "h": "Sonraki geziye yeni ekipman",
-        "p": "Kampta para kazan, yeni ekipmanların ve araçların kilidini aç."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Oyunu indirmek mi istiyorsunuz?",
-        "p": "Mağaza bağlantıları oyun çıktığında eklenecek."
-      },
-      {
-        "h": "Doğrudan kamp alanında başlamak mı istiyorsunuz?",
-        "p": "Her gezi bagajı hazırlamakla başlar."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Bagajı doldur. Geceyi kampta geçir.",
-      "style": "Kamp eşyası yerleştirme bulmacası",
-      "length": "—",
-      "difficulty": "—",
-      "players": "Tek başına",
-      "platform": "iOS · Android",
-      "offline": "—",
-      "pricing": "Ücretsiz başla. Reklam yok. İsteğe bağlı uygulama içi satın almalar var.",
-      "languages": "—",
-      "status": "Çok yakında"
-    }
-  },
-  "mongsil": {
-    "status": "Yakında",
-    "platform": "iOS · Android",
-    "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
-    "tagline": "Mongsil’i besleyin, onunla oynayın ve onu yatırın. Bu küçük evcil hayvan ilgiye ihtiyacı olduğunda uykuya dalar.",
-    "pros": [
-      {
-        "h": "Kendi hızınızda ilgilenin.",
-        "p": "Siz yokken Mongsil’in ilgiye ihtiyacı olursa uykuya dalar."
-      },
-      {
-        "h": "Mongsil’i tanıyın.",
-        "p": "Bakım biçiminiz onun kişiliğini şekillendirir ve birlikte geçirdiğiniz zaman kayda geçer."
-      },
-      {
-        "h": "Hesap açmadan oynayın.",
-        "p": "Temel bakım çevrimdışı çalışır. İlerlemeniz cihazınıza kaydedilir."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Mağaza sürümünü bekliyorsanız.",
-        "p": "iOS sürümü TestFlight’ta beta aşamasında. Mağaza sürümleri hazırlanıyor."
-      },
-      {
-        "h": "Arkadaşlarınızla oynamak istiyorsanız.",
-        "p": "Mongsil tek kişilik bir evcil hayvan bakım oyunudur."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Küçük bir evcil hayvana bakmak",
-      "style": "Evcil hayvan bakım simülasyonu",
-      "length": "Arada birkaç dakika",
-      "difficulty": "Mongsil’in ne zaman acıktığını veya yorulduğunu takip et",
-      "players": "Tek kişi",
-      "platform": "iOS · Android",
-      "offline": "Temel bakım çevrimdışı çalışır",
-      "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
-      "languages": "12",
-      "status": "Yakında"
-    }
-  },
-  "petalrampart": {
-    "status": "Yakında",
-    "platform": "iOS · Android",
-    "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
-    "tagline": "Tarla farelerinden fillere, hayvanlar toprak yoldan bahçene doğru ilerliyor. Yol kenarına kuleler yerleştir, eş kuleleri birleştir ve bütün çiçekleri koru.",
-    "pros": [
-      {
-        "h": "Yol kenarını savun",
-        "p": "Kuleleri hayvanların yürüdüğü yolun yanındaki karelere koy. Her kareye uygun kuleyi seçmek stratejinin parçası."
-      },
-      {
-        "h": "Birleştirerek yükselt",
-        "p": "Aynı tür ve seviyedeki iki kuleyi birleştirip bir üst seviyeye çık. En yüksek seviye 7."
-      },
-      {
-        "h": "Savunulacak bahçeler",
-        "p": "Üç temel bahçe ücretsiz. Birini savunduğunda sıradaki açılır."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Herkese açık indirme mi arıyorsun?",
-        "p": "iOS sürümü TestFlight üzerinden dahili testte."
-      },
-      {
-        "h": "Çok oyunculu oyun mu arıyorsun?",
-        "p": "Bahçe savunması tek kişilik bir oyun."
-      }
-    ],
-    "compare": {
-      "oneline": "Bahçede kule savunması",
-      "style": "Üç kule",
-      "length": "Tur başına bir bahçe",
-      "difficulty": "Hayvan sürülerine göre kule yerleştir ve birleştir",
-      "players": "Tek oyuncu",
-      "platform": "iOS · Android",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
-      "languages": "2",
-      "status": "Yakında"
-    }
-  },
-  "stampost": {
-    "status": "Çok yakında",
-    "platform": "iOS (dahili TestFlight) · Android",
-    "pricing": "Fiyat daha sonra açıklanacak",
-    "tagline": "Damgaları eşleştir, mektupları gönder.",
-    "pros": [
-      {
-        "h": "Damgaya göre ayır",
-        "p": "En öndeki zarfla eşleşen damgaya dokun."
-      },
-      {
-        "h": "Her tur 45 saniye",
-        "p": "Arka arkaya gelen aynı damgalı zarfları birlikte göndererek daha çok puan kazan."
-      },
-      {
-        "h": "Çevrimdışı oynayabilir miyim?",
-        "p": "Mobil oyun çevrimdışı çalışır ve reklam içermez."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Hızlı kararlar",
-        "p": "Sıra altı mektubu aşarsa postane kapanır."
-      },
-      {
-        "h": "Yanlış dokunuşlar",
-        "p": "Yanlış dokunuş 2 puan kaybettirir. Puanın asla 0’ın altına düşmez."
-      }
-    ],
-    "compare": {
-      "oneline": "Damgaları eşleştir, mektupları gönder.",
-      "style": "Posta ayırma",
-      "length": "Her tur 45 saniye",
-      "difficulty": "Kuyruk dolmadan aynı damgalı mektupları topluca gönder",
-      "players": "Tek oyuncu",
-      "platform": "iOS (dahili TestFlight) · Android",
-      "offline": "Evet, uygulamada",
-      "pricing": "Fiyat daha sonra açıklanacak",
-      "languages": "12 dil",
-      "status": "Çok yakında"
-    }
-  },
-  "shoopa": {
-    "status": "Yakında",
-    "platform": "iOS TestFlight ve Android testi",
-    "pricing": "Çıkış planı · Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
-    "tagline": "Okun gösterdiği yol açıldığında bloğa dokun. Doğru sırayı bul ve tahtayı blok blok boşalt.",
-    "pros": [
-      {
-        "h": "Açık bir yol bul",
-        "p": "Ok yönünde tahtanın kenarına kadar hiçbir blok yoksa o blok çıkabilir."
-      },
-      {
-        "h": "Komboyu 0,9 saniyede sürdür",
-        "p": "Komboyu sürdürmek için bir sonraki bloğu 0,9 saniye içinde çıkar. Yolu kapalı bir bloğa dokunmak komboyu bozar."
-      },
-      {
-        "h": "Üç kalp, iki ipucu",
-        "p": "Yolu kapalı bir oka dokununca bir kalp kaybedersin. Aynı tahtayı ücretsiz yeniden deneyebilirsin."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Tarayıcıda oynamak isteyenler için.",
-        "p": "Web sürümü hazırlanıyor. Şimdilik iOS ve Android test sürümlerinde oynanabiliyor."
-      },
-      {
-        "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
-        "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Ok bloklarını çıkarma bulmacası",
-      "style": "Ok dokunma bulmacası",
-      "length": "Her seferinde bir tahta",
-      "difficulty": "Yolu kapalı bloğa dokunmak bir can götürür",
-      "players": "Tek oyunculu",
-      "platform": "iOS TestFlight ve Android testi",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Çıkış planı · Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
-      "languages": "12",
-      "status": "Yakında. TestFlight ve Android testi"
-    }
-  },
-  "strawmaze": {
-    "status": "Resmî site hazırlanıyor",
-    "platform": "iOS · Android",
-    "pricing": "—",
-    "tagline": "Havuçlarını korumak için çitler ve korkuluklarla bir labirent kur.",
-    "pros": [
-      {
-        "h": "Yolu kendin kur.",
-        "p": "Çit ve korkuluk yerleştirmek için tarladaki karelere dokun. Kesik çizgi yerde ilerleyen düşmanların yolunu gösterir."
-      },
-      {
-        "h": "Her dalgaya hazırlan.",
-        "p": "Yol uzadıkça savunma düzeneklerinin düşmanlara vurmak için daha çok zamanı olur. Dalga aralarında savunmayı güçlendirebilir veya savaşı iki kat hızlı oynayabilirsin."
-      },
-      {
-        "h": "Havuçları koru.",
-        "p": "Dalgaları atlat. Kazanacağın yıldızları geriye kalan havuç sayısı belirler."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Hemen aksiyon arayanlara.",
-        "p": "Sonraki dalgayı çağırmadan önce neyi nereye kuracağına karar verirsin."
-      },
-      {
-        "h": "Tarlayı tamamen kapatmak isteyenlere.",
-        "p": "Yerdeki yol açık kalmalı, kargalar da labirentin üstünden uçabilir."
-      }
-    ],
-    "compare": {
-      "oneline": "Havuçlarını korumak için çitler ve korkuluklarla bir labirent kur.",
-      "style": "Labirent kurmalı kule savunması",
-      "length": "İlk tarlada 8 dalga",
-      "difficulty": "Yol tasarla ve savunmayı dalga aralarında güçlendir",
-      "players": "Tek oyuncu",
-      "platform": "iOS · Android",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Daha sonra açıklanacak",
-      "languages": "Daha sonra açıklanacak",
-      "status": "Resmî site hazırlanıyor"
-    }
-  },
-  "acornvoy": {
-    "status": "Resmî site hazırlanıyor",
-    "platform": "iOS · Android",
-    "pricing": "—",
-    "tagline": "Sincapları baykuş kulelerinin ötesine gönder ve meşe palamutlarını gün batmadan eve taşı.",
-    "pros": [
-      {
-        "h": "Keşif ekibini yolla.",
-        "p": "Orman ekibini baykuş kulelerinin ötesine göndermek için orman meyveleri harca. Güneş batmadan palamutları ambara getir."
-      },
-      {
-        "h": "Rotayı değiştir.",
-        "p": "Yol ayrımındaki tabelaya dokunarak ekibi başka bir patikaya yönlendir."
-      },
-      {
-        "h": "Davulu çal.",
-        "p": "Davul, tehlikeli bölgeden geçerken ekibi kısa süreliğine hızlandırır."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Kule kurmak isteyenlere.",
-        "p": "Burada keşif ekibini kulelerin koruduğu yoldan geçirirsin."
-      },
-      {
-        "h": "Acele etmeden plan yapmak isteyenlere.",
-        "p": "Yol seçip ekibi gönderirken güneş batmaya devam eder."
-      }
-    ],
-    "compare": {
-      "oneline": "Sincapları baykuş kulelerinin ötesine gönder ve meşe palamutlarını gün batmadan eve taşı.",
-      "style": "Ters kule savunması",
-      "length": "İlk üç bölümün süre sınırları · 75, 85 ve 95 saniye",
-      "difficulty": "Yolu seç ve davulun zamanlamasını ayarla",
-      "players": "Tek oyuncu",
-      "platform": "iOS · Android",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Daha sonra açıklanacak",
-      "languages": "Daha sonra açıklanacak",
-      "status": "Resmî site hazırlanıyor"
-    }
-  },
-  "railthump": {
-    "status": "Resmî site hazırlanıyor",
-    "platform": "iOS · Android",
-    "pricing": "—",
-    "tagline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
-    "pros": [
-      {
-        "h": "İki düğme, üç ray.",
-        "p": "Vagonu bir ray kaydırıp kayalardan kaçmak için sola veya sağa dokun."
-      },
-      {
-        "h": "Sandıkları zincirleme kır.",
-        "p": "Bir çarpma aynı sıradaki bitişik sandıkları kırabilir. Seriyi korumak için art arda gelen sıralarda sandık kır."
-      },
-      {
-        "h": "Hedef seç veya rekor peşine düş.",
-        "p": "Süreli sandık, seri ve kaçış görevlerini dene ya da hızlanan sonsuz modda puan topla."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Sıra tabanlı bulmaca arayanlara.",
-        "p": "Sıradaki rayı seçerken vagon ilerlemeye devam eder."
-      },
-      {
-        "h": "Sabit tempo isteyenlere.",
-        "p": "Kayaya çarpmak can götürür ve sonsuz mod gittikçe hızlanır."
-      }
-    ],
-    "compare": {
-      "oneline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
-      "style": "Maden vagonu aksiyonu",
-      "length": "45, 60 veya 75 saniyelik görevler ve sonsuz mod",
-      "difficulty": "Sandık serileri, kıl payı kaçış ve artan hız",
-      "players": "Tek oyuncu",
-      "platform": "iOS · Android",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Daha sonra açıklanacak",
-      "languages": "Daha sonra açıklanacak",
-      "status": "Resmî site hazırlanıyor"
-    }
-  },
-  "pongdang": {
-    "status": "Resmî site hazırlanıyor",
-    "platform": "iOS · Android",
-    "pricing": "—",
-    "tagline": "Nilüfer yaprakları ve lotus çiçekleri arasında çapraz sıçra. Art arda çiçeklere kon ve dalganın önünde kal.",
-    "pros": [
-      {
-        "h": "İki düğmeyle sıçra.",
-        "p": "Sol veya sağ düğmeye dokunup çaprazdaki nilüfer yaprağına veya lotus çiçeğine sıçra."
-      },
-      {
-        "h": "Sıradaki lotusu açtır.",
-        "p": "Bir çiçeğe konunca sonraki sıradaki yakın tomurcuklar açılır. Havadayken bir sonraki geçerli sıçramayı hazırlayabilirsin."
-      },
-      {
-        "h": "Hedefini seç.",
-        "p": "Süreli görevlerde mesafe katet, art arda çiçeklere kon veya taç yaprak topla. Sonsuz mod ne kadar ilerlediğini kaydeder."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Her sıçramadan sonra düşünmek isteyenlere.",
-        "p": "Kurbağayı izleyen dalga oyun ilerledikçe hızlanır."
-      },
-      {
-        "h": "Her kareye güvenle konmak isteyenlere.",
-        "p": "Suya, tahtanın dışına veya kapalı tomurcuğa sıçramak oyunu bitirir."
-      }
-    ],
-    "compare": {
-      "oneline": "Göleti çapraz sıçrayarak geç",
-      "style": "Gölette sıçrama oyunu",
-      "length": "35, 45 veya 60 saniyelik görevler ve sonsuz mod",
-      "difficulty": "Dalga hızlanırken çiçekleri birbirine bağla",
-      "players": "Tek oyuncu",
-      "platform": "iOS · Android",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Daha sonra açıklanacak",
-      "languages": "Daha sonra açıklanacak",
-      "status": "Resmî site hazırlanıyor"
-    }
-  },
-  "gullseye": {
-    "status": "Resmî site hazırlanıyor",
-    "platform": "iOS",
-    "pricing": "Çıkış planı duyurulacak",
-    "tagline": "Deniz kıyısında geçen piksel sanatlı bir okçuluk oyunu. Tek parmakla ger, nişan al ve bırak, rüzgârı martılardan, bayraklardan ve dalgalardan oku ve bir rakibi üç okla yen.",
-    "pros": [
-      {
-        "h": "Tek parmak, tek atış.",
-        "p": "Yayı germek için basılı tut, nişan almak için sürükle ve atmak için bırak. Üç okluk bir raund bir iki dakika sürer."
-      },
-      {
-        "h": "Deniz kıyısı rüzgârını oku.",
-        "p": "Sürüklenen martılar, dalgalanan bayraklar ve dalgalardaki köpük sıraları rüzgârın ipuçlarıdır. Oku, nişan da peşinden gelir."
-      },
-      {
-        "h": "Üç okluk bir rakip.",
-        "p": "Her raund bir rakibe karşı üç oktur; çabuk biter ve hemen yeniden oynayabilirsin."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Herkese açık indirme mi arıyorsun?",
-        "p": "iOS sürümü dahili TestFlight'ta ve site henüz açılmadı."
-      },
-      {
-        "h": "Çok oyunculu mu arıyorsun?",
-        "p": "Okçuluk raundları rakiplere karşı tek başına oynanır."
-      }
-    ],
-    "compare": {
-      "oneline": "Deniz kıyısında rüzgârı okumak",
-      "style": "Tek parmaklı piksel okçuluk",
-      "length": "Bir raund üç ok, bir ile üç dakika (hedef)",
-      "difficulty": "Rüzgâr son raundlarda güçlenir",
-      "players": "Tek oyuncu",
-      "platform": "iOS",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Çıkış planı duyurulacak",
-      "languages": "12",
-      "status": "Resmî site hazırlanıyor"
-    }
-  },
-  "rallydot": {
-    "status": "Yakında",
-    "platform": "iOS · Android",
-    "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
-    "tagline": "Topu karşıla, boş alana smaç yap ve dışarı giden topların dokunulmadan düşmesine izin ver.",
-    "pros": [
-      {
-        "h": "Tek parmakla ralli.",
-        "p": "Topu karşılamak için konumlanmak üzere sürükle, sonra smaç için dokun."
-      },
-      {
-        "h": "Kısa raundlar, kırılacak bir rekor.",
-        "p": "PERFECT için topun tam altına geç, sonra ACE için smacını savunucudan uzağa nişanla."
-      },
-      {
-        "h": "Kortun iki görünümü.",
-        "p": "Yatayda yandan oyna, dikeyde Pro Kort'u yukarıdan gör."
-      }
-    ],
-    "cons": [
-      {
-        "h": "Uzun maçlar istiyorsan",
-        "p": "Bir raund bir ile üç dakika sürer ve rekorunu kırmaya odaklanır."
-      },
-      {
-        "h": "Çevrimiçi maç ya da hikâye istiyorsan",
-        "p": "Bu, çevrimiçi maç, hikâye modu veya takım kurma olmadan tek başına puan yarışıdır."
-      }
-    ],
-    "journal_label": "Geliştirme günlüğü",
-    "compare": {
-      "oneline": "Tek parmakla piksel voleybol",
-      "style": "Tek parmaklı piksel voleybol, kovalanacak bir rekorla",
-      "length": "Raund başına bir ile üç dakika",
-      "difficulty": "Ralliler uzayıp puanlar yükseldikçe top ve nişan hızı artar",
-      "players": "Tek başına puan yarışı",
-      "platform": "iOS · Android",
-      "offline": "Daha sonra açıklanacak",
-      "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
-      "languages": "12",
-      "status": "Yakında"
-    }
+ "iltonggi": {
+  "status": "Yakında",
+  "platform": "Önce iPhone",
+  "pricing": "Reklam yok, takip yok",
+  "tagline": "Kore'nin Üç Krallık dönemini konu alan, kısa, hızlı, klasik bir toprak fethi strateji oyunu.",
+  "pros": [
+   {
+    "h": "Molaya sığan bir tur.",
+    "p": "Bir tur 5 ila 10 dakika sürer, uygulamayı kapatınca oyununuz otomatik kaydedilir ve hiçbir şey sizi her gün giriş yapmaya zorlamaz."
+   },
+   {
+    "h": "Yalnızca görebildiğiniz kadarını bildiğiniz bir harita.",
+    "p": "Henüz gitmediğiniz topraklar, bir casus gönderene kadar sisin içinde kalır. Savaşa doğrudan komutayla katılabilir ya da otomatiğe bırakabilirsiniz."
+   },
+   {
+    "h": "Sakin, açık bir uygulama.",
+    "p": "Kişisel bilgi toplamaz, reklam ya da takip içermez ve temel özellikleri çevrimdışı çalışır. Oyunun sitesi 11 dilde mevcuttur."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Hızlı, gerçek zamanlı oyun istiyorsanız.",
+    "p": "Iltonggi sıra tabanlıdır, bu yüzden ağırlık refleks hızında değil, nereye saldıracağınızı seçmektedir."
+   },
+   {
+    "h": "Şu an Android'de oynamak istiyorsanız.",
+    "p": "Önce iPhone sürümü çıkar, diğer platformlar daha sonra duyurulacaktır. Üç Krallık bir tarih dersi değil, bir dekordur: oyunun koşulları, gerçek tarihi olaylardan farklı olabileceğini belirtir."
+   }
+  ],
+  "journal_label": "Blog",
+  "compare": {
+   "oneline": "Üç Krallık'ta toprak kapma",
+   "style": "Sıra tabanlı strateji",
+   "length": "5 ila 10 dakika",
+   "difficulty": "Krallığı ve zorluğu seçersiniz",
+   "players": "Tek başına, yapay zekaya karşı",
+   "platform": "Önce iPhone",
+   "offline": "Temel özellikler çevrimdışı çalışır (yalnızca hava durumu isteğe bağlı olarak çevrimiçidir)",
+   "pricing": "Reklam yok, takip yok",
+   "languages": "11 dil",
+   "status": "Yakında. TestFlight sürümleri mevcut"
   }
+ },
+ "inkisle": {
+  "status": "Geliştiriliyor",
+  "platform": "Önce iOS, Android paralel",
+  "pricing": "Yayın öncesi · fiyat belirlenmedi",
+  "tagline": "Telefon için sakin bir ada fethi strateji oyunu: adalar arasında filo gönderin ve denizi kendi renginize boyayın.",
+  "pros": [
+   {
+    "h": "Birkaç dakika, tek el.",
+    "p": "Bir tur 3 ila 5 dakika sürer ve dikey modda yalnızca başparmağınızla sürüklersiniz. Hesap gerekmez, internet gerekmez."
+   },
+   {
+    "h": "Kurallar tek sayfaya sığar.",
+    "p": "Adalar asker üretir ve ulaşan daha büyük kuvvet adayı ele geçirir. Bu yüzden kazanılmış bir tur uzayıp gitmez, açıkça öne geçtiğiniz anda biter."
+   },
+   {
+    "h": "Renkleri ayırt etmekte zorlansanız bile okunaklıdır.",
+    "p": "Her tarafın kendi rengi ve bayrak şekli vardır. Bir turu geçince sonraki açılır ve her deniz bir kural ekler."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Hikâye ve karakter istiyorsanız.",
+    "p": "Inkisle bilerek hikâyesizdir. Keyif, adaları ele geçirmekte ve sonraki denizi açmak istemektedir."
+   },
+   {
+    "h": "Yavaş sıra tabanlı oyun ya da şimdi çevrimiçi rekabet istiyorsanız.",
+    "p": "Bir tur gerçek zamanlı akar; çevrimiçi oyun ise oyuncu geri bildirimlerine göre sonra kararlaştırılacaktır."
+   }
+  ],
+  "journal_label": "Günlük",
+  "compare": {
+   "oneline": "Adaları ele geçir, mürekkeple boya",
+   "style": "Gerçek zamanlı strateji",
+   "length": "3 ila 5 dakika",
+   "difficulty": "Her yeni deniz bir kural ekler",
+   "players": "Tek başına ve çevrimdışı. Çevrimiçi oyun sonra kararlaştırılacak",
+   "platform": "Önce iOS, Android paralel",
+   "offline": "Çevrimdışı, hesap gerekmez",
+   "pricing": "Yayın öncesi · fiyat belirlenmedi",
+   "languages": "12 dil",
+   "status": "Geliştiriliyor. TestFlight sürümleri mevcut"
+  }
+ },
+ "sunmeld": {
+  "status": "Geliştiriliyor",
+  "platform": "iOS ve Android",
+  "pricing": "Ücretsiz deneme, tek seferlik satın alımla tümü açılır, reklam yok",
+  "tagline": "Ortak bir kazanda yapay zeka rakibe karşı taş birleştirme maçı. Bir taş bırakın, aynı taşları bir üst seviyeye birleştirin ve puan alın. Kazan taşarsa kaybedersiniz.",
+  "pros": [
+   {
+    "h": "Dört satırda kurallar.",
+    "p": "Sırayla taş bırakılır, aynı seviyedeki taşlar birleşir, birleştiren puanı alır ve kazan taşarsa son taşı koyan kaybeder."
+   },
+   {
+    "h": "Dizdiğiniz şekil, rakibin boşluğu olur.",
+    "p": "İki taraf aynı kazanı paylaşır; bu yüzden ardınızda ne bıraktığınızı hesaplamanın keyfi vardır."
+   },
+   {
+    "h": "Her rakibin kendine özgü alışkanlıkları var.",
+    "p": "Aynı kazan, ama her seferinde farklı ilerler. Ücretsiz deneme, tek seferlik satın alımla tümü açılır ve reklam yoktur."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Kendi rekorunuzu kovalamak ya da arkadaşlarla oynamak istiyorsanız.",
+    "p": "Her maç yapay zeka rakibe karşı bir düellodur; bu yüzden yüksek skor peşinde koştuğunuz bir bulmacadan ya da gerçek insanlarla oynamaktan farklı hissettirir."
+   },
+   {
+    "h": "Bambaşka bir oyun türü bekliyorsanız.",
+    "p": "Bırak ve birleştir tanıdık bir oyun biçimidir. Farklı olan, ortak kazan ve karşısında oynadığınız yapay zekadır."
+   }
+  ],
+  "journal_label": "Günlük",
+  "compare": {
+   "oneline": "Kozmik taş birleştirme düellosu",
+   "style": "Sırayla oynanan düello",
+   "length": "—",
+   "difficulty": "Her rakibin kendine özgü alışkanlıkları var",
+   "players": "Yapay zekaya karşı 1'e 1",
+   "platform": "iOS ve Android, geliştiriliyor",
+   "offline": "—",
+   "pricing": "Ücretsiz deneme, tek seferlik satın alımla tümü açılır, reklam yok",
+   "languages": "İngilizce, Korece",
+   "status": "Geliştiriliyor"
+  }
+ },
+ "claimball": {
+  "status": "Yakında",
+  "platform": "iOS ve Android",
+  "pricing": "Ücretsiz deneme. Tek seferlik satın alımla tümü açılır. Reklam yok, abonelik yok.",
+  "tagline": "Kareli defter ızgarasında yapay zeka rakibe karşı sakin bir maç. Topunuzun sektiği kare sizin toprağınız olur. Topu kaçırırsanız toprağı kaybedersiniz.",
+  "pros": [
+   {
+    "h": "Maç başına yaklaşık 90 saniye.",
+    "p": "Kısa boşluklara bile sığar ve son saniyeler karar anıdır. (Bu, yayından önceki bir öneridir ve değişebilir.)"
+   },
+   {
+    "h": "Tahta bir bakışta anlaşılır.",
+    "p": "6 x 10'luk kareli defter ızgarasında sizin ve rakibin kareleri renkle ayrılır. Raketin ortasıyla düz bir vuruş aynı anda 3 kare kapar."
+   },
+   {
+    "h": "Rakipler adım adım güçlenir.",
+    "p": "Yayında 2 turnuvada 6 yapay zeka rakip olacak (yayından önceki bir öneri, değişebilir) ve güncellemelerle daha fazlası planlanıyor. Ücretsiz deneme. Tek seferlik satın alımla tümü açılır. Reklam yok, abonelik yok."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Elleri meşgul eden oyunlar sizi yoruyorsa.",
+    "p": "Topu gerçek zamanlı karşılarsınız; bu yüzden üzerinde rahatça düşünebileceğiniz bir oyundan farklıdır."
+   },
+   {
+    "h": "Gerçek insanlarla çevrimiçi oynamak istiyorsanız.",
+    "p": "Her maç, sizin bir yapay zeka rakibe karşı oynadığınız bir maçtır."
+   }
+  ],
+  "journal_label": "Günlük",
+  "compare": {
+   "oneline": "Defter sayfasında toprak kapma",
+   "style": "Gerçek zamanlı top düellosu",
+   "length": "Yaklaşık 90 saniye (yayından önceki öneri, değişebilir)",
+   "difficulty": "Yayında 2 turnuvada 6 yapay zeka rakip (yayından önceki öneri, değişebilir), güncellemelerle daha fazlası",
+   "players": "Yapay zekaya karşı 1'e 1",
+   "platform": "iOS ve Android, yakında",
+   "offline": "—",
+   "pricing": "Ücretsiz deneme. Tek seferlik satın alımla tümü açılır. Reklam yok, abonelik yok.",
+   "languages": "İngilizce, Korece",
+   "status": "Yakında, çıkış tarihi belirlenmedi"
+  }
+ },
+ "patchland": {
+  "status": "Yakında",
+  "platform": "iOS ve Android",
+  "pricing": "Reklam yok, aylık abonelik yok",
+  "tagline": "Renkli kâğıt parçalarıyla, çevrimdışı oynanan hızlı ve hafif bir toprak kapma oyunu. Altı kendine özgü yapay zeka lordundan toprağı bölge bölge, üç yolla alın: Çiz, Yerleştir ve Yay.",
+  "pros": [
+   {
+    "h": "Toprak kapmanın üç yolu.",
+    "p": "Bir çizgi çizin ve çevrelediğiniz toprağı almak için geri dönün. Altıgen tahtaya taş yerleştirin. Ya da bir renk seçin ve yayılmasına izin verin. Her mod farklı oynanır."
+   },
+   {
+    "h": "Sizinle birlikte büyüyen bir harita.",
+    "p": "Kâğıt harita 24 bölgeden oluşur ve her bölgenin bir lordu vardır. Patron lordlar bir taraf iki tur kazanana dek düello yapar ve siz yokken toprağınız yavaş yavaş parça parça toplanır."
+   },
+   {
+    "h": "Her gün geri dönmek için bir sebep.",
+    "p": "Bugünün Toprağı herkes için aynı tahtadır ve korunacak bir gün serisi içerir. Lord Albümü'nde 24 lord kartının tamamını ücretsiz toplayabilirsiniz."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Gerçek insanlarla çevrimiçi oynamak istiyorsanız.",
+    "p": "Maçlar yapay zeka lordlara karşıdır ve oyun internet olmadan da oynanır."
+   },
+   {
+    "h": "Uzun bir hikâye istiyorsanız.",
+    "p": "Her tur kısa ve hafiftir, hızlı oyun anları içindir."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Renkli kâğıt parçalarıyla toprak kapma",
+   "style": "Üç mod: Çiz, Yerleştir, Yay",
+   "length": "—",
+   "difficulty": "Antrenman modunda Kolay, Normal, Zor; haritada patron lordlar",
+   "players": "Yapay zekaya karşı 1'e 1",
+   "platform": "iOS ve Android, geliştiriliyor",
+   "offline": "İnternet olmadan oynanır",
+   "pricing": "Reklam yok, aylık abonelik yok",
+   "languages": "İngilizce, Korece",
+   "status": "Yakında. TestFlight sürümleri üzerinde çalışılıyor"
+  }
+ },
+ "tottertop": {
+  "status": "Yakında",
+  "platform": "iOS ve Android",
+  "pricing": "Ücretsiz. Reklam ve uygulama içi satın alma yok.",
+  "tagline": "Tek dokunuşluk bir fizik oyunu. Sallanan vinç blokları bırakır ve siz her blokla daha da sallanan bir kule inşa edersiniz.",
+  "pros": [
+   {
+    "h": "Tek dokunuş, oyunun tamamı.",
+    "p": "Vinç kendiliğinden sallanır; bloğu bırakmak için siz dokunursunuz."
+   },
+   {
+    "h": "Bir tur yaklaşık bir dakika.",
+    "p": "Bir mola için yeterince kısa, tur tur."
+   },
+   {
+    "h": "Oynaması ücretsiz.",
+    "p": "Reklam ve uygulama içi satın alma yok."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Sabit ve kusursuz bir kule istiyorsanız.",
+    "p": "Hem vinç hem kule sallanır, bu yüzden her blok fiziğin karar verdiği yere düşer."
+   },
+   {
+    "h": "Başkalarına karşı oynamak istiyorsanız.",
+    "p": "Bu tek kişilik bir oyundur."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Sallanan kule inşası",
+   "style": "Fizik tabanlı istifleme, tek dokunuş",
+   "length": "Yaklaşık bir dakika",
+   "difficulty": "—",
+   "players": "Tek başına",
+   "platform": "iOS ve Android, yakında",
+   "offline": "—",
+   "pricing": "Ücretsiz · reklam yok · uygulama içi satın alma yok",
+   "languages": "11 dil",
+   "status": "Yayında — App Store’da"
+  }
+ },
+ "mossgarden": {
+  "status": "Yakında",
+  "platform": "iOS ve Android",
+  "pricing": "Uygulama içi satın alma · fiyat belirlenmedi",
+  "tagline": "Telefonda bir boşta bahçe. Sekiz bitki türü dikin, büyütün ve bıraktıkları çiy damlalarını toplayın.",
+  "pros": [
+   {
+    "h": "Bakılacak sekiz bitki türü.",
+    "p": "Sekiz bitki türünü dikin ve büyütün, her birinin bıraktığı çiy damlalarını toplayın."
+   },
+   {
+    "h": "Günle ve mevsimle değişen bir bahçe.",
+    "p": "Arka plan günün saatine ve yılın mevsimine göre değişir."
+   },
+   {
+    "h": "Sizi geri getiren bir bahçe.",
+    "p": "Bir bitki defteri her türle birlikte dolar ve prestij sıfırlaması bahçeyi baştan başlatır."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Sürekli elle oynamak istiyorsanız.",
+    "p": "Bu bir boşta bahçedir: bitkiler kendiliğinden büyür ve siz çiy damlalarını toplamak için geri dönersiniz."
+   },
+   {
+    "h": "Geniş bir bitki listesi istiyorsanız.",
+    "p": "Bahçede sekiz bitki türü vardır."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Çiy toplayan bir bahçe",
+   "style": "Boşta bahçe",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek başına",
+   "platform": "iOS ve Android, yakında",
+   "offline": "—",
+   "pricing": "Uygulama içi satın alma · fiyat belirlenmedi",
+   "languages": "11 dil",
+   "status": "Yakında, çıkış tarihi belirlenmedi"
+  }
+ },
+ "duskblocks": {
+  "status": "Yakında",
+  "platform": "iOS · Android",
+  "pricing": "Uygulama içi satın alımla her şey açılır. Tema paketi ve destek ayrı satılır.",
+  "tagline": "8x8'lik bir tahtaya 3 parça bırakın ve satırları temizleyin. Alacakaranlıkta, tek elle oynanan sakin bir blok bulmacası.",
+  "pros": [
+   {
+    "h": "Üç parça, tek tahta.",
+    "p": "8x8'lik bir tahtaya üç parça bırakır, tamamladıkları satırları temizlersiniz. Oyunun tamamı bu, ve ilk turdan itibaren kolayca anlaşılır."
+   },
+   {
+    "h": "Tek el için yapıldı.",
+    "p": "Oyun alacakaranlıkta geçer ve tek elle oynanmak için yapıldı: sakin bir tempo ve bir molaya sığan bir tur."
+   },
+   {
+    "h": "Hesap yok.",
+    "p": "Hesap açmanız gerekmez ve kart, yayın durumunun tam olarak ne olduğunu söyler: iOS sürümü TestFlight'ta, mağaza sayfaları ardından gelecek."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Şu an Android'de oynamak istiyorsanız.",
+    "p": "iOS TestFlight sürümü önce gelir ve Android sürümü hâlâ tamamlanıyor."
+   },
+   {
+    "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
+    "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "8x8'lik tahtada satır temizlemek",
+   "style": "Blok bulmacası, üç parça",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek başına",
+   "platform": "iOS · Android",
+   "offline": "—",
+   "pricing": "Uygulama içi satın alımla her şey açılır. Tema paketi ve destek ayrı satılır.",
+   "languages": "—",
+   "status": "Yakında"
+  }
+ },
+ "bottledmarbles": {
+  "status": "Yakında",
+  "platform": "iOS · Android",
+  "pricing": "15 bölümle ücretsiz deneyin. Tek satın alımla hepsi açılır. Destek ayrı satılır.",
+  "tagline": "Renkli misketleri cam şişelere ayırın. Sakin ve net bir ayırma bulmacası.",
+  "pros": [
+   {
+    "h": "Oyunun tamamı ayırmak.",
+    "p": "Hedef açıkça görünür: renkli misketleri doğru cam şişelere ayırmak. Oyun da bunu böyle sade tutar."
+   },
+   {
+    "h": "Sakin ve net.",
+    "p": "Sakin ve net kalan bir ayırma bulmacası; her seferinde birkaç dakika oynamak için yapıldı."
+   },
+   {
+    "h": "Hesap yok.",
+    "p": "Hesap açmanız gerekmez ve kart, yayın durumunun tam olarak ne olduğunu söyler: iOS sürümü TestFlight'ta, oyunun sitesi yayında."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Şu an Android'de oynamak istiyorsanız.",
+    "p": "iOS TestFlight sürümü önce gelir ve Android sürümü hâlâ tamamlanıyor."
+   },
+   {
+    "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
+    "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Misketleri cam şişelere ayırmak",
+   "style": "Ayırma bulmacası",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek başına",
+   "platform": "iOS · Android",
+   "offline": "—",
+   "pricing": "15 bölümle ücretsiz deneyin. Tek satın alımla hepsi açılır. Destek ayrı satılır.",
+   "languages": "—",
+   "status": "Yakında"
+  }
+ },
+ "blushlab": {
+  "status": "Yakında",
+  "platform": "iOS ve Android, geliştirme aşamasında",
+  "pricing": "Ücretsiz başlanır. Uygulama içi satın almalar var, reklam yok.",
+  "tagline": "İki modlu bir makyaj oyunu: Makyaj stüdyosunda bir yüzde, Yüzüm modunda ise kendi fotoğrafınızda bir görünüm deneyin.",
+  "pros": [
+   {
+    "h": "Adım adım uygulayın, sonra karşılaştırın.",
+    "p": "Far, eyeliner, kirpik, allık, ruj, kaş ve lensleri bir yüze adım adım uygulayın ve sonucu karşılaştırın."
+   },
+   {
+    "h": "Fotoğrafınız cihazınızda işlenir.",
+    "p": "Yüzüm, kendi yüzünüzün bir fotoğrafını kullanır. Fotoğraf cihazınızda işlenir ve bir sunucuya gönderilmez."
+   },
+   {
+    "h": "İki mod, tek oyun.",
+    "p": "Makyaj stüdyosu ve Yüzüm tek bir oyunda; aralarında istediğiniz gibi geçiş yaparsınız. Ücretsiz başlanır, reklam yoktur."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Hemen oynamak istiyorsanız.",
+    "p": "Oyun hâlâ iOS ve Android için geliştirme aşamasında; henüz mağaza sayfası ya da çıkış tarihi yok."
+   },
+   {
+    "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
+    "p": "Hâlâ geliştirme aşamasında, bu yüzden özellikler yayından önce değişebilir."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Bir yüzde ya da kendi fotoğrafınızda makyaj denemek",
+   "style": "Makyaj, iki mod",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek başına",
+   "platform": "iOS ve Android geliştirme aşamasında",
+   "offline": "—",
+   "pricing": "Ücretsiz başlanır. Uygulama içi satın almalar var, reklam yok.",
+   "languages": "—",
+   "status": "Yakında. Geliştirme aşamasında"
+  }
+ },
+ "todaydate": {
+  "status": "Çok yakında",
+  "platform": "iOS için TestFlight testi sürüyor",
+  "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
+  "tagline": "Üç yanıttan birini seç ve sahnenin nasıl devam ettiğini gör.",
+  "pros": [
+   {
+    "h": "Bir buluşmada üç yanıt",
+    "p": "How’s Today’de her buluşma sahnesi bir durum ve üç yanıt seçeneği sunar. Birini seçip sonrasında ne olduğunu oku. Yanıtın sahnenin gidişini değiştirebilir."
+   },
+   {
+    "h": "Önce durumu oku",
+    "p": "Seçim yapmadan önce neler olduğunu oku. Bir sonraki oyunda aynı sahneye denk gelirsen başka bir yanıt seçip nelerin değiştiğine bak."
+   },
+   {
+    "h": "İsteğe bağlı ek içerik",
+    "p": "Daha fazla sahne ya da süsleme istersen uygulama içinden satın aldığın puanlarla bunları açabilirsin. Temel oyunu satın alma yapmadan da oynayabilirsin."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Aksiyon mu arıyorsun?",
+    "p": "Oyun, hikâye okumaya ve seçim yapmaya odaklanıyor."
+   },
+   {
+    "h": "Bugün indirmek mi istiyorsun?",
+    "p": "iOS sürümü TestFlight’ta test ediliyor."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Bir buluşmada üç yanıt",
+   "style": "Hikâye ve seçimler",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek oyunculu",
+   "platform": "iOS için TestFlight testi sürüyor",
+   "offline": "—",
+   "pricing": "Temel oyun ücretsiz. Puanlarla ek sahne paketleri ve süslemeler açılabilir.",
+   "languages": "12",
+   "status": "iOS için TestFlight testi sürüyor"
+  }
+ },
+ "tentrunk": {
+  "status": "Çok yakında",
+  "platform": "iOS · Android",
+  "pricing": "Ücretsiz başla. Reklam yok. İsteğe bağlı uygulama içi satın almalar var.",
+  "tagline": "Eşyalarını döndürüp bagajdaki karelere sığdır, sonra yanına aldıklarınla kamp kur. Açık havada bir gece geçir ve sonraki yolculuk için ekipman biriktir.",
+  "pros": [
+   {
+    "h": "Her eşyaya uygun bir yer",
+    "p": "Çadırı, sandalyeleri ve diğer eşyaları döndürerek bagajı doldur. Listedekilere de yer ayır."
+   },
+   {
+    "h": "Kendi kampını kur",
+    "p": "Ekipmanını yerleştir ve çadırı kurduğun andan ertesi sabaha kadar 45 etkinlik keşfet. Yağmura, rüzgâra ya da kara hazırlıklı ol."
+   },
+   {
+    "h": "Sonraki geziye yeni ekipman",
+    "p": "Kampta para kazan, yeni ekipmanların ve araçların kilidini aç."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Oyunu indirmek mi istiyorsunuz?",
+    "p": "Mağaza bağlantıları oyun çıktığında eklenecek."
+   },
+   {
+    "h": "Doğrudan kamp alanında başlamak mı istiyorsunuz?",
+    "p": "Her gezi bagajı hazırlamakla başlar."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Bagajı doldur. Geceyi kampta geçir.",
+   "style": "Kamp eşyası yerleştirme bulmacası",
+   "length": "—",
+   "difficulty": "—",
+   "players": "Tek başına",
+   "platform": "iOS · Android",
+   "offline": "—",
+   "pricing": "Ücretsiz başla. Reklam yok. İsteğe bağlı uygulama içi satın almalar var.",
+   "languages": "—",
+   "status": "Çok yakında"
+  }
+ },
+ "mongsil": {
+  "status": "Yakında",
+  "platform": "iOS · Android",
+  "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
+  "tagline": "Mongsil’i besleyin, onunla oynayın ve onu yatırın. Bu küçük evcil hayvan ilgiye ihtiyacı olduğunda uykuya dalar.",
+  "pros": [
+   {
+    "h": "Kendi hızınızda ilgilenin.",
+    "p": "Siz yokken Mongsil’in ilgiye ihtiyacı olursa uykuya dalar."
+   },
+   {
+    "h": "Mongsil’i tanıyın.",
+    "p": "Bakım biçiminiz onun kişiliğini şekillendirir ve birlikte geçirdiğiniz zaman kayda geçer."
+   },
+   {
+    "h": "Hesap açmadan oynayın.",
+    "p": "Temel bakım çevrimdışı çalışır. İlerlemeniz cihazınıza kaydedilir."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Mağaza sürümünü bekliyorsanız.",
+    "p": "iOS sürümü TestFlight’ta beta aşamasında. Mağaza sürümleri hazırlanıyor."
+   },
+   {
+    "h": "Arkadaşlarınızla oynamak istiyorsanız.",
+    "p": "Mongsil tek kişilik bir evcil hayvan bakım oyunudur."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Küçük bir evcil hayvana bakmak",
+   "style": "Evcil hayvan bakım simülasyonu",
+   "length": "Arada birkaç dakika",
+   "difficulty": "Mongsil’in ne zaman acıktığını veya yorulduğunu takip et",
+   "players": "Tek kişi",
+   "platform": "iOS · Android",
+   "offline": "Temel bakım çevrimdışı çalışır",
+   "pricing": "Çıkış planı · Uygulama içi satın alımlar var. Reklam yok.",
+   "languages": "12",
+   "status": "Yakında"
+  }
+ },
+ "petalrampart": {
+  "status": "Yakında",
+  "platform": "iOS · Android",
+  "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
+  "tagline": "Tarla farelerinden fillere, hayvanlar toprak yoldan bahçene doğru ilerliyor. Yol kenarına kuleler yerleştir, eş kuleleri birleştir ve bütün çiçekleri koru.",
+  "pros": [
+   {
+    "h": "Yol kenarını savun",
+    "p": "Kuleleri hayvanların yürüdüğü yolun yanındaki karelere koy. Her kareye uygun kuleyi seçmek stratejinin parçası."
+   },
+   {
+    "h": "Birleştirerek yükselt",
+    "p": "Aynı tür ve seviyedeki iki kuleyi birleştirip bir üst seviyeye çık. En yüksek seviye 7."
+   },
+   {
+    "h": "Savunulacak bahçeler",
+    "p": "Üç temel bahçe ücretsiz. Birini savunduğunda sıradaki açılır."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Herkese açık indirme mi arıyorsun?",
+    "p": "iOS sürümü TestFlight üzerinden dahili testte."
+   },
+   {
+    "h": "Çok oyunculu oyun mu arıyorsun?",
+    "p": "Bahçe savunması tek kişilik bir oyun."
+   }
+  ],
+  "compare": {
+   "oneline": "Bahçede kule savunması",
+   "style": "Üç kule",
+   "length": "Tur başına bir bahçe",
+   "difficulty": "Hayvan sürülerine göre kule yerleştir ve birleştir",
+   "players": "Tek oyuncu",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Çıkış planı · Temel bahçeler ücretsiz, mevsimlik bahçe paketi isteğe bağlı",
+   "languages": "2",
+   "status": "Yakında"
+  }
+ },
+ "stampost": {
+  "status": "Çok yakında",
+  "platform": "iOS (dahili TestFlight) · Android",
+  "pricing": "Fiyat daha sonra açıklanacak",
+  "tagline": "Damgaları eşleştir, mektupları gönder.",
+  "pros": [
+   {
+    "h": "Damgaya göre ayır",
+    "p": "En öndeki zarfla eşleşen damgaya dokun."
+   },
+   {
+    "h": "Her tur 45 saniye",
+    "p": "Arka arkaya gelen aynı damgalı zarfları birlikte göndererek daha çok puan kazan."
+   },
+   {
+    "h": "Çevrimdışı oynayabilir miyim?",
+    "p": "Mobil oyun çevrimdışı çalışır ve reklam içermez."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Hızlı kararlar",
+    "p": "Sıra altı mektubu aşarsa postane kapanır."
+   },
+   {
+    "h": "Yanlış dokunuşlar",
+    "p": "Yanlış dokunuş 2 puan kaybettirir. Puanın asla 0’ın altına düşmez."
+   }
+  ],
+  "compare": {
+   "oneline": "Damgaları eşleştir, mektupları gönder.",
+   "style": "Posta ayırma",
+   "length": "Her tur 45 saniye",
+   "difficulty": "Kuyruk dolmadan aynı damgalı mektupları topluca gönder",
+   "players": "Tek oyuncu",
+   "platform": "iOS (dahili TestFlight) · Android",
+   "offline": "Evet, uygulamada",
+   "pricing": "Fiyat daha sonra açıklanacak",
+   "languages": "12 dil",
+   "status": "Çok yakında"
+  }
+ },
+ "shoopa": {
+  "status": "Yakında",
+  "platform": "iOS TestFlight ve Android testi",
+  "pricing": "Çıkış planı · Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
+  "tagline": "Okun gösterdiği yol açıldığında bloğa dokun. Doğru sırayı bul ve tahtayı blok blok boşalt.",
+  "pros": [
+   {
+    "h": "Açık bir yol bul",
+    "p": "Ok yönünde tahtanın kenarına kadar hiçbir blok yoksa o blok çıkabilir."
+   },
+   {
+    "h": "Komboyu 0,9 saniyede sürdür",
+    "p": "Komboyu sürdürmek için bir sonraki bloğu 0,9 saniye içinde çıkar. Yolu kapalı bir bloğa dokunmak komboyu bozar."
+   },
+   {
+    "h": "Üç kalp, iki ipucu",
+    "p": "Yolu kapalı bir oka dokununca bir kalp kaybedersin. Aynı tahtayı ücretsiz yeniden deneyebilirsin."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Tarayıcıda oynamak isteyenler için.",
+    "p": "Web sürümü hazırlanıyor. Şimdilik iOS ve Android test sürümlerinde oynanabiliyor."
+   },
+   {
+    "h": "Tamamlanmış bir özellik listesi istiyorsanız.",
+    "p": "Hâlâ test aşamasında, bu yüzden özellikler yayından önce değişebilir."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Ok bloklarını çıkarma bulmacası",
+   "style": "Ok dokunma bulmacası",
+   "length": "Her seferinde bir tahta",
+   "difficulty": "Yolu kapalı bloğa dokunmak bir can götürür",
+   "players": "Tek oyunculu",
+   "platform": "iOS TestFlight ve Android testi",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Çıkış planı · Ücretsiz oynanır, reklam yok. Blokların görünümünü değiştiren isteğe bağlı bir uygulama içi satın alma var.",
+   "languages": "12",
+   "status": "Yakında. TestFlight ve Android testi"
+  }
+ },
+ "strawmaze": {
+  "status": "Resmî site hazırlanıyor",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Havuçlarını korumak için çitler ve korkuluklarla bir labirent kur.",
+  "pros": [
+   {
+    "h": "Yolu kendin kur.",
+    "p": "Çit ve korkuluk yerleştirmek için tarladaki karelere dokun. Kesik çizgi yerde ilerleyen düşmanların yolunu gösterir."
+   },
+   {
+    "h": "Her dalgaya hazırlan.",
+    "p": "Yol uzadıkça savunma düzeneklerinin düşmanlara vurmak için daha çok zamanı olur. Dalga aralarında savunmayı güçlendirebilir veya savaşı iki kat hızlı oynayabilirsin."
+   },
+   {
+    "h": "Havuçları koru.",
+    "p": "Dalgaları atlat. Kazanacağın yıldızları geriye kalan havuç sayısı belirler."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Hemen aksiyon arayanlara.",
+    "p": "Sonraki dalgayı çağırmadan önce neyi nereye kuracağına karar verirsin."
+   },
+   {
+    "h": "Tarlayı tamamen kapatmak isteyenlere.",
+    "p": "Yerdeki yol açık kalmalı, kargalar da labirentin üstünden uçabilir."
+   }
+  ],
+  "compare": {
+   "oneline": "Havuçlarını korumak için çitler ve korkuluklarla bir labirent kur.",
+   "style": "Labirent kurmalı kule savunması",
+   "length": "İlk tarlada 8 dalga",
+   "difficulty": "Yol tasarla ve savunmayı dalga aralarında güçlendir",
+   "players": "Tek oyuncu",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Daha sonra açıklanacak",
+   "languages": "Daha sonra açıklanacak",
+   "status": "Resmî site hazırlanıyor"
+  }
+ },
+ "acornvoy": {
+  "status": "Resmî site hazırlanıyor",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Sincapları baykuş kulelerinin ötesine gönder ve meşe palamutlarını gün batmadan eve taşı.",
+  "pros": [
+   {
+    "h": "Keşif ekibini yolla.",
+    "p": "Orman ekibini baykuş kulelerinin ötesine göndermek için orman meyveleri harca. Güneş batmadan palamutları ambara getir."
+   },
+   {
+    "h": "Rotayı değiştir.",
+    "p": "Yol ayrımındaki tabelaya dokunarak ekibi başka bir patikaya yönlendir."
+   },
+   {
+    "h": "Davulu çal.",
+    "p": "Davul, tehlikeli bölgeden geçerken ekibi kısa süreliğine hızlandırır."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Kule kurmak isteyenlere.",
+    "p": "Burada keşif ekibini kulelerin koruduğu yoldan geçirirsin."
+   },
+   {
+    "h": "Acele etmeden plan yapmak isteyenlere.",
+    "p": "Yol seçip ekibi gönderirken güneş batmaya devam eder."
+   }
+  ],
+  "compare": {
+   "oneline": "Sincapları baykuş kulelerinin ötesine gönder ve meşe palamutlarını gün batmadan eve taşı.",
+   "style": "Ters kule savunması",
+   "length": "İlk üç bölümün süre sınırları · 75, 85 ve 95 saniye",
+   "difficulty": "Yolu seç ve davulun zamanlamasını ayarla",
+   "players": "Tek oyuncu",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Daha sonra açıklanacak",
+   "languages": "Daha sonra açıklanacak",
+   "status": "Resmî site hazırlanıyor"
+  }
+ },
+ "railthump": {
+  "status": "Resmî site hazırlanıyor",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
+  "pros": [
+   {
+    "h": "İki düğme, üç ray.",
+    "p": "Vagonu bir ray kaydırıp kayalardan kaçmak için sola veya sağa dokun."
+   },
+   {
+    "h": "Sandıkları zincirleme kır.",
+    "p": "Bir çarpma aynı sıradaki bitişik sandıkları kırabilir. Seriyi korumak için art arda gelen sıralarda sandık kır."
+   },
+   {
+    "h": "Hedef seç veya rekor peşine düş.",
+    "p": "Süreli sandık, seri ve kaçış görevlerini dene ya da hızlanan sonsuz modda puan topla."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Sıra tabanlı bulmaca arayanlara.",
+    "p": "Sıradaki rayı seçerken vagon ilerlemeye devam eder."
+   },
+   {
+    "h": "Sabit tempo isteyenlere.",
+    "p": "Kayaya çarpmak can götürür ve sonsuz mod gittikçe hızlanır."
+   }
+  ],
+  "compare": {
+   "oneline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
+   "style": "Maden vagonu aksiyonu",
+   "length": "45, 60 veya 75 saniyelik görevler ve sonsuz mod",
+   "difficulty": "Sandık serileri, kıl payı kaçış ve artan hız",
+   "players": "Tek oyuncu",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Daha sonra açıklanacak",
+   "languages": "Daha sonra açıklanacak",
+   "status": "Resmî site hazırlanıyor"
+  }
+ },
+ "pongdang": {
+  "status": "Resmî site hazırlanıyor",
+  "platform": "iOS · Android",
+  "pricing": "—",
+  "tagline": "Nilüfer yaprakları ve lotus çiçekleri arasında çapraz sıçra. Art arda çiçeklere kon ve dalganın önünde kal.",
+  "pros": [
+   {
+    "h": "İki düğmeyle sıçra.",
+    "p": "Sol veya sağ düğmeye dokunup çaprazdaki nilüfer yaprağına veya lotus çiçeğine sıçra."
+   },
+   {
+    "h": "Sıradaki lotusu açtır.",
+    "p": "Bir çiçeğe konunca sonraki sıradaki yakın tomurcuklar açılır. Havadayken bir sonraki geçerli sıçramayı hazırlayabilirsin."
+   },
+   {
+    "h": "Hedefini seç.",
+    "p": "Süreli görevlerde mesafe katet, art arda çiçeklere kon veya taç yaprak topla. Sonsuz mod ne kadar ilerlediğini kaydeder."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Her sıçramadan sonra düşünmek isteyenlere.",
+    "p": "Kurbağayı izleyen dalga oyun ilerledikçe hızlanır."
+   },
+   {
+    "h": "Her kareye güvenle konmak isteyenlere.",
+    "p": "Suya, tahtanın dışına veya kapalı tomurcuğa sıçramak oyunu bitirir."
+   }
+  ],
+  "compare": {
+   "oneline": "Göleti çapraz sıçrayarak geç",
+   "style": "Gölette sıçrama oyunu",
+   "length": "35, 45 veya 60 saniyelik görevler ve sonsuz mod",
+   "difficulty": "Dalga hızlanırken çiçekleri birbirine bağla",
+   "players": "Tek oyuncu",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Daha sonra açıklanacak",
+   "languages": "Daha sonra açıklanacak",
+   "status": "Resmî site hazırlanıyor"
+  }
+ },
+ "gullseye": {
+  "status": "Resmî site hazırlanıyor",
+  "platform": "iOS",
+  "pricing": "Çıkış planı duyurulacak",
+  "tagline": "Deniz kıyısında geçen piksel sanatlı bir okçuluk oyunu. Tek parmakla ger, nişan al ve bırak, rüzgârı martılardan, bayraklardan ve dalgalardan oku ve bir rakibi üç okla yen.",
+  "pros": [
+   {
+    "h": "Tek parmak, tek atış.",
+    "p": "Yayı germek için basılı tut, nişan almak için sürükle ve atmak için bırak. Üç okluk bir raund bir iki dakika sürer."
+   },
+   {
+    "h": "Deniz kıyısı rüzgârını oku.",
+    "p": "Sürüklenen martılar, dalgalanan bayraklar ve dalgalardaki köpük sıraları rüzgârın ipuçlarıdır. Oku, nişan da peşinden gelir."
+   },
+   {
+    "h": "Üç okluk bir rakip.",
+    "p": "Her raund bir rakibe karşı üç oktur; çabuk biter ve hemen yeniden oynayabilirsin."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Herkese açık indirme mi arıyorsun?",
+    "p": "iOS sürümü dahili TestFlight'ta ve site henüz açılmadı."
+   },
+   {
+    "h": "Çok oyunculu mu arıyorsun?",
+    "p": "Okçuluk raundları rakiplere karşı tek başına oynanır."
+   }
+  ],
+  "compare": {
+   "oneline": "Deniz kıyısında rüzgârı okumak",
+   "style": "Tek parmaklı piksel okçuluk",
+   "length": "Bir raund üç ok, bir ile üç dakika (hedef)",
+   "difficulty": "Rüzgâr son raundlarda güçlenir",
+   "players": "Tek oyuncu",
+   "platform": "iOS",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Çıkış planı duyurulacak",
+   "languages": "12",
+   "status": "Resmî site hazırlanıyor"
+  }
+ },
+ "rallydot": {
+  "status": "Yakında",
+  "platform": "iOS · Android",
+  "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
+  "tagline": "Topu karşıla, boş alana smaç yap ve dışarı giden topların dokunulmadan düşmesine izin ver.",
+  "pros": [
+   {
+    "h": "Tek parmakla ralli.",
+    "p": "Topu karşılamak için konumlanmak üzere sürükle, sonra smaç için dokun."
+   },
+   {
+    "h": "Kısa raundlar, kırılacak bir rekor.",
+    "p": "PERFECT için topun tam altına geç, sonra ACE için smacını savunucudan uzağa nişanla."
+   },
+   {
+    "h": "Kortun iki görünümü.",
+    "p": "Yatayda yandan oyna, dikeyde Pro Kort'u yukarıdan gör."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Uzun maçlar istiyorsan",
+    "p": "Bir raund bir ile üç dakika sürer ve rekorunu kırmaya odaklanır."
+   },
+   {
+    "h": "Çevrimiçi maç ya da hikâye istiyorsan",
+    "p": "Bu, çevrimiçi maç, hikâye modu veya takım kurma olmadan tek başına puan yarışıdır."
+   }
+  ],
+  "journal_label": "Geliştirme günlüğü",
+  "compare": {
+   "oneline": "Tek parmakla piksel voleybol",
+   "style": "Tek parmaklı piksel voleybol, kovalanacak bir rekorla",
+   "length": "Raund başına bir ile üç dakika",
+   "difficulty": "Ralliler uzayıp puanlar yükseldikçe top ve nişan hızı artar",
+   "players": "Tek başına puan yarışı",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
+   "languages": "12",
+   "status": "Yakında"
+  }
+ }
 }

@@ -51,6 +51,8 @@
  "g_prerelease": "Segera hadir",
  "g_live": "Segera hadir",
  "g_testflight": "Beta TestFlight",
+ "g_appstore": "Unduh di App Store",
+ "g_released": "Tersedia di App Store",
  "compare_h": "Berdampingan",
  "compare_lead": "Perbandingan ini didasarkan pada situs resmi, versi game yang sudah diperiksa, dan rencana saat ini. Detail dapat berubah sebelum rilis. Tanda pisah atau keterangan «Akan diumumkan» berarti informasinya masih menunggu konfirmasi.",
  "compare_note": "Lihat baris jumlah pemain untuk mengetahui mode tiap game.",

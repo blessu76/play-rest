@@ -57,9 +57,9 @@ except ImportError:
 
 SITE = "https://play.ipe.rest"
 KST = dt.timezone(dt.timedelta(hours=9))
-ASSET_V = "20261212b"  # keep in sync: bump when assets/play.css or play.js change
+ASSET_V = "20261224a"  # keep in sync: bump when assets/play.css or play.js change
 SITE_UPDATED = "2026-11-11"  # Last edited date for shared pages without their own source date.
-HOME_UPDATED = "2026-12-12"  # Last edited date for the home catalog, independent of the journal.
+HOME_UPDATED = "2026-12-24"  # Last edited date for the home catalog, independent of the journal.
 OPERATOR = "Davy Kim (ipe Studio)"
 TERMS_URL = "https://ipe.rest/legal/terms/"  # the common ipe() terms; the portal has no terms page of its own
 EMAIL = "ipe.haven@gmail.com"
@@ -155,7 +155,7 @@ KEYS = (
     "home_title home_desc hero_code hero_h1 hero_sub hero_cta "
     "phil_h phil_rest phil_kept p1_h p1_p p2_h p2_p p3_h p3_p p4_h p4_p p5_h p5_p "
     "games_h games_lead filter_aria filter_all filter_strategy filter_puzzle filter_arcade filter_casual filter_results "
-    "g_likes g_nots g_details g_visit g_terms g_blog g_status g_prerelease g_live g_testflight "
+    "g_likes g_nots g_details g_visit g_terms g_blog g_status g_prerelease g_live g_testflight g_appstore g_released "
     "compare_h compare_lead compare_note compare_game row_oneline row_style row_length row_difficulty row_players "
     "row_platform row_offline row_pricing row_languages row_status "
     "choose_h choose_lead choose_go "
@@ -167,6 +167,9 @@ MT_KEYS = ("ai_note", "ai_original", "journal_en")  # required in the AI-transla
 # keys whose {n} is filled at run time by play.js (assets/play.js), not at build time: their HTML keeps the raw template
 TEMPLATE_KEYS = ("filter_results",)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# a released game's store link (games.json storeUrl): an App Store app page only. This is the one place a store link may
+# appear on the hub -- the card's download button, click-tracked with a campaign token (ct=hub_card), never a ratings/price card.
+STORE_URL_RE = re.compile(r"^https://apps\.apple\.com/app/[^\s]+$")
 # link targets that may become an href: http(s), a site path (not protocol-relative), a fragment, mailto
 HREF_OK = re.compile(r"^(?:https?://[^\s/]|/(?![/\\])|#|mailto:[^\s])", re.I)
 FENCE = re.compile(r"^(`{3,})[ \t]*[\w+-]*[ \t]*$")
@@ -513,6 +516,11 @@ def load_games(root):
             _bilingual(g.get(k), "%s %s" % (tag, k), errs)
         if not isinstance(g.get("use_app_status", False), bool):
             errs.append("%s: use_app_status must be a boolean" % tag)
+        if g.get("app_status") is not None:
+            _bilingual(g["app_status"], "%s app_status" % tag, errs)
+        if g.get("storeUrl") is not None:
+            if not isinstance(g["storeUrl"], str) or not STORE_URL_RE.match(g["storeUrl"]):
+                errs.append("%s: storeUrl must be an App Store link (https://apps.apple.com/app/...)" % tag)
         s = g.get("site")
         site_url = s.get("url") if isinstance(s, dict) else None
         site_host = r"https://%s\.ipe\.rest(?:/[^\s]*)?" % re.escape(str(g.get("id", "")))
@@ -789,6 +797,7 @@ def game_ld(g, lang):
     site = g["site"]
     return {"@type": "VideoGame", "@id": SITE + "/#" + g["id"], "name": g["name"]["en"],
             **({"url": site["url"]} if site["live"] else {}),
+            **({"sameAs": g["storeUrl"]} if g.get("storeUrl") else {}),
             "description": g["tagline"][lang], "inLanguage": lang, "genre": g["genre"],
             "applicationCategory": "GameApplication", "gamePlatform": g["platforms"],
             "image": SITE + game_icon(g), "creator": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}
@@ -845,17 +854,25 @@ def game_card(ctx, lang, g):
             links.append('<a class="textlink" href="%s" rel="noopener"%s>%s</a>' % (esc(h), a, esc(t(label) + m)))
     sub = g["sub"][lang] if g["sub"][lang] != g["name"][lang] else ""
     live = site["live"]
-    status = game_status(ctx, g, lang)
+    # the status badge: a released game says so. A per-game app_status (en/ko) wins; other languages, and any game without
+    # one, use the language's own g_released so the release mark reads in all 12 languages instead of falling back to English.
+    if g.get("storeUrl"):
+        status = (g.get("app_status") or {}).get(lang) or t("g_released")
+    else:
+        status = game_status(ctx, g, lang)
     status_style = ' style="font-size:inherit"' if g.get("use_app_status") else ""
     pre = "" if live or not details or g["status"]["en"] in ("Coming soon", "Website in preparation") else '<span class="badge pre">%s</span>' % esc(t("g_prerelease"))
     beta = '<span class="badge beta">%s</span>' % esc(t("g_testflight")) if "testflight" in g["status"]["en"].lower() else ""
+    # a released game's store button: the App Store link with its campaign token, tracked like every other card button
+    store = ('<a class="btn store" href="%s" rel="noopener" data-game="%s" data-placement="card" data-store="appstore">%s <span aria-hidden="true">→</span></a>' % (
+        esc(g["storeUrl"]), esc(g["id"]), esc(t("g_appstore")))) if g.get("storeUrl") else ""
     return ('<article class="game" id="%s" data-category="%s" style="--a:%s;--a2:%s"><header class="game-head"><img class="game-icon" src="%s" width="64" height="64" alt="">'
             '<div class="game-heading"><h3>%s</h3>%s<p class="meta"><span class="game-category">%s</span><span class="badge"%s>%s</span>%s%s<span class="plat">%s</span></p></div></header>'
-            '<p class="tagline">%s</p>%s%s%s</article>') % (
+            '<p class="tagline">%s</p>%s%s%s%s</article>') % (
         g["id"], g["category"], g["accent"][0], g["accent"][1], esc(game_icon(g)), esc(g["name"][lang]),
         ('<p class="sub">%s</p>' % esc(sub)) if sub else "", esc(t("filter_" + g["category"])), status_style, esc(status),
         pre, beta, esc(g["platform"][lang]),
-        esc(g["tagline"][lang]), price, details,
+        esc(g["tagline"][lang]), price, details, store,
         ('<p class="links">%s</p>' % " ".join(links)) if links else "")
 
 
@@ -1120,7 +1137,12 @@ def build_llms(ctx):
     for g in ctx.games:
         name, site = g["name"]["en"], g["site"]
         title = "[%s](%s)" % (name, site["url"]) if site["live"] else name
-        status = game_status(ctx, g, "en")
+        if g.get("storeUrl"):
+            status = g["app_status"]["en"] if g.get("app_status") else ctx.t("en", "g_released")
+            if "appstore" in g["storeUrl"] or "apps.apple.com" in g["storeUrl"]:
+                status += " — %s" % g["storeUrl"]
+        else:
+            status = game_status(ctx, g, "en")
         pricing = g["pricing"]["en"]
         price = " Pricing: %s." % pricing.rstrip(".") if pricing != "—" else ""
         rows.append("- %s: %s Status: %s. Platform: %s.%s" % (

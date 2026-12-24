@@ -51,6 +51,8 @@
  "g_prerelease": "リリース前",
  "g_live": "近日公開",
  "g_testflight": "TestFlightベータ",
+ "g_appstore": "App Storeで入手",
+ "g_released": "App Storeで配信中",
  "compare_h": "見比べる",
  "compare_lead": "公式サイト、確認済みのゲームビルド、現在の計画をもとに比較しています。公開までに内容が変わることがあります。ダッシュや「後日お知らせ」は未確認の項目です。",
  "compare_note": "各ゲームのプレイ人数は比較表で確認できます。",

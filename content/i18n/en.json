@@ -51,6 +51,8 @@
  "g_prerelease": "Coming soon",
  "g_live": "Coming soon",
  "g_testflight": "TestFlight beta",
+ "g_appstore": "Get it on the App Store",
+ "g_released": "Available on the App Store",
  "compare_h": "Side by side",
  "compare_lead": "Based on official sites, verified builds and current plans. Details may change before launch. A dash or a pending notice marks a detail awaiting confirmation.",
  "compare_note": "See the player row for each game’s play mode.",
