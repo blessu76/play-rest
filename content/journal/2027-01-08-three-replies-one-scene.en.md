@@ -24,7 +24,7 @@ Three is enough to feel like a real fork without turning the choice into a menu.
 
 ## Extras, if you want them
 
-The basic game is free. If you want more scenes or decorations, points bought in the app unlock extra scene packs and decorations. You can play the basic game without making a purchase, and the game has no action to it: it is reading and choosing, and that is the whole of it.
+The basic game is free. If you want more scenes or decorations, points bought in the app unlock extra scene packs and decorations. You can play the basic game without making a purchase, and the game has no action to it: it is about reading and choosing.
 
 ## Where it stands
 
