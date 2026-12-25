@@ -2150,8 +2150,8 @@
       "ko": "내 속도로 돌봅니다."
      },
      "p": {
-      "en": "If Mongsil needs care while you’re away, it falls asleep.",
-      "ko": "자리를 비운 사이 돌봄이 필요해지면 몽실이는 잠이 듭니다."
+      "en": "If a need goes unmet, Mongsil just falls asleep.",
+      "ko": "필요가 채워지지 않아도 몽실이는 잠들 뿐입니다."
      }
     },
     {
