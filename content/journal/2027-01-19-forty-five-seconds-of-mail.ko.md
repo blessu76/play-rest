@@ -3,7 +3,7 @@ slug: 2027-01-19-forty-five-seconds-of-mail
 lang: ko
 title: "45초의 우편"
 alt_title: "Forty-five seconds of mail"
-description: "도장 우체국은 45초 한 판 동안 맨 앞 봉투의 도장을 맞춰 분류하는 게임입니다. 짧은 한 판이 어떻게 읽히는지와 게임의 지금 상태."
+description: "도장 우체국은 45초 한 판 동안 맨 앞 봉투의 도장을 맞춰 분류하는 게임입니다. 짧은 한 판이 어떻게 읽히는지와 게임의 지금 상태를 적었습니다."
 excerpt: "도장을 맞추고, 묶어서 보내고, 줄이 차지 않게 합니다. 한눈에 읽히는 짧은 한 판."
 published_at: 2027-01-19T12:24+09:00
 category: games
