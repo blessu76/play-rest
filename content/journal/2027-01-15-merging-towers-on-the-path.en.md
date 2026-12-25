@@ -16,7 +16,7 @@ Petal Rampart is a garden tower defense. Herds of animals, from field mice up to
 
 ## Place along the path
 
-Towers go on the tiles beside the dirt path the animals walk. That one rule is where most of the plan lives. You are not choosing a tower from a list and letting it do the work; you are choosing the spot, and the spot is most of the answer.
+Towers go on the tiles beside the dirt path the animals walk. That one rule is where most of the plan lives. Which tower goes on which tile is the plan.
 
 ## Merge to grow
 
