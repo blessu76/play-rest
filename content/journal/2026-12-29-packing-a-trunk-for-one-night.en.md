@@ -20,11 +20,11 @@ Tents, chairs and other gear each take a shape, and you rotate them to fill the 
 
 ## Then the night outdoors
 
-What you bring decides the camp. You set the gear down and, from the first pitch of the tent to the next morning, the game says there are 45 activities to discover, with rain, wind or snow to prepare for. A trip earns coins, and those coins unlock new gear and vehicles for the next time.
+What you bring decides the camp. You set the gear down and, from the first pitch of the tent to the next morning, there are 45 activities to discover, with rain, wind or snow to prepare for. A trip earns coins, and those coins unlock new gear and vehicles for the next time.
 
 ## A busy puzzle, on purpose
 
-This is not a game to play with half your attention. Fitting shapes and keeping the checklist in mind is work you do with your hands and your eyes at once. We think that is the point: it is a short, contained task with a clear finish, rather than a puzzle that asks you to sit and think for a long while.
+This is not a game to play with half your attention. Fitting shapes and keeping the checklist in mind is work you do with your hands and your eyes at once. We think that is the point: it is a contained task with a clear finish, rather than a puzzle that asks you to sit and think for a long while.
 
 ## What to expect
 
