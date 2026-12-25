@@ -3,7 +3,7 @@ slug: 2026-12-29-packing-a-trunk-for-one-night
 lang: ko
 title: "하룻밤 캠핑을 위한 짐싸기"
 alt_title: "Packing a trunk for one night"
-description: "트렁크 캠핑은 차에 짐 싣기를 퍼즐로 만듭니다. 트렁크 격자에 장비를 맞추고, 가져간 짐으로 캠핑장을 꾸밉니다. 이 게임이 무엇을 위한 것인지와 지금 상태."
+description: "트렁크 캠핑은 차에 짐 싣기를 퍼즐로 만듭니다. 트렁크 격자에 장비를 맞추고, 가져간 짐으로 캠핑장을 꾸밉니다. 이 게임이 무엇을 위한 것인지와 지금 상태를 적었습니다."
 excerpt: "텐트와 의자를 돌려 트렁크를 채우고, 가져간 장비로 캠핑장을 세웁니다. 손이 바쁜 퍼즐이지만 끝나는 때를 아는 퍼즐."
 published_at: 2026-12-29T12:18+09:00
 category: games
