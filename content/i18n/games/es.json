@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Sitio web en preparación",
+  "status": "Próximamente",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Cambia entre tres vías, rompe cajas en cadena y esquiva rocas mientras la vagoneta acelera.",
+  "tagline": "Clac, clac: rompe las cajas y esquiva las rocas.",
   "pros": [
    {
-    "h": "Dos botones, tres vías.",
-    "p": "Toca a izquierda o derecha para mover la vagoneta una vía y esquivar las rocas."
+    "h": "Tres raíles · cajas · rocas",
+    "p": "Guía la vagoneta de un oso ingeniero por tres raíles. Cambia de carril, rompe cajas en cadena, esquiva las rocas y supera tres misiones y una carrera cada vez más rápida."
    },
    {
-    "h": "Rompe cajas en cadena.",
-    "p": "Un golpe puede romper cajas contiguas de la misma fila. Rompe cajas en filas consecutivas para mantener la racha."
+    "h": "Cómo jugar",
+    "p": "Desliza a los lados para romper cajas y hacia arriba para saltar rocas y atrapar gemas en el aire."
    },
    {
-    "h": "Elige una meta o supera tu marca.",
-    "p": "Completa misiones cronometradas de cajas, rachas o esquives, o suma puntos mientras se acelera la partida sin fin."
+    "h": "Tres misiones · carrera sin fin",
+    "p": "Misión 1 · Rompe 27 cajas · 45 s / Misión 2 · Rompe cajas en 16 filas seguidas · 60 s / Misión 3 · Esquiva 28 rocas por poco · 75 s / Carrera sin fin"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Si quieres un ritmo constante.",
-    "p": "Los choques con rocas cuestan corazones y en el modo sin fin cada vez vas más rápido."
+    "p": "En la carrera sin fin cada vez vas más rápido."
    }
   ],
   "compare": {
-   "oneline": "Cambia entre tres vías, rompe cajas en cadena y esquiva rocas mientras la vagoneta acelera.",
+   "oneline": "Arcade de vagoneta con un dedo",
    "style": "Acción en vagoneta",
    "length": "Misiones de 45, 60 o 75 segundos y modo sin fin",
    "difficulty": "Rachas de cajas, esquives ajustados y aceleración",
@@ -808,7 +808,7 @@
    "offline": "Por anunciar",
    "pricing": "Por anunciar",
    "languages": "Por anunciar",
-   "status": "Sitio web en preparación"
+   "status": "Próximamente"
   }
  },
  "pongdang": {

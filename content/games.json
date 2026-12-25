@@ -3119,7 +3119,8 @@
    },
    "site": {
     "url": "https://railthump.ipe.rest",
-    "live": false
+    "live": true,
+    "localized": true
    },
    "icon": "railthump.png",
    "accent": [
@@ -3134,8 +3135,8 @@
     "Action"
    ],
    "status": {
-    "en": "Website in preparation",
-    "ko": "웹사이트 준비 중"
+    "en": "Coming soon",
+    "ko": "출시 예정"
    },
    "platform": {
     "en": "iOS · Android",
@@ -3146,38 +3147,38 @@
     "ko": "—"
    },
    "tagline": {
-    "en": "Switch between three rails, chain crate breaks and dodge rocks as the mine cart speeds up.",
-    "ko": "점점 빨라지는 광차를 세 레일 사이로 옮기며 상자를 연달아 부수고 바위를 피하세요."
+    "en": "Clack, clack — smash the crates, dodge the rocks.",
+    "ko": "쿵쿵 — 상자를 부수고 바위를 피해요."
    },
    "pros": [
     {
      "h": {
-      "en": "Two buttons, three rails.",
-      "ko": "버튼 두 개, 레일 세 줄."
+      "en": "Three rails · crates · rocks",
+      "ko": "세 레일 · 상자 · 바위"
      },
      "p": {
-      "en": "Tap left or right to move the cart one rail and steer around rocks.",
-      "ko": "좌우 버튼을 누르면 광차가 한 레일씩 옮겨 가요. 바위는 옆으로 피하세요."
+      "en": "Guide a bear engineer's mine cart along three rails. Switch lanes, smash crates in a chain, dodge the rocks, and survive three missions and a run that keeps speeding up.",
+      "ko": "곰 기관사의 광차를 세 레일 위에서 이끌어요. 레일을 옮겨 다니며 상자를 연쇄로 부수고 바위를 피해, 미션 3개와 점점 빨라지는 무한 도전을 달려요."
      }
     },
     {
      "h": {
-      "en": "Break crates in chains.",
-      "ko": "상자를 연달아 깨요."
+      "en": "How to play",
+      "ko": "노는 법"
      },
      "p": {
-      "en": "A hit can break adjacent crates in the same row. Break crates in consecutive rows to keep a streak.",
-      "ko": "같은 줄에 붙은 상자는 함께 깨져요. 연달아 여러 줄의 상자를 깨면 연속 기록이 이어져요."
+      "en": "Swipe sideways to smash crates. Swipe up to jump over rocks and catch floating gems.",
+      "ko": "좌우로 밀어 상자를 한꺼번에 부수세요. 위로 밀어 바위를 넘고 공중 보석을 잡으세요."
      }
     },
     {
      "h": {
-      "en": "Pick a goal or chase a score.",
-      "ko": "미션과 무한 도전."
+      "en": "Three missions · endless run",
+      "ko": "미션 3개 · 무한 도전"
      },
      "p": {
-      "en": "Try a timed crate, streak or dodge mission, or see how far your score climbs as the endless run speeds up.",
-      "ko": "정해진 시간 안에 상자·연속·회피 목표에 도전하거나, 점점 빨라지는 무한 모드에서 점수를 올려 보세요."
+      "en": "Mission 1 · Break 27 crates · 45 sec / Mission 2 · Hit 16 crates in a row · 60 sec / Mission 3 · Skim past 28 rocks · 75 sec / Endless Rush",
+      "ko": "미션 1 · 상자 27개 부수기 · 45초 / 미션 2 · 상자 16연속 타격 · 60초 / 미션 3 · 아슬아슬한 회피 28회 · 75초 / 가속 무한 도전"
      }
     }
    ],
@@ -3198,15 +3199,43 @@
       "ko": "한결같은 속도로 달리고 싶은 분."
      },
      "p": {
-      "en": "Rocks cost hearts, and the endless run gets faster as you go.",
-      "ko": "바위에 부딪히면 하트가 줄고, 무한 도전에서는 갈수록 빨라져요."
+      "en": "The endless run keeps speeding up.",
+      "ko": "무한 도전은 점점 빨라져요."
      }
     }
    ],
+   "terms": {
+    "en": "https://railthump.ipe.rest/terms/",
+    "ko": "https://railthump.ipe.rest/ko/terms/",
+    "ja": "https://railthump.ipe.rest/ja/terms/",
+    "zh-Hant": "https://railthump.ipe.rest/zh-Hant/terms/",
+    "es": "https://railthump.ipe.rest/es/terms/",
+    "pt": "https://railthump.ipe.rest/pt-BR/terms/",
+    "fr": "https://railthump.ipe.rest/fr/terms/",
+    "de": "https://railthump.ipe.rest/de/terms/",
+    "id": "https://railthump.ipe.rest/id/terms/",
+    "th": "https://railthump.ipe.rest/th/terms/",
+    "vi": "https://railthump.ipe.rest/vi/terms/",
+    "tr": "https://railthump.ipe.rest/tr/terms/"
+   },
+   "privacy": {
+    "en": "https://railthump.ipe.rest/privacy/",
+    "ko": "https://railthump.ipe.rest/ko/privacy/",
+    "ja": "https://railthump.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://railthump.ipe.rest/zh-Hant/privacy/",
+    "es": "https://railthump.ipe.rest/es/privacy/",
+    "pt": "https://railthump.ipe.rest/pt-BR/privacy/",
+    "fr": "https://railthump.ipe.rest/fr/privacy/",
+    "de": "https://railthump.ipe.rest/de/privacy/",
+    "id": "https://railthump.ipe.rest/id/privacy/",
+    "th": "https://railthump.ipe.rest/th/privacy/",
+    "vi": "https://railthump.ipe.rest/vi/privacy/",
+    "tr": "https://railthump.ipe.rest/tr/privacy/"
+   },
    "compare": {
     "oneline": {
-     "en": "Switch between three rails, chain crate breaks and dodge rocks as the mine cart speeds up.",
-     "ko": "점점 빨라지는 광차를 세 레일 사이로 옮기며 상자를 연달아 부수고 바위를 피하세요."
+     "en": "One-touch mine cart arcade",
+     "ko": "한 손가락 광차 아케이드"
     },
     "style": {
      "en": "Mine cart action",
@@ -3241,11 +3270,11 @@
      "ko": "추후 안내"
     },
     "status": {
-     "en": "Website in preparation",
-     "ko": "웹사이트 준비 중"
+     "en": "Coming soon",
+     "ko": "출시 예정"
     }
    },
-   "icon_version": "50d94aa5"
+   "icon_version": "a9fa8dda"
   },
   {
    "id": "pongdang",

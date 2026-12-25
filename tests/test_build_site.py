@@ -21,7 +21,7 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "strawmaze": "https://strawmaze.ipe.rest", "acornvoy": "https://acornvoy.ipe.rest",
          "railthump": "https://railthump.ipe.rest", "pongdang": "https://pongdang.ipe.rest",
          "gullseye": "https://gullseye.ipe.rest", "rallydot": "https://rallydot.ipe.rest"}
-NOT_LIVE = ("strawmaze", "acornvoy", "railthump", "gullseye")
+NOT_LIVE = ("strawmaze", "acornvoy", "gullseye")
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
 # the raw games.json, keyed by id: a released game carries a storeUrl (App Store) and a per-game app_status badge
 SOURCE = {"games": {g["id"]: g for g in json.loads((REPO / "content" / "games.json").read_text(encoding="utf-8"))["games"]}}
@@ -63,7 +63,7 @@ def expected_game_home(gid, lang):
         return f"{base}/{lang}/"
     if gid == "todaydate" and lang != "en":
         return f"{base}/{lang.lower()}/"
-    if gid == "rallydot" and lang != "en":
+    if gid in ("rallydot", "railthump") and lang != "en":
         return f"{base}/{lang}/"
     return base
 
@@ -269,7 +269,7 @@ class Built(unittest.TestCase):
             wanted = {"url", "live"}
             if gid == "tentrunk":
                 wanted.add("localized")
-            elif gid == "rallydot":
+            elif gid in ("rallydot", "railthump"):
                 wanted.add("localized")
             elif gid == "todaydate":
                 wanted.add("localized_paths")
@@ -459,6 +459,49 @@ class Built(unittest.TestCase):
             card = h.partition('id="tentrunk"')[2].split("</article>")[0]
             self.assertIn(f'src="/{icon}?v={digest}"', card, lang)
             self.assertIn(f'href="{GAMES["tentrunk"]}{lang_path}terms/"', card, lang)
+
+    def test_railthump_card_is_live_coming_soon_with_versioned_icon_and_localized_policies(self):
+        icon = "assets/games/railthump.png"
+        digest = hashlib.sha256((REPO / icon).read_bytes()).hexdigest()[:8]
+        src = SOURCE["games"]["railthump"]
+        g = {x["id"]: x for x in self.ctx.games}["railthump"]
+        self.assertEqual((g["name"]["en"], g["name"]["ko"]), ("Railthump", "쿵쿵 광차"))
+        self.assertEqual((g["status"]["en"], g["status"]["ko"]), ("Coming soon", "출시 예정"))
+        self.assertEqual(g["tagline"]["en"], "Clack, clack — smash the crates, dodge the rocks.")
+        self.assertEqual(g["tagline"]["ko"], "쿵쿵 — 상자를 부수고 바위를 피해요.")
+        # no store link and no TestFlight stage on this card (internal builds are not listed)
+        for key in ("storeUrl", "testflight", "use_app_status", "app_status"):
+            self.assertNotIn(key, src)
+        self.assertNotIn("railthump", RELEASED)
+        released = {self.ctx.t(lang, "g_released") for lang in bs.LANGS}
+        for lang in bs.LANGS:
+            with self.subTest(lang=lang):
+                path = "" if lang == "en" else f"{lang}/"
+                h = self.read(path + "index.html")
+                card = h.partition('id="railthump"')[2].split("</article>")[0]
+                self.assertTrue(card, lang)
+                self.assertIn(f'src="/{icon}?v={digest}"', card)
+                self.assertIn('<span class="badge">%s</span>' % bs.esc(self.ctx.t(lang, "g_live")), card)
+                self.assertNotIn("TestFlight", card)
+                self.assertNotIn("apps.apple.com", card)
+                for word in released:
+                    self.assertNotIn(word, card)
+                self.assertIn(f'href="{expected_game_home("railthump", lang)}"', card)
+                for policy in ("privacy", "terms"):
+                    sub = "" if lang == "en" else f"{lang}/"
+                    self.assertIn(f'href="https://railthump.ipe.rest/{sub}{policy}/"', card)
+                if lang not in ("en", "ko"):
+                    # machine-translated homes carry the translated card copy, never the English source
+                    self.assertNotIn(bs.esc(src["tagline"]["en"]), card)
+                    for item in src["pros"] + src["cons"]:
+                        self.assertNotIn(bs.esc(item["h"]["en"]), card)
+                        self.assertNotIn(bs.esc(item["p"]["en"]), card)
+        # copy follows the public site: swipe controls, not the old two-button and heart wording
+        blob = json.dumps(src, ensure_ascii=False)
+        for word in ("Two buttons", "버튼 두 개", "hearts", "하트"):
+            self.assertNotIn(word, blob)
+        for row in ("offline", "pricing", "languages"):
+            self.assertEqual(g["compare"][row]["en"], "Updates to come", row)
 
     def test_compare_lead_does_not_claim_only_stated_facts(self):
         for lang in ("en", "ko"):

@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Resmî site hazırlanıyor",
+  "status": "Yakında",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
+  "tagline": "Tak, tak — sandıkları kır, kayalardan kaç.",
   "pros": [
    {
-    "h": "İki düğme, üç ray.",
-    "p": "Vagonu bir ray kaydırıp kayalardan kaçmak için sola veya sağa dokun."
+    "h": "Üç ray · sandıklar · kayalar",
+    "p": "Bir ayı mühendisin vagonunu üç ray boyunca yönlendir. Ray değiştir, sandıkları zincirleme kır, kayalardan kaç ve üç görevi ve giderek hızlanan sonsuz koşuyu tamamla."
    },
    {
-    "h": "Sandıkları zincirleme kır.",
-    "p": "Bir çarpma aynı sıradaki bitişik sandıkları kırabilir. Seriyi korumak için art arda gelen sıralarda sandık kır."
+    "h": "Nasıl oynanır",
+    "p": "Sandıkları kırmak için yana, kayaları aşıp havadaki mücevherleri toplamak için yukarı kaydır."
    },
    {
-    "h": "Hedef seç veya rekor peşine düş.",
-    "p": "Süreli sandık, seri ve kaçış görevlerini dene ya da hızlanan sonsuz modda puan topla."
+    "h": "Üç görev · sonsuz koşu",
+    "p": "Görev 1 · 27 sandık kır · 45 sn / Görev 2 · 16 sıra boyunca sandık kır · 60 sn / Görev 3 · 28 kayayı teğet geç · 75 sn / Sonsuz Koşu"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Sabit tempo isteyenlere.",
-    "p": "Kayaya çarpmak can götürür ve sonsuz mod gittikçe hızlanır."
+    "p": "Sonsuz koşu giderek hızlanır."
    }
   ],
   "compare": {
-   "oneline": "Vagon hızlanırken üç ray arasında geçiş yap, kasaları art arda kır ve kayalardan kaç.",
+   "oneline": "Tek parmak maden vagonu arcade",
    "style": "Maden vagonu aksiyonu",
    "length": "45, 60 veya 75 saniyelik görevler ve sonsuz mod",
    "difficulty": "Sandık serileri, kıl payı kaçış ve artan hız",
@@ -808,7 +808,7 @@
    "offline": "Daha sonra açıklanacak",
    "pricing": "Daha sonra açıklanacak",
    "languages": "Daha sonra açıklanacak",
-   "status": "Resmî site hazırlanıyor"
+   "status": "Yakında"
   }
  },
  "pongdang": {

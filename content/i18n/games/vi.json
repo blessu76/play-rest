@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Đang chuẩn bị trang chính thức",
+  "status": "Sắp ra mắt",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Đổi giữa ba đường ray, phá liên tiếp các thùng gỗ và né đá khi xe mỏ tăng tốc.",
+  "tagline": "Cộc, cộc — đập vỡ thùng và né đá.",
   "pros": [
    {
-    "h": "Hai nút, ba đường ray.",
-    "p": "Chạm trái hoặc phải để xe mỏ chuyển sang ray kế bên và tránh đá."
+    "h": "Ba đường ray · thùng · đá",
+    "p": "Dẫn xe goòng của chú gấu thợ máy trên ba đường ray. Đổi ray, đập vỡ thùng liên hoàn, né đá, và chinh phục ba nhiệm vụ cùng đường chạy vô tận ngày càng nhanh."
    },
    {
-    "h": "Phá thùng dây chuyền.",
-    "p": "Một cú va có thể phá những thùng liền nhau trong một hàng. Phá thùng ở các hàng liên tiếp để giữ chuỗi."
+    "h": "Cách chơi",
+    "p": "Vuốt ngang để phá thùng. Vuốt lên để nhảy qua đá và nhặt đá quý trên không."
    },
    {
-    "h": "Chọn mục tiêu hoặc săn điểm.",
-    "p": "Thử nhiệm vụ có giới hạn thời gian về phá thùng, giữ chuỗi hay né đá, hoặc kiếm điểm khi chế độ vô tận tăng tốc."
+    "h": "Ba nhiệm vụ · đường chạy vô tận",
+    "p": "Nhiệm vụ 1 · Đập vỡ 27 thùng · 45 giây / Nhiệm vụ 2 · Đập thùng 16 hàng liên tiếp · 60 giây / Nhiệm vụ 3 · Lách sát đá 28 lần · 75 giây / Đường Đua Vô Tận"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Nếu bạn muốn tốc độ đều.",
-    "p": "Va vào đá sẽ mất tim, còn ở chế độ vô tận xe càng lúc càng nhanh."
+    "p": "Đường chạy vô tận ngày càng nhanh."
    }
   ],
   "compare": {
-   "oneline": "Đổi giữa ba đường ray, phá liên tiếp các thùng gỗ và né đá khi xe mỏ tăng tốc.",
+   "oneline": "Game arcade xe goòng một ngón",
    "style": "Hành động xe mỏ",
    "length": "Nhiệm vụ 45, 60 hoặc 75 giây và chế độ vô tận",
    "difficulty": "Phá thùng liên tiếp, né sát và tăng tốc",
@@ -808,7 +808,7 @@
    "offline": "Sẽ thông báo sau",
    "pricing": "Sẽ thông báo sau",
    "languages": "Sẽ thông báo sau",
-   "status": "Đang chuẩn bị trang chính thức"
+   "status": "Sắp ra mắt"
   }
  },
  "pongdang": {

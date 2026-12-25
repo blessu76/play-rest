@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Situs resmi sedang disiapkan",
+  "status": "Segera hadir",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Pindah di antara tiga rel, hancurkan peti berturut-turut dan hindari batu saat kereta melaju makin cepat.",
+  "tagline": "Klung, klung — hancurkan peti dan hindari batu.",
   "pros": [
    {
-    "h": "Dua tombol, tiga rel.",
-    "p": "Ketuk kiri atau kanan untuk menggeser lori satu rel dan menghindari batu."
+    "h": "Tiga rel · peti · batu",
+    "p": "Pandu kereta tambang beruang insinyur di tiga rel. Berpindah rel, hancurkan peti beruntun, hindari batu, dan taklukkan tiga misi serta lintasan tanpa akhir yang makin cepat."
    },
    {
-    "h": "Pecahkan peti berantai.",
-    "p": "Satu benturan dapat memecahkan peti yang bersebelahan dalam satu baris. Pecahkan peti di beberapa baris berturut-turut untuk menjaga rentetan."
+    "h": "Cara bermain",
+    "p": "Geser ke samping untuk memecah peti. Geser ke atas untuk melompati batu dan meraih permata di udara."
    },
    {
-    "h": "Pilih sasaran atau kejar skor.",
-    "p": "Coba misi berbatas waktu untuk memecahkan peti, menjaga rentetan, atau mengelak. Di mode tanpa akhir, kejar skor saat laju meningkat."
+    "h": "Tiga misi · lintasan tanpa akhir",
+    "p": "Misi 1 · Pecahkan 27 peti · 45 dtk / Misi 2 · Pecahkan peti di 16 baris beruntun · 60 dtk / Misi 3 · Hindari batu dari dekat 28 kali · 75 dtk / Laju Tanpa Akhir"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Jika ingin laju yang tetap.",
-    "p": "Menabrak batu mengurangi hati dan lori makin cepat dalam mode tanpa akhir."
+    "p": "Lintasan tanpa akhir makin cepat."
    }
   ],
   "compare": {
-   "oneline": "Pindah di antara tiga rel, hancurkan peti berturut-turut dan hindari batu saat kereta melaju makin cepat.",
+   "oneline": "Arkade kereta tambang satu jari",
    "style": "Aksi kereta tambang",
    "length": "Misi 45, 60, atau 75 detik dan mode tanpa akhir",
    "difficulty": "Rentetan peti, elakan tipis, dan laju yang meningkat",
@@ -808,7 +808,7 @@
    "offline": "Akan diumumkan",
    "pricing": "Akan diumumkan",
    "languages": "Akan diumumkan",
-   "status": "Situs resmi sedang disiapkan"
+   "status": "Segera hadir"
   }
  },
  "pongdang": {

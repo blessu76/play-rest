@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Site officiel en préparation",
+  "status": "Prochainement",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Changez de voie, brisez les caisses à la chaîne et évitez les rochers à bord d’un wagonnet qui accélère.",
+  "tagline": "Tac, tac — fracassez les caisses et évitez les rochers.",
   "pros": [
    {
-    "h": "Deux boutons, trois voies.",
-    "p": "Touche à gauche ou à droite pour faire changer le wagonnet d’une voie et esquiver les rochers."
+    "h": "Trois rails · caisses · rochers",
+    "p": "Guide le wagonnet d'un ours ingénieur sur trois rails. Change de rail, fracasse les caisses en chaîne, évite les rochers et affronte trois missions et une course de plus en plus rapide."
    },
    {
-    "h": "Casse les caisses en chaîne.",
-    "p": "Un choc peut briser les caisses adjacentes d’une même rangée. Brise des caisses sur plusieurs rangées de suite pour garder la série."
+    "h": "Comment jouer",
+    "p": "Balayez de côté pour briser les caisses et vers le haut pour franchir les rochers et attraper les gemmes en vol."
    },
    {
-    "h": "Choisis un objectif ou vise le record.",
-    "p": "Essaie les missions chronométrées de caisses, de séries ou d’esquives, ou marque des points dans le mode sans fin qui accélère."
+    "h": "Trois missions · course sans fin",
+    "p": "Mission 1 · Brisez 27 caisses · 45 s / Mission 2 · Brisez des caisses sur 16 rangées de suite · 60 s / Mission 3 · Frôlez 28 rochers · 75 s / Course sans fin"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Si tu veux garder la même vitesse.",
-    "p": "Les rochers coûtent des cœurs et le parcours sans fin s’accélère."
+    "p": "La course sans fin s’accélère."
    }
   ],
   "compare": {
-   "oneline": "Changez de voie, brisez les caisses à la chaîne et évitez les rochers à bord d’un wagonnet qui accélère.",
+   "oneline": "Arcade de wagonnet au doigt",
    "style": "Action en wagonnet",
    "length": "Missions de 45, 60 ou 75 secondes et mode sans fin",
    "difficulty": "Séries de caisses, esquives de justesse et accélération",
@@ -808,7 +808,7 @@
    "offline": "À confirmer",
    "pricing": "À confirmer",
    "languages": "À confirmer",
-   "status": "Site officiel en préparation"
+   "status": "Prochainement"
   }
  },
  "pongdang": {

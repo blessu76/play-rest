@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Site em preparação",
+  "status": "Em breve",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Troque entre três trilhos, quebre caixas em sequência e desvie de pedras enquanto o carrinho acelera.",
+  "tagline": "Tlec, tlec: quebre as caixas e desvie das rochas.",
   "pros": [
    {
-    "h": "Dois botões, três trilhos.",
-    "p": "Toque à esquerda ou à direita para mover o carrinho um trilho e desviar das pedras."
+    "h": "Três trilhos · caixas · rochas",
+    "p": "Guie o carrinho de um urso engenheiro por três trilhos. Troque de trilho, quebre caixas em sequência, desvie das rochas e encare três missões e uma corrida cada vez mais rápida."
    },
    {
-    "h": "Quebre caixas em cadeia.",
-    "p": "Uma batida pode quebrar caixas vizinhas da mesma fileira. Quebre caixas em fileiras seguidas para manter a sequência."
+    "h": "Como jogar",
+    "p": "Deslize para os lados para quebrar caixas e para cima para saltar sobre pedras e pegar gemas no ar."
    },
    {
-    "h": "Escolha uma meta ou busque um recorde.",
-    "p": "Tente missões cronometradas de caixas, sequências ou desvios, ou marque pontos enquanto o modo sem fim acelera."
+    "h": "Três missões · corrida sem fim",
+    "p": "Missão 1 · Quebre 27 caixas · 45 s / Missão 2 · Quebre caixas em 16 fileiras seguidas · 60 s / Missão 3 · Desvie por pouco 28 vezes · 75 s / Corrida sem fim"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Se você prefere um ritmo constante.",
-    "p": "Bater em pedras custa corações, e o modo sem fim fica cada vez mais rápido."
+    "p": "A corrida sem fim fica cada vez mais rápida."
    }
   ],
   "compare": {
-   "oneline": "Troque entre três trilhos, quebre caixas em sequência e desvie de pedras enquanto o carrinho acelera.",
+   "oneline": "Arcade de carrinho com um dedo",
    "style": "Ação no carrinho de mina",
    "length": "Missões de 45, 60 ou 75 segundos e modo sem fim",
    "difficulty": "Sequências de caixas, desvios por pouco e aceleração",
@@ -808,7 +808,7 @@
    "offline": "A anunciar",
    "pricing": "A anunciar",
    "languages": "A anunciar",
-   "status": "Site em preparação"
+   "status": "Em breve"
   }
  },
  "pongdang": {

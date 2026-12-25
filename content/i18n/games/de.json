@@ -770,22 +770,22 @@
   }
  },
  "railthump": {
-  "status": "Offizielle Website in Vorbereitung",
+  "status": "Demnächst",
   "platform": "iOS · Android",
   "pricing": "—",
-  "tagline": "Wechsle zwischen drei Gleisen, zertrümmere Kisten in Serie und weiche Felsen aus, während der Wagen schneller wird.",
+  "tagline": "Klong, klong — zerschlag die Kisten und weich den Felsen aus.",
   "pros": [
    {
-    "h": "Zwei Tasten, drei Gleise.",
-    "p": "Tippe links oder rechts, um den Wagen um ein Gleis zu versetzen und Felsen auszuweichen."
+    "h": "Drei Schienen · Kisten · Felsen",
+    "p": "Führe die Lore eines Bären-Ingenieurs über drei Schienen. Wechsle die Spur, zerschlag Kisten in Ketten, weich den Felsen aus und meistere drei Missionen und eine immer schnellere Fahrt."
    },
    {
-    "h": "Zerbrich Kisten in Ketten.",
-    "p": "Benachbarte Kisten derselben Reihe können zusammen zerbrechen. Triff Kisten in aufeinanderfolgenden Reihen, um die Serie zu halten."
+    "h": "Spielanleitung",
+    "p": "Wische seitwärts, um Kisten zu knacken. Wische hoch, um über Felsen zu springen und schwebende Edelsteine zu fangen."
    },
    {
-    "h": "Wähle ein Ziel oder jag deinen Rekord.",
-    "p": "Spiel Zeitmissionen mit Kisten, Serien und Ausweichmanövern oder sammle Punkte, während der Endlosmodus schneller wird."
+    "h": "Drei Missionen · endlose Fahrt",
+    "p": "Mission 1 · Zerstöre 27 Kisten · 45 Sek. / Mission 2 · Zerstöre Kisten in 16 Reihen in Folge · 60 Sek. / Mission 3 · Weiche 28 Felsen knapp aus · 75 Sek. / Endlosfahrt"
    }
   ],
   "cons": [
@@ -795,11 +795,11 @@
    },
    {
     "h": "Wenn du gleichmäßiges Tempo magst.",
-    "p": "Ein Fels kostet ein Herz, und im Endlosmodus steigt das Tempo weiter."
+    "p": "Die Endlosfahrt wird immer schneller."
    }
   ],
   "compare": {
-   "oneline": "Wechsle zwischen drei Gleisen, zertrümmere Kisten in Serie und weiche Felsen aus, während der Wagen schneller wird.",
+   "oneline": "Ein-Finger-Loren-Arcade",
    "style": "Action im Grubenwagen",
    "length": "Missionen mit 45, 60 oder 75 Sekunden und Endlosmodus",
    "difficulty": "Kistenserien, knappes Ausweichen und steigendes Tempo",
@@ -808,7 +808,7 @@
    "offline": "Wird noch bekannt gegeben",
    "pricing": "Wird noch bekannt gegeben",
    "languages": "Wird noch bekannt gegeben",
-   "status": "Offizielle Website in Vorbereitung"
+   "status": "Demnächst"
   }
  },
  "pongdang": {
