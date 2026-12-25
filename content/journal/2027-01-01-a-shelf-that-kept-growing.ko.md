@@ -5,6 +5,7 @@ title: "선반에 게임이 계속 늘었습니다"
 alt_title: "A shelf that kept growing"
 description: "새해 첫날에, play.ipe.rest 의 선반이 가을 이후 어떻게 늘었는지, 지금 바로 할 수 있는 것은 무엇인지, 선반이 꽉 차 보인다는 것이 실제로 무슨 뜻인지 적었습니다."
 excerpt: "허브에는 가을보다 게임이 늘었고, 출시된 것은 하나뿐입니다. 지금 선반이 어떤 모습인지 짧게 적은 새해 첫날 메모."
+copy_review: iris 2026-12-26
 published_at: 2027-01-01T12:12+09:00
 category: games
 original: en

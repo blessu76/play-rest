@@ -5,6 +5,7 @@ title: "Three replies, one scene"
 alt_title: "세 가지 답, 한 장면"
 description: "How’s Today is a game of small choices: a date scene offers three replies, and what you pick can change how it unfolds. Why three answers, and where it is."
 excerpt: "Read the setup, then pick one of three replies and see what changes. A quiet game about the moment before you answer."
+copy_review: iris 2026-12-26
 published_at: 2027-01-08T12:26+09:00
 category: games
 original: en

@@ -5,6 +5,7 @@ title: "Where your photo stays"
 alt_title: "내 사진이 머무는 곳"
 description: "Blushlab is a makeup game with two modes: try a look on a face, or on your own photo. Why the second keeps your photo on your device, and where it stands."
 excerpt: "Two modes, one game: a face you style, or your own photo. On your own photo, the picture is processed on the device and never sent to a server."
+copy_review: iris 2026-12-26
 published_at: 2027-01-05T12:22+09:00
 category: games
 original: en

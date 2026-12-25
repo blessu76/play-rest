@@ -5,6 +5,7 @@ title: "A pet that falls asleep instead of scolding you"
 alt_title: "벌 대신 잠드는 펫"
 description: "In Mongsil you feed, play with and tuck in a small pet that falls asleep when a need goes unmet. A pet game that does not rush you, and where the game stands."
 excerpt: "Feed, play and tuck in a small pet. If a need goes unmet, it just falls asleep, and nothing is taken away for a day you miss. Notifications go only to those who ask for them."
+copy_review: iris 2026-12-26
 published_at: 2027-01-12T12:15+09:00
 category: games
 original: en

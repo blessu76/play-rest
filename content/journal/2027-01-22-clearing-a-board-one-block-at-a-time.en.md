@@ -5,6 +5,7 @@ title: "Clearing a board one block at a time"
 alt_title: "블록을 하나씩 빼며 판을 비우기"
 description: "Shoopa is a puzzle of order: tap an arrow block only when its path is clear, and find the sequence that empties the board."
 excerpt: "Work out the right order, tap the blocks whose path is open, and keep the combo alive. A puzzle where the only mistake is tapping too early."
+copy_review: iris 2026-12-26
 published_at: 2027-01-22T12:21+09:00
 category: games
 original: en

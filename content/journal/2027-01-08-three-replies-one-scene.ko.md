@@ -5,6 +5,7 @@ title: "세 가지 답, 한 장면"
 alt_title: "Three replies, one scene"
 description: "「오늘 어때」는 작은 선택의 게임입니다. 데이트 장면이 세 가지 답을 주고, 무엇을 고르느냐에 따라 흐름이 달라질 수 있습니다. 왜 답이 셋인지와 게임의 지금 상태를 적었습니다."
 excerpt: "상황을 읽고 세 가지 답 중 하나를 골라 무엇이 달라지는지 봅니다. 답하기 전의 그 순간에 대한 조용한 게임."
+copy_review: iris 2026-12-26
 published_at: 2027-01-08T12:26+09:00
 category: games
 original: en

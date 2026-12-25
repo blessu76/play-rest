@@ -5,6 +5,7 @@ title: "A shelf that kept growing"
 alt_title: "선반에 게임이 계속 늘었습니다"
 description: "A plain new-year note on how the shelf on play.ipe.rest grew since the autumn, what is ready to play today, and what a full-looking shelf really means."
 excerpt: "The hub lists more games than it did in autumn, and only one is out. A short note for the first day of the year on what the shelf looks like now."
+copy_review: iris 2026-12-26
 published_at: 2027-01-01T12:12+09:00
 category: games
 original: en

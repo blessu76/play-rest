@@ -5,6 +5,7 @@ title: "길가에서 타워를 합치기"
 alt_title: "Merging towers on the path"
 description: "꽃밭 수비대는 정원 타워 디펜스입니다. 동물 무리가 흙길을 따라 몰려오고, 타워를 놓고 합쳐 꽃밭을 지킵니다. 두 요소가 어떻게 맞물리는지 적었습니다."
 excerpt: "길가에 타워를 놓고, 같은 것끼리 합쳐 키우고, 정원을 지킵니다. 무엇을 어디에 두느냐가 곧 작전인 수비 게임."
+copy_review: iris 2026-12-26
 published_at: 2027-01-15T12:19+09:00
 category: games
 original: en

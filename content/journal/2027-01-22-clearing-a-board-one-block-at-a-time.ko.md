@@ -5,6 +5,7 @@ title: "블록을 하나씩 빼며 판을 비우기"
 alt_title: "Clearing a board one block at a time"
 description: "쏙쏙 빼기는 차례의 퍼즐입니다. 길이 열린 화살표 블록만 탭해서 판을 모두 비우는 순서를 찾습니다. 규칙이 어떻게 차례를 게임의 전부로 만드는지 적었습니다."
 excerpt: "맞는 차례를 찾아 길이 열린 블록을 탭하고 콤보를 이어 갑니다. 너무 일찍 탭하는 것만이 실수인 퍼즐."
+copy_review: iris 2026-12-26
 published_at: 2027-01-22T12:21+09:00
 category: games
 original: en

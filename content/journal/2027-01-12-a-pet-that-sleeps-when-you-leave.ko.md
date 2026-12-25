@@ -5,6 +5,7 @@ title: "벌 대신 잠드는 펫"
 alt_title: "A pet that falls asleep instead of scolding you"
 description: "몽실이 키우기는 밥을 주고 함께 놀고 잠자리를 챙기는 펫 게임입니다. 필요가 채워지지 않아도 몽실이는 잠들 뿐입니다. 재촉하지 않는 돌봄과 게임의 지금 상태를 적었습니다."
 excerpt: "작은 펫에게 밥을 주고 놀아 주고 재워 줍니다. 필요가 채워지지 않아도 잠들 뿐이고, 하루를 놓쳐도 벌하지 않습니다. 알림은 켠 사람에게만 갑니다."
+copy_review: iris 2026-12-26
 published_at: 2027-01-12T12:15+09:00
 category: games
 original: en

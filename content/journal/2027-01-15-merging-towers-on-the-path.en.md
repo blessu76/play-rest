@@ -5,6 +5,7 @@ title: "Merging towers on the path"
 alt_title: "길가에서 타워를 합치기"
 description: "Petal Rampart is a garden tower defense: animals march down a dirt path and you place and merge towers to keep every flower standing."
 excerpt: "Place towers beside the path, merge matching ones to grow them, and hold the garden. A defense game where the plan is what you place and where."
+copy_review: iris 2026-12-26
 published_at: 2027-01-15T12:19+09:00
 category: games
 original: en

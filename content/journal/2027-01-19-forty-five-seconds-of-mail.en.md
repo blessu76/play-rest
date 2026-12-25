@@ -5,6 +5,7 @@ title: "Forty-five seconds of mail"
 alt_title: "45초의 우편"
 description: "Stampost is a mail-sorting rush: match the stamp on the first envelope in 45-second rounds. How a tight round stays readable, and where the game stands."
 excerpt: "Match stamps, send mail in batches, and keep the queue from filling. A short round where the whole game is read in a glance."
+copy_review: iris 2026-12-26
 published_at: 2027-01-19T12:24+09:00
 category: games
 original: en
