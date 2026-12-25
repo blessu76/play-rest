@@ -3,7 +3,7 @@ slug: 2027-01-05-where-your-photo-stays
 lang: ko
 title: "내 사진이 머무는 곳"
 alt_title: "Where your photo stays"
-description: "블러쉬랩은 두 모드의 메이크업 게임입니다. 얼굴에 해 보거나, 내 사진에 해 봅니다. 두 번째 모드가 왜 사진을 기기 안에 두는지, 그리고 게임의 지금 상태."
+description: "블러쉬랩은 두 모드의 메이크업 게임입니다. 얼굴에 해 보거나, 내 사진에 해 봅니다. 두 번째 모드가 왜 사진을 기기 안에 두는지, 그리고 게임의 지금 상태를 적었습니다."
 excerpt: "두 모드, 한 게임: 꾸미는 얼굴, 또는 내 사진. 내 사진 모드에서는 사진이 기기 안에서 처리되고 서버로 보내지 않습니다."
 published_at: 2027-01-05T12:22+09:00
 category: games
