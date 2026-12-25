@@ -16,7 +16,7 @@ Blushlab is a makeup game with two ways in. In Makeup Studio you apply a look to
 
 ## One step at a time
 
-Makeup goes on in layers, and the game keeps them apart: shadow, liner, lashes, blush, lip, brows and lenses, each is its own step, and you compare the result as you go. Working in steps is what lets you see what one choice changed, instead of a single finished picture.
+Makeup goes on in layers, and the game keeps them apart: shadow, liner, lashes, blush, lip, brows and lenses. Each is its own step, and you compare the result as you go. Working in steps is what lets you see what one choice changed, instead of a single finished picture.
 
 ## On your own face
 

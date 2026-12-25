@@ -4,7 +4,7 @@ lang: en
 title: "A pet that falls asleep instead of scolding you"
 alt_title: "벌 대신 잠드는 펫"
 description: "In Mongsil you feed, play with and tuck in a small pet that falls asleep when a need goes unmet. A pet game that does not rush you, and where the game stands."
-excerpt: "Feed, play and tuck in a small pet. If a need goes unmet, it just falls asleep, and nothing is taken away for a day you miss, so notifications go only to those who ask for them."
+excerpt: "Feed, play and tuck in a small pet. If a need goes unmet, it just falls asleep, and nothing is taken away for a day you miss. Notifications go only to those who ask for them."
 published_at: 2027-01-12T12:15+09:00
 category: games
 original: en
@@ -20,7 +20,7 @@ A pet game can turn into a chore, one that punishes you for a busy day. Mongsil 
 
 ## The care becomes a record
 
-How you look after Mongsil shapes its personality, and the time you spend together is kept as a record. That is the quiet reward: not a number that must go up, but a small record of the days you spent together.
+How you look after Mongsil shapes its personality, and the time you spend together is kept as a record. That is the quiet reward: a small record of the days you spent together.
 
 ## No account needed
 
@@ -31,5 +31,5 @@ Basic care works offline, and your progress is saved on your device. On iOS, if 
 Mongsil is marked "coming soon" on [play.ipe.rest](https://play.ipe.rest) and is not released, so there is nothing to download yet. It is still being made, and the details above may change.
 
 ```
-ipe(); // care that waits for you
+ipe(); // a nap, not a scolding
 ```
