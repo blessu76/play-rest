@@ -1,19 +1,18 @@
 ---
-slug: 2026-12-31-a-shelf-that-kept-growing
+slug: 2027-01-01-a-shelf-that-kept-growing
 lang: en
 title: "A shelf that kept growing"
 alt_title: "선반은 계속 늘었습니다"
-description: "A plain year-end note on how the shelf on play.ipe.rest grew since the autumn, what is ready to play today, and what a full-looking shelf really means."
-excerpt: "The hub lists more games than it did in autumn, and only one is out. A short year-end note on what the shelf looks like now."
-copy_review: iris 2026-12-25
-published_at: 2026-12-31T12:12+09:00
+description: "A plain new-year note on how the shelf on play.ipe.rest grew since the autumn, what is ready to play today, and what a full-looking shelf really means."
+excerpt: "The hub lists more games than it did in autumn, and only one is out. A short note for the first day of the year on what the shelf looks like now."
+published_at: 2027-01-01T12:12+09:00
 category: games
 original: en
 author: ipe()
-keywords: ipe() games, game hub, play.ipe.rest, turn-based games, puzzle games, year end
+keywords: ipe() games, game hub, play.ipe.rest, turn-based games, puzzle games, new year
 ---
 
-At the end of the year the shelf is worth one plain look. play.ipe.rest now lists more games than it did in the autumn, and it is fair to say which ones are ready and which are still being made.
+On the first day of the year the shelf is worth one plain look. play.ipe.rest now lists more games than it did in the autumn, and it is fair to say which ones are ready and which are still being made.
 
 ## What is out now
 
@@ -25,7 +24,7 @@ The rest are marked for what they are. Some are "coming soon", some are "in deve
 
 ## What the note is for
 
-We would rather the cards tell the truth than the shelf look full. A game that is not released is shown as not released, and a game without a price yet says so. That is why this page has no dates to promise: nothing here is given a day it has not earned.
+We would rather the cards tell the truth than the shelf look full. A game that is not released is shown as not released, and only a game whose price plan is settled says so; the ones still undecided, or whose plan is not out yet, are marked that way too. That is why this page has no dates to promise: nothing here is given a day it has not earned.
 
 ## Where it stands
 

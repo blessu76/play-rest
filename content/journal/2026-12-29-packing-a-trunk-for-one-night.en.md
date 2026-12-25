@@ -5,7 +5,6 @@ title: "Packing a trunk for one night"
 alt_title: "하룻밤 캠핑을 위한 짐싸기"
 description: "Tentrunk turns packing a car into a puzzle: fit the gear into the trunk grid, then use what you packed to set up camp. What the game is for, and where it is."
 excerpt: "Rotate tents and chairs to fill the trunk, then set up camp with what you brought. A busy kind of puzzle that still knows when to stop."
-copy_review: iris 2026-12-25
 published_at: 2026-12-29T12:18+09:00
 category: games
 original: en
@@ -21,7 +20,7 @@ Tents, chairs and other gear each take a shape, and you rotate them to fill the 
 
 ## Then the night outdoors
 
-What you bring decides the camp. You set the gear down and, from the first pitch of the tent to the next morning, the game says there are 45 activities to meet, with rain, wind or snow to prepare for. A trip earns coins, and those coins unlock new gear and vehicles for the next time.
+What you bring decides the camp. You set the gear down and, from the first pitch of the tent to the next morning, the game says there are 45 activities to discover, with rain, wind or snow to prepare for. A trip earns coins, and those coins unlock new gear and vehicles for the next time.
 
 ## A busy puzzle, on purpose
 
