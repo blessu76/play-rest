@@ -857,7 +857,7 @@
   "status": "Situs resmi sedang disiapkan",
   "platform": "iOS",
   "pricing": "Rencana peluncuran akan diumumkan",
-  "tagline": "Permainan panahan pixel art di tepi laut. Tarik, bidik, dan lepaskan dengan satu jari, baca arah angin dari camar, bendera, dan ombak, lalu kalahkan rival dalam tiga anak panah.",
+  "tagline": "Permainan panahan di tepi laut dengan ilustrasi 2D bergaya cat air dan garis tinta. Tarik, bidik, dan lepaskan dengan satu jari, baca arah angin dari camar, bendera, dan ombak, lalu kalahkan rival dalam tiga anak panah.",
   "pros": [
    {
     "h": "Satu jari, satu tembakan.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Membaca angin di tepi laut",
-   "style": "Panahan pixel art satu jari",
+   "style": "Panahan satu jari bergaya cat air dan tinta",
    "length": "Satu ronde tiga anak panah, satu sampai tiga menit (target)",
    "difficulty": "Angin makin kencang di ronde-ronde akhir",
    "players": "Satu pemain",
@@ -935,6 +935,48 @@
    "offline": "Akan diumumkan",
    "pricing": "Mode samping gratis · Cetak 30 poin atau lebih dalam satu ronde mode samping untuk membuka 3 ronde uji Lapangan Pro · Lapangan Pro Pass (sekali beli) · Tanpa iklan",
    "languages": "12",
+   "status": "Segera hadir"
+  }
+ },
+ "deepaw": {
+  "status": "Segera hadir",
+  "platform": "iOS · Android",
+  "pricing": "Rencana peluncuran akan diumumkan",
+  "tagline": "Game arkade menggali dengan satu tangan. Pandu tikus tanah kecil berhelm menuruni lima kolom tanah dengan tiga tombol, pilih apakah memecahkan batu atau memutarinya, dan kumpulkan permata agar tetap di depan tanah yang turun dari atas.",
+  "pros": [
+   {
+    "h": "Tiga tombol, satu tangan.",
+    "p": "Tombol ↙ ↓ ↘ memilih petak kiri, tengah, atau kanan di baris bawah. Tidak ada gerakan geser."
+   },
+   {
+    "h": "Pecahkan atau putari?",
+    "p": "Batu butuh lebih dari satu pukulan untuk pecah, dan memutarinya kadang lebih cepat. Setiap baris meminta keputusan cepat."
+   },
+   {
+    "h": "Permata memberi ruang.",
+    "p": "Mengambil permata mendorong mundur tanah yang mengejar, dan lapisannya berganti saat kamu makin dalam: ladang, tanah liat, lapisan fosil, gua, magma, dan kristal."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Mencari unduhan publik?",
+    "p": "Versi iOS masih di TestFlight internal, dan belum ada unduhan publik atau versi web."
+   },
+   {
+    "h": "Mencari sesuatu untuk dikumpulkan di antara permainan?",
+    "p": "Untuk saat ini, satu permainan hanya menyimpan kedalaman terbaikmu. Belum ada item yang bisa dibuka, misi, atau tantangan harian."
+   }
+  ],
+  "compare": {
+   "oneline": "Gali ke bawah dan tetap di depan tanah",
+   "style": "Menggali satu tangan dengan tiga tombol bergaya kartun 2D",
+   "length": "Akan diumumkan",
+   "difficulty": "Akan diumumkan",
+   "players": "Satu pemain",
+   "platform": "iOS · Android",
+   "offline": "Akan diumumkan",
+   "pricing": "Rencana peluncuran akan diumumkan",
+   "languages": "Akan diumumkan",
    "status": "Segera hadir"
   }
  }

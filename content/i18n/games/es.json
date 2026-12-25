@@ -857,7 +857,7 @@
   "status": "Sitio web en preparación",
   "platform": "iOS",
   "pricing": "Plan de lanzamiento por anunciar",
-  "tagline": "Un juego de tiro con arco de arte de píxeles junto al mar. Tiende, apunta y suelta con un dedo, lee el viento en las gaviotas, las banderas y las olas, y vence a un rival en tres flechas.",
+  "tagline": "Un juego de tiro con arco junto al mar, dibujado como una ilustración 2D de acuarela y tinta. Tiende, apunta y suelta con un dedo, lee el viento en las gaviotas, las banderas y las olas, y vence a un rival en tres flechas.",
   "pros": [
    {
     "h": "Un dedo, un disparo.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Leer el viento junto al mar",
-   "style": "Tiro con arco de píxeles con un dedo",
+   "style": "Tiro con arco con un dedo en acuarela y tinta",
    "length": "Una ronda son tres flechas, de uno a tres minutos (objetivo)",
    "difficulty": "El viento arrecía en las últimas rondas",
    "players": "Un jugador",
@@ -935,6 +935,48 @@
    "offline": "Por anunciar",
    "pricing": "Juego lateral gratis · Anota 30 o más en una ronda lateral para desbloquear 3 rondas de prueba en la Pista Pro · Pase de Pista Pro (compra única) · Sin anuncios",
    "languages": "12",
+   "status": "Próximamente"
+  }
+ },
+ "deepaw": {
+  "status": "Próximamente",
+  "platform": "iOS · Android",
+  "pricing": "Plan de lanzamiento por anunciar",
+  "tagline": "Un arcade de excavar a una mano. Guía a un topito con casco por cinco columnas de tierra con tres botones, decide si romper una roca o rodearla y recoge gemas para mantenerte por delante de la tierra que baja desde arriba.",
+  "pros": [
+   {
+    "h": "Tres botones, una mano.",
+    "p": "Los botones ↙ ↓ ↘ eligen la casilla izquierda, central o derecha de la fila de abajo. No hay que deslizar."
+   },
+   {
+    "h": "¿Romperla o rodearla?",
+    "p": "Una roca necesita más de un golpe, y rodearla a veces es más rápido. Cada fila pide una decisión rápida."
+   },
+   {
+    "h": "Las gemas te dan margen.",
+    "p": "Recoger una gema hace retroceder la tierra que te persigue, y las capas cambian a medida que bajas: campos, arcilla, lechos de fósiles, cuevas, magma y cristales."
+   }
+  ],
+  "cons": [
+   {
+    "h": "¿Buscas una descarga pública?",
+    "p": "La versión de iOS está en TestFlight interno, y todavía no hay descarga pública ni juego en la web."
+   },
+   {
+    "h": "¿Buscas algo que coleccionar entre partidas?",
+    "p": "Por ahora una partida solo deja tu mejor profundidad. Todavía no hay desbloqueos, misiones ni desafíos diarios."
+   }
+  ],
+  "compare": {
+   "oneline": "Excava hacia abajo y adelántate a la tierra",
+   "style": "Excavación a una mano con tres botones en arte de dibujos 2D",
+   "length": "Por anunciar",
+   "difficulty": "Por anunciar",
+   "players": "Un jugador",
+   "platform": "iOS · Android",
+   "offline": "Por anunciar",
+   "pricing": "Plan de lanzamiento por anunciar",
+   "languages": "Por anunciar",
    "status": "Próximamente"
   }
  }

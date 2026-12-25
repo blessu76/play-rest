@@ -857,7 +857,7 @@
   "status": "Resmî site hazırlanıyor",
   "platform": "iOS",
   "pricing": "Çıkış planı duyurulacak",
-  "tagline": "Deniz kıyısında geçen piksel sanatlı bir okçuluk oyunu. Tek parmakla ger, nişan al ve bırak, rüzgârı martılardan, bayraklardan ve dalgalardan oku ve bir rakibi üç okla yen.",
+  "tagline": "Deniz kıyısında geçen, suluboya ve mürekkep çizgili 2D illüstrasyonla çizilmiş bir okçuluk oyunu. Tek parmakla ger, nişan al ve bırak, rüzgârı martılardan, bayraklardan ve dalgalardan oku ve bir rakibi üç okla yen.",
   "pros": [
    {
     "h": "Tek parmak, tek atış.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Deniz kıyısında rüzgârı okumak",
-   "style": "Tek parmaklı piksel okçuluk",
+   "style": "Suluboya ve mürekkep çizimli tek parmaklı okçuluk",
    "length": "Bir raund üç ok, bir ile üç dakika (hedef)",
    "difficulty": "Rüzgâr son raundlarda güçlenir",
    "players": "Tek oyuncu",
@@ -935,6 +935,48 @@
    "offline": "Daha sonra açıklanacak",
    "pricing": "Yan görünüm ücretsiz · Yan görünümde bir raundda 30 veya daha fazla puan, Pro Kort'ta 3 deneme raundunun kilidini açar · Pro Kort Pası (tek seferlik) · Reklam yok",
    "languages": "12",
+   "status": "Yakında"
+  }
+ },
+ "deepaw": {
+  "status": "Yakında",
+  "platform": "iOS · Android",
+  "pricing": "Çıkış planı duyurulacak",
+  "tagline": "Tek elle oynanan bir kazı atari oyunu. Baretli küçük bir köstebeği üç düğmeyle beş sütunluk toprağın derinliklerine indir, bir kayayı kırmayı ya da etrafından dolaşmayı seç ve yukarıdan inen topraktan önde kalmak için mücevher topla.",
+  "pros": [
+   {
+    "h": "Üç düğme, tek el.",
+    "p": "↙ ↓ ↘ düğmeleri alttaki sıranın sol, orta veya sağ karesini seçer. Kaydırma yoktur."
+   },
+   {
+    "h": "Kır mı, dolaş mı?",
+    "p": "Bir kaya tek vuruşta kırılmaz ve etrafından dolaşmak bazen daha hızlıdır. Her sıra hızlı bir karar ister."
+   },
+   {
+    "h": "Mücevherler nefes aldırır.",
+    "p": "Bir mücevher almak peşindeki toprağı geri iter ve derine indikçe katmanlar değişir: tarlalar, kil, fosil katmanları, mağaralar, magma ve kristaller."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Herkese açık bir indirme mi arıyorsunuz?",
+    "p": "iOS sürümü dahili TestFlight aşamasında ve henüz herkese açık indirme veya web sürümü yok."
+   },
+   {
+    "h": "Oyunlar arasında toplanacak şeyler mi arıyorsunuz?",
+    "p": "Şimdilik bir oyundan geriye yalnızca en iyi derinliğiniz kalıyor. Henüz kilit açmalar, görevler veya günlük meydan okumalar yok."
+   }
+  ],
+  "compare": {
+   "oneline": "Aşağı kaz ve topraktan önde kal",
+   "style": "2D çizgi film çizimli, tek el ve üç düğmeli kazı",
+   "length": "Daha sonra açıklanacak",
+   "difficulty": "Daha sonra açıklanacak",
+   "players": "Tek oyuncu",
+   "platform": "iOS · Android",
+   "offline": "Daha sonra açıklanacak",
+   "pricing": "Çıkış planı duyurulacak",
+   "languages": "Daha sonra açıklanacak",
    "status": "Yakında"
   }
  }

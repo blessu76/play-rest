@@ -857,7 +857,7 @@
   "status": "Site em preparação",
   "platform": "iOS",
   "pricing": "Plano de lançamento a anunciar",
-  "tagline": "Um jogo de arco e flecha em pixel art à beira-mar. Retese, mire e solte com um dedo, leia o vento nas gaivotas, bandeiras e ondas, e vença um rival em três flechas.",
+  "tagline": "Um jogo de arco e flecha à beira-mar, desenhado como ilustração 2D em aquarela e nanquim. Retese, mire e solte com um dedo, leia o vento nas gaivotas, bandeiras e ondas, e vença um rival em três flechas.",
   "pros": [
    {
     "h": "Um dedo, um tiro.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Ler o vento à beira-mar",
-   "style": "Arco e flecha em pixel art com um dedo",
+   "style": "Arco e flecha com um dedo em aquarela e nanquim",
    "length": "Uma rodada são três flechas, um a três minutos (meta)",
    "difficulty": "O vento fica mais forte nas rodadas finais",
    "players": "Um jogador",
@@ -935,6 +935,48 @@
    "offline": "A anunciar",
    "pricing": "Visão lateral grátis · Faça 30 pontos ou mais numa rodada lateral para liberar 3 rodadas de teste na Quadra Pro · Passe da Quadra Pro (compra única) · Sem anúncios",
    "languages": "12",
+   "status": "Em breve"
+  }
+ },
+ "deepaw": {
+  "status": "Em breve",
+  "platform": "iOS · Android",
+  "pricing": "Plano de lançamento a anunciar",
+  "tagline": "Um arcade de escavação para uma mão. Guie uma toupeirinha de capacete por cinco colunas de terra com três botões, escolha entre quebrar uma rocha ou contorná-la e colete gemas para ficar à frente da terra que desce lá de cima.",
+  "pros": [
+   {
+    "h": "Três botões, uma mão.",
+    "p": "Os botões ↙ ↓ ↘ escolhem a casa da esquerda, do meio ou da direita na fileira de baixo. Não há deslizar."
+   },
+   {
+    "h": "Quebrar ou contornar?",
+    "p": "Uma rocha precisa de mais de um golpe, e contorná-la às vezes é mais rápido. Cada fileira pede uma decisão rápida."
+   },
+   {
+    "h": "Gemas dão espaço.",
+    "p": "Pegar uma gema empurra para trás a terra que vem atrás de você, e as camadas mudam conforme você desce: campos, argila, camadas de fósseis, cavernas, magma e cristais."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Procurando um download público?",
+    "p": "A versão para iOS está no TestFlight interno, e ainda não há download público nem jogo na web."
+   },
+   {
+    "h": "Procurando algo para colecionar entre partidas?",
+    "p": "Por enquanto, uma partida deixa apenas a sua melhor profundidade. Ainda não há desbloqueios, missões nem desafios diários."
+   }
+  ],
+  "compare": {
+   "oneline": "Cave para baixo e fique à frente da terra",
+   "style": "Escavação com uma mão e três botões em arte de desenho 2D",
+   "length": "A anunciar",
+   "difficulty": "A anunciar",
+   "players": "Um jogador",
+   "platform": "iOS · Android",
+   "offline": "A anunciar",
+   "pricing": "Plano de lançamento a anunciar",
+   "languages": "A anunciar",
    "status": "Em breve"
   }
  }

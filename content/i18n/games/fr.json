@@ -857,7 +857,7 @@
   "status": "Site officiel en préparation",
   "platform": "iOS",
   "pricing": "Plan de lancement à confirmer",
-  "tagline": "Un jeu de tir à l'arc en pixel art au bord de la mer. Bande, vise et lâche d'un doigt, lis le vent dans les mouettes, les drapeaux et les vagues, et bats un rival en trois flèches.",
+  "tagline": "Un jeu de tir à l'arc au bord de la mer, dessiné en illustration 2D façon aquarelle et encre. Bande, vise et lâche d'un doigt, lis le vent dans les mouettes, les drapeaux et les vagues, et bats un rival en trois flèches.",
   "pros": [
    {
     "h": "Un doigt, un tir.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Lire le vent au bord de la mer",
-   "style": "Tir à l'arc pixel art d'un doigt",
+   "style": "Tir à l'arc d'un doigt en aquarelle et encre",
    "length": "Une manche, trois flèches, une à trois minutes (objectif)",
    "difficulty": "Le vent forcit dans les dernières manches",
    "players": "Solo",
@@ -935,6 +935,48 @@
    "offline": "À confirmer",
    "pricing": "Jeu en vue latérale gratuit · Marque 30 points ou plus en vue latérale pour débloquer 3 manches d'essai au Court Pro · Pass Court Pro (achat unique) · Sans publicité",
    "languages": "12",
+   "status": "Prochainement"
+  }
+ },
+ "deepaw": {
+  "status": "Prochainement",
+  "platform": "iOS · Android",
+  "pricing": "Plan de lancement à confirmer",
+  "tagline": "Un jeu d'arcade de creusage à une main. Guide une petite taupe casquée à travers cinq colonnes de terre avec trois boutons, choisis de casser un rocher ou de le contourner, et ramasse des gemmes pour garder de l'avance sur la terre qui descend d'en haut.",
+  "pros": [
+   {
+    "h": "Trois boutons, une main.",
+    "p": "Les boutons ↙ ↓ ↘ choisissent la case de gauche, du milieu ou de droite dans la rangée du dessous. Pas de glissement."
+   },
+   {
+    "h": "Casser ou contourner ?",
+    "p": "Un rocher demande plus d'un coup, et le contourner est parfois plus rapide. Chaque rangée demande une décision rapide."
+   },
+   {
+    "h": "Les gemmes donnent de l'air.",
+    "p": "Ramasser une gemme repousse la terre qui te poursuit, et les couches changent à mesure que tu descends : champs, argile, couches de fossiles, grottes, magma et cristaux."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Vous cherchez un téléchargement public ?",
+    "p": "La version iOS est en TestFlight interne, et il n'y a pas encore de téléchargement public ni de jeu sur le web."
+   },
+   {
+    "h": "Vous cherchez de quoi collectionner entre les parties ?",
+    "p": "Pour l'instant, une partie ne laisse que votre meilleure profondeur. Il n'y a pas encore de déblocages, de missions ni de défis quotidiens."
+   }
+  ],
+  "compare": {
+   "oneline": "Creuser vers le bas et devancer la terre",
+   "style": "Creusage à une main et trois boutons en dessin animé 2D",
+   "length": "À confirmer",
+   "difficulty": "À confirmer",
+   "players": "Solo",
+   "platform": "iOS · Android",
+   "offline": "À confirmer",
+   "pricing": "Plan de lancement à confirmer",
+   "languages": "À confirmer",
    "status": "Prochainement"
   }
  }

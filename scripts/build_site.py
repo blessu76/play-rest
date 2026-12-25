@@ -121,7 +121,7 @@ EXCERPT_MAX = 200
 # order = how soon you can touch the game (hub-0009, Davy 2026-11-13): TestFlight builds in progress first, then in development
 GAME_IDS = ("iltonggi", "inkisle", "patchland", "claimball", "sunmeld", "tottertop", "mossgarden", "duskblocks", "bottledmarbles",
             "tentrunk", "blushlab", "todaydate", "mongsil", "petalrampart", "stampost", "shoopa",
-            "strawmaze", "acornvoy", "railthump", "pongdang", "gullseye", "rallydot")
+            "strawmaze", "acornvoy", "railthump", "pongdang", "gullseye", "rallydot", "deepaw")
 CATEGORY_IDS = ("strategy", "puzzle", "arcade", "casual")
 # the "which one fits" lines (choose_N in i18n) belong to a game, not to a position in the list
 CHOOSE_KEY = {"iltonggi": "choose_1", "inkisle": "choose_2", "sunmeld": "choose_3", "claimball": "choose_4", "patchland": "choose_5",

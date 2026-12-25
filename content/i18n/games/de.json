@@ -857,7 +857,7 @@
   "status": "Offizielle Website in Vorbereitung",
   "platform": "iOS",
   "pricing": "Startplan wird noch angekündigt",
-  "tagline": "Ein Dot-Art-Bogenschießen am Meer. Mit einem Finger spannen, zielen und loslassen, den Wind an Möwen, Flaggen und Wellen ablesen und einen Rivalen über drei Pfeile schlagen.",
+  "tagline": "Ein Bogenschießspiel am Meer, gezeichnet als 2D-Illustration im Aquarell- und Tuschestil. Mit einem Finger spannen, zielen und loslassen, den Wind an Möwen, Flaggen und Wellen ablesen und einen Rivalen über drei Pfeile schlagen.",
   "pros": [
    {
     "h": "Ein Finger, ein Schuss.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Den Wind am Meer lesen",
-   "style": "Dot-Art-Bogenschießen mit einem Finger",
+   "style": "Bogenschießen mit einem Finger in Aquarell und Tusche",
    "length": "Eine Runde sind drei Pfeile, ein bis drei Minuten (Ziel)",
    "difficulty": "Der Wind wird in späteren Runden stärker",
    "players": "Solo",
@@ -935,6 +935,48 @@
    "offline": "Wird noch bekannt gegeben",
    "pricing": "Seitenansicht kostenlos · 30 Punkte oder mehr in einer Runde aus der Seitenansicht schalten 3 Testrunden im Pro Court frei · Pro-Court-Pass (Einmalkauf) · Keine Werbung",
    "languages": "12",
+   "status": "Demnächst"
+  }
+ },
+ "deepaw": {
+  "status": "Demnächst",
+  "platform": "iOS · Android",
+  "pricing": "Startplan wird noch angekündigt",
+  "tagline": "Ein Grabe-Arcadespiel für eine Hand. Führe einen kleinen Maulwurf mit Schutzhelm mit drei Tasten durch fünf Erdspalten nach unten, entscheide, ob du einen Felsen zerschlägst oder umgehst, und sammle Edelsteine, um der von oben nachrutschenden Erde voraus zu bleiben.",
+  "pros": [
+   {
+    "h": "Drei Tasten, eine Hand.",
+    "p": "Die Tasten ↙ ↓ ↘ wählen das linke, mittlere oder rechte Feld in der Reihe darunter. Wischen gibt es nicht."
+   },
+   {
+    "h": "Zerschlagen oder umgehen?",
+    "p": "Ein Felsen braucht mehr als einen Schlag, und der Weg außen herum ist manchmal schneller. Jede Reihe verlangt eine schnelle Entscheidung."
+   },
+   {
+    "h": "Edelsteine verschaffen Luft.",
+    "p": "Ein Edelstein drängt die nachrutschende Erde zurück, und je tiefer du kommst, desto mehr wechseln die Schichten: Felder, Lehm, Fossilschichten, Höhlen, Magma und Kristalle."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Suchst du einen öffentlichen Download?",
+    "p": "Die iOS-Version ist im internen TestFlight, und einen öffentlichen Download oder ein Webspiel gibt es noch nicht."
+   },
+   {
+    "h": "Suchst du etwas zum Sammeln zwischen den Runden?",
+    "p": "Bisher bleibt nach einer Runde nur deine beste Tiefe. Freischaltungen, Missionen und tägliche Herausforderungen gibt es noch nicht."
+   }
+  ],
+  "compare": {
+   "oneline": "Nach unten graben und der Erde voraus bleiben",
+   "style": "Grabespiel mit einer Hand und drei Tasten im 2D-Cartoon-Stil",
+   "length": "Wird noch bekannt gegeben",
+   "difficulty": "Wird noch bekannt gegeben",
+   "players": "Solo",
+   "platform": "iOS · Android",
+   "offline": "Wird noch bekannt gegeben",
+   "pricing": "Startplan wird noch angekündigt",
+   "languages": "Wird noch bekannt gegeben",
    "status": "Demnächst"
   }
  }

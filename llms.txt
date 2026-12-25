@@ -1,8 +1,8 @@
 # ipe() Games
 
-> 22 small games from ipe(). Explore the lineup and visit official game sites as they open.
+> 23 small games from ipe(). Explore the lineup and visit official game sites as they open.
 
-play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It lists 22 games and links to 19 official game sites. The portal has no accounts or ads and collects only basic visit statistics through Google Analytics. The footer links to the common ipe() terms. The journal covers turn-based games, games for short breaks and how ipe() makes games.
+play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It lists 23 games and links to 20 official game sites. The portal has no accounts or ads and collects only basic visit statistics through Google Analytics. The footer links to the common ipe() terms. The journal covers turn-based games, games for short breaks and how ipe() makes games.
 
 ## The games
 
@@ -26,8 +26,9 @@ play.ipe.rest is the portal for the games made by ipe() (https://ipe.rest/). It 
 - Acornvoy: Send squirrels past owl towers to bring acorns home before sunset. Status: Website in preparation. Platform: iOS · Android.
 - [Railthump](https://railthump.ipe.rest): Clack, clack — smash the crates, dodge the rocks. Status: Coming soon. Platform: iOS · Android.
 - [Pongdang Lotus Hop](https://pongdang.ipe.rest): Leap diagonally across lily pads and lotus flowers. Link blooms and stay ahead of the wave. Status: Coming soon. Platform: iOS · Android.
-- Gullseye: A dot-art archery game by the sea. Draw, aim and release with one finger, read the wind from gulls, flags and waves, and beat a rival over three arrows. Status: Website in preparation. Platform: iOS. Pricing: Launch plan to be announced.
+- Gullseye: An archery game by the sea, drawn as a watercolor-and-ink 2D illustration. Draw, aim and release with one finger, read the wind from gulls, flags and waves, and beat a rival over three arrows. Status: Website in preparation. Platform: iOS. Pricing: Launch plan to be announced.
 - [Rallydot](https://rallydot.ipe.rest): Dig the ball, spike into open space, and let balls headed out land untouched. Status: Coming soon. Platform: iOS · Android. Pricing: Free side-view play · Score 30 or more in a side-view round to unlock 3 Pro Court trial rounds · Pro Court Pass (one-time purchase) · No ads.
+- [Deepaw](https://deepaw.ipe.rest): A one-hand digging arcade game. Guide a little mole in a hard hat down five columns of earth with three buttons, choose whether to break a rock or go around it, and collect gems to stay ahead of the soil coming down from above. Status: Coming soon. Platform: iOS · Android. Pricing: Launch plan to be announced.
 
 ## How ipe makes games
 

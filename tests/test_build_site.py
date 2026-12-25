@@ -20,7 +20,8 @@ GAMES = {"iltonggi": "https://iltonggi.ipe.rest", "inkisle": "https://inkisle.ip
          "stampost": "https://stampost.ipe.rest/?lang=en", "shoopa": "https://shoopa.ipe.rest/?lang=en",
          "strawmaze": "https://strawmaze.ipe.rest", "acornvoy": "https://acornvoy.ipe.rest",
          "railthump": "https://railthump.ipe.rest", "pongdang": "https://pongdang.ipe.rest",
-         "gullseye": "https://gullseye.ipe.rest", "rallydot": "https://rallydot.ipe.rest"}
+         "gullseye": "https://gullseye.ipe.rest", "rallydot": "https://rallydot.ipe.rest",
+         "deepaw": "https://deepaw.ipe.rest"}
 NOT_LIVE = ("strawmaze", "acornvoy", "gullseye")
 LIVE = [gid for gid in GAMES if gid not in NOT_LIVE]
 # the raw games.json, keyed by id: a released game carries a storeUrl (App Store) and a per-game app_status badge
@@ -63,7 +64,7 @@ def expected_game_home(gid, lang):
         return f"{base}/{lang}/"
     if gid == "todaydate" and lang != "en":
         return f"{base}/{lang.lower()}/"
-    if gid in ("rallydot", "railthump") and lang != "en":
+    if gid in ("rallydot", "railthump", "deepaw") and lang != "en":
         return f"{base}/{lang}/"
     return base
 
@@ -269,7 +270,7 @@ class Built(unittest.TestCase):
             wanted = {"url", "live"}
             if gid == "tentrunk":
                 wanted.add("localized")
-            elif gid in ("rallydot", "railthump"):
+            elif gid in ("rallydot", "railthump", "deepaw"):
                 wanted.add("localized")
             elif gid == "todaydate":
                 wanted.add("localized_paths")
@@ -502,6 +503,54 @@ class Built(unittest.TestCase):
             self.assertNotIn(word, blob)
         for row in ("offline", "pricing", "languages"):
             self.assertEqual(g["compare"][row]["en"], "Updates to come", row)
+
+    def test_deepaw_card_is_a_testflight_card_with_versioned_icon_and_localized_policies(self):
+        icon = "assets/games/deepaw.png"
+        digest = hashlib.sha256((REPO / icon).read_bytes()).hexdigest()[:8]
+        g = {x["id"]: x for x in self.ctx.games}["deepaw"]
+        self.assertEqual((g["name"]["en"], g["name"]["ko"]), ("Deepaw", "꾹꾹 땅굴"))
+        self.assertNotIn("storeUrl", SOURCE["games"]["deepaw"])
+        self.assertNotIn("deepaw", RELEASED)
+        self.assertNotIn("use_app_status", SOURCE["games"]["deepaw"])
+        released = {self.ctx.t(lang, "g_released") for lang in bs.LANGS}
+        for lang in bs.LANGS:
+            with self.subTest(lang=lang):
+                path = "" if lang == "en" else f"{lang}/"
+                h = self.read(path + "index.html")
+                card = h.partition('id="deepaw"')[2].split("</article>")[0]
+                self.assertTrue(card, lang)
+                self.assertIn(f'src="/{icon}?v={digest}"', card)
+                self.assertIn('<span class="badge">%s</span>' % bs.esc(self.ctx.t(lang, "g_live")), card)
+                self.assertIn("TestFlight", card)
+                self.assertNotIn("apps.apple.com", card)
+                for word in released:
+                    self.assertNotIn(word, card)
+                home = expected_game_home("deepaw", lang)
+                self.assertIn(f'href="{home}"', card)
+                for policy in ("privacy", "terms"):
+                    sub = "" if lang == "en" else ("pt-BR/" if lang == "pt-BR" else f"{lang}/")
+                    self.assertIn(f'href="https://deepaw.ipe.rest/{sub}{policy}/"', card)
+                if lang not in ("en", "ko"):
+                    # machine-translated homes carry the translated card copy, never the English source
+                    for field in ("tagline", "pricing"):
+                        self.assertNotIn(bs.esc(SOURCE["games"]["deepaw"][field]["en"]), card, field)
+                    for item in SOURCE["games"]["deepaw"]["pros"] + SOURCE["games"]["deepaw"]["cons"]:
+                        self.assertNotIn(bs.esc(item["h"]["en"]), card)
+                        self.assertNotIn(bs.esc(item["p"]["en"]), card)
+        # no invented facts: price, length, difficulty, offline and languages stay "to be announced"
+        for row in ("length", "difficulty", "offline", "languages"):
+            self.assertEqual(g["compare"][row]["en"], "Updates to come", row)
+        self.assertEqual(g["pricing"]["en"], "Launch plan to be announced")
+
+    def test_gullseye_copy_no_longer_says_dot_or_pixel_art(self):
+        g = {x["id"]: x for x in self.ctx.games}["gullseye"]
+        banned = ("pixel", "dot-art", "dot art", "도트", "픽셀", "ドット", "像素", "พิกเซล", "piksel", "píxel")
+        for lang in bs.LANGS:
+            blob = json.dumps({k: v[lang] if isinstance(v, dict) and lang in v else v for k, v in g.items()}, ensure_ascii=False).lower()
+            for word in banned:
+                self.assertNotIn(word, blob, (lang, word))
+        self.assertIn("watercolor", g["tagline"]["en"])
+        self.assertIn("수채", g["tagline"]["ko"])
 
     def test_compare_lead_does_not_claim_only_stated_facts(self):
         for lang in ("en", "ko"):

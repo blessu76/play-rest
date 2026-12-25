@@ -3458,8 +3458,8 @@
     "ko": "출시 계획 추후 안내"
    },
    "tagline": {
-    "en": "A dot-art archery game by the sea. Draw, aim and release with one finger, read the wind from gulls, flags and waves, and beat a rival over three arrows.",
-    "ko": "바닷가를 배경으로 한 도트 양궁 게임. 한 손가락으로 당겨 조준하고 떼어 쏘며, 갈매기·깃발·파도로 바람을 읽고 세 발로 라이벌과 겨룹니다."
+    "en": "An archery game by the sea, drawn as a watercolor-and-ink 2D illustration. Draw, aim and release with one finger, read the wind from gulls, flags and waves, and beat a rival over three arrows.",
+    "ko": "수채와 먹선 느낌의 2D 일러스트로 그린 바닷가 양궁 게임. 한 손가락으로 당겨 조준하고 떼어 쏘며, 갈매기·깃발·파도로 바람을 읽고 세 발로 라이벌과 겨룹니다."
    },
    "pros": [
     {
@@ -3522,8 +3522,8 @@
      "ko": "바닷바람을 읽는 양궁"
     },
     "style": {
-     "en": "One-finger dot archery",
-     "ko": "한 손가락 도트 양궁"
+     "en": "One-finger archery in watercolor and ink",
+     "ko": "수채·먹선 그림의 한 손가락 양궁"
     },
     "length": {
      "en": "A round is three arrows, one to three minutes (target)",
@@ -3737,6 +3737,178 @@
     "languages": {
      "en": "12",
      "ko": "12개"
+    },
+    "status": {
+     "en": "Coming soon",
+     "ko": "출시 예정"
+    }
+   }
+  },
+  {
+   "id": "deepaw",
+   "category": "arcade",
+   "name": {
+    "en": "Deepaw",
+    "ko": "꾹꾹 땅굴"
+   },
+   "sub": {
+    "en": "Dig Deep, Little Mole",
+    "ko": "Deepaw · Dig Deep, Little Mole"
+   },
+   "site": {
+    "url": "https://deepaw.ipe.rest",
+    "live": true,
+    "localized": true
+   },
+   "icon": "deepaw.png",
+   "icon_version": "417ec899",
+   "accent": [
+    "#7a4524",
+    "#d98a4e"
+   ],
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "genre": [
+    "Arcade"
+   ],
+   "testflight": true,
+   "status": {
+    "en": "Coming soon",
+    "ko": "출시 예정"
+   },
+   "platform": {
+    "en": "iOS · Android",
+    "ko": "iOS · Android"
+   },
+   "pricing": {
+    "en": "Launch plan to be announced",
+    "ko": "출시 계획 추후 안내"
+   },
+   "tagline": {
+    "en": "A one-hand digging arcade game. Guide a little mole in a hard hat down five columns of earth with three buttons, choose whether to break a rock or go around it, and collect gems to stay ahead of the soil coming down from above.",
+    "ko": "한 손으로 하는 아케이드 굴착 게임. 안전모를 쓴 아기 두더지를 세 버튼으로 다섯 칸 땅굴 아래로 이끌고, 바위를 깰지 돌아갈지 고르며, 보석을 모아 위에서 따라오는 흙더미를 피합니다."
+   },
+   "pros": [
+    {
+     "h": {
+      "en": "Three buttons, one hand.",
+      "ko": "세 버튼, 한 손."
+     },
+     "p": {
+      "en": "The ↙ ↓ ↘ buttons pick the left, middle or right tile in the row below. There is no swiping.",
+      "ko": "↙ ↓ ↘ 세 버튼이 바로 아래 줄의 왼쪽·가운데·오른쪽 칸을 고릅니다. 스와이프는 쓰지 않습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Break it or go around.",
+      "ko": "깰까, 돌아갈까."
+     },
+     "p": {
+      "en": "A rock takes more than one hit to break, and going around it is sometimes quicker. Every row asks for a quick call.",
+      "ko": "바위는 한 번에 깨지지 않고, 옆으로 돌아가는 길이 더 빠를 때도 있습니다. 줄마다 짧게 판단합니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Gems buy you room.",
+      "ko": "보석이 틈을 벌려 줍니다."
+     },
+     "p": {
+      "en": "Picking up a gem pushes the chasing soil back, and the layers change as you go deeper: fields, clay, fossil beds, caves, magma and crystals.",
+      "ko": "보석을 모으면 따라오던 흙더미가 물러나고, 깊이 내려갈수록 밭, 진흙, 화석층, 동굴, 마그마, 수정으로 지층이 바뀝니다."
+     }
+    }
+   ],
+   "cons": [
+    {
+     "h": {
+      "en": "Looking for a public download?",
+      "ko": "공개 다운로드를 찾는 분"
+     },
+     "p": {
+      "en": "The iOS build is in internal TestFlight, and there is no public download or web play yet.",
+      "ko": "iOS 빌드는 내부 TestFlight 단계이고, 공개 다운로드와 웹 플레이는 아직 없습니다."
+     }
+    },
+    {
+     "h": {
+      "en": "Looking for things to collect between runs?",
+      "ko": "판 사이에 모을 거리를 찾는 분"
+     },
+     "p": {
+      "en": "For now a run leaves only your best depth behind. There are no unlocks, missions or daily challenges yet.",
+      "ko": "지금은 판이 끝나면 최고 깊이만 남습니다. 해금, 미션, 매일 도전은 아직 없습니다."
+     }
+    }
+   ],
+   "terms": {
+    "en": "https://deepaw.ipe.rest/terms/",
+    "ko": "https://deepaw.ipe.rest/ko/terms/",
+    "ja": "https://deepaw.ipe.rest/ja/terms/",
+    "zh-Hant": "https://deepaw.ipe.rest/zh-Hant/terms/",
+    "es": "https://deepaw.ipe.rest/es/terms/",
+    "pt": "https://deepaw.ipe.rest/pt-BR/terms/",
+    "fr": "https://deepaw.ipe.rest/fr/terms/",
+    "de": "https://deepaw.ipe.rest/de/terms/",
+    "id": "https://deepaw.ipe.rest/id/terms/",
+    "th": "https://deepaw.ipe.rest/th/terms/",
+    "vi": "https://deepaw.ipe.rest/vi/terms/",
+    "tr": "https://deepaw.ipe.rest/tr/terms/"
+   },
+   "privacy": {
+    "en": "https://deepaw.ipe.rest/privacy/",
+    "ko": "https://deepaw.ipe.rest/ko/privacy/",
+    "ja": "https://deepaw.ipe.rest/ja/privacy/",
+    "zh-Hant": "https://deepaw.ipe.rest/zh-Hant/privacy/",
+    "es": "https://deepaw.ipe.rest/es/privacy/",
+    "pt": "https://deepaw.ipe.rest/pt-BR/privacy/",
+    "fr": "https://deepaw.ipe.rest/fr/privacy/",
+    "de": "https://deepaw.ipe.rest/de/privacy/",
+    "id": "https://deepaw.ipe.rest/id/privacy/",
+    "th": "https://deepaw.ipe.rest/th/privacy/",
+    "vi": "https://deepaw.ipe.rest/vi/privacy/",
+    "tr": "https://deepaw.ipe.rest/tr/privacy/"
+   },
+   "journal": null,
+   "compare": {
+    "oneline": {
+     "en": "Dig down and stay ahead of the soil",
+     "ko": "흙더미를 피해 아래로 파기"
+    },
+    "style": {
+     "en": "One-hand, three-button digging in 2D cartoon art",
+     "ko": "2D 카툰 그림의 한 손 세 버튼 굴착"
+    },
+    "length": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "difficulty": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "players": {
+     "en": "Solo",
+     "ko": "혼자"
+    },
+    "platform": {
+     "en": "iOS and Android coming soon",
+     "ko": "iOS·Android 출시 준비 중"
+    },
+    "offline": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
+    },
+    "pricing": {
+     "en": "Launch plan to be announced",
+     "ko": "출시 계획 추후 안내"
+    },
+    "languages": {
+     "en": "Updates to come",
+     "ko": "추후 안내"
     },
     "status": {
      "en": "Coming soon",

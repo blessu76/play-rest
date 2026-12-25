@@ -857,7 +857,7 @@
   "status": "Đang chuẩn bị trang chính thức",
   "platform": "iOS",
   "pricing": "Kế hoạch phát hành sẽ thông báo sau",
-  "tagline": "Trò bắn cung đồ họa pixel bên bờ biển. Kéo, ngắm và thả bằng một ngón tay, đọc hướng gió từ hải âu, cờ và sóng, rồi thắng đối thủ trong ba mũi tên.",
+  "tagline": "Trò bắn cung bên bờ biển với tranh minh họa 2D phong cách màu nước và nét mực. Kéo, ngắm và thả bằng một ngón tay, đọc hướng gió từ hải âu, cờ và sóng, rồi thắng đối thủ trong ba mũi tên.",
   "pros": [
    {
     "h": "Một ngón, một phát.",
@@ -884,7 +884,7 @@
   ],
   "compare": {
    "oneline": "Đọc gió bên bờ biển",
-   "style": "Bắn cung pixel một ngón",
+   "style": "Bắn cung một ngón tay phong cách màu nước và nét mực",
    "length": "Một ván ba mũi tên, một đến ba phút (mục tiêu)",
    "difficulty": "Gió mạnh dần ở các ván sau",
    "players": "Một người",
@@ -935,6 +935,48 @@
    "offline": "Sẽ thông báo sau",
    "pricing": "Chế độ nhìn ngang miễn phí · Ghi 30 điểm trở lên trong một ván nhìn ngang để mở 3 ván thử Sân Pro · Vé Sân Pro (mua một lần) · Không quảng cáo",
    "languages": "12",
+   "status": "Sắp ra mắt"
+  }
+ },
+ "deepaw": {
+  "status": "Sắp ra mắt",
+  "platform": "iOS · Android",
+  "pricing": "Kế hoạch phát hành sẽ thông báo sau",
+  "tagline": "Trò arcade đào đất chơi một tay. Dẫn chú chuột chũi đội mũ bảo hộ xuống năm cột đất bằng ba nút, chọn đập vỡ tảng đá hay đi vòng qua, và nhặt đá quý để luôn đi trước lớp đất đổ xuống từ phía trên.",
+  "pros": [
+   {
+    "h": "Ba nút, một tay.",
+    "p": "Các nút ↙ ↓ ↘ chọn ô bên trái, ở giữa hoặc bên phải ở hàng ngay bên dưới. Không cần vuốt."
+   },
+   {
+    "h": "Đập hay đi vòng?",
+    "p": "Tảng đá cần hơn một cú đập mới vỡ, và đi vòng đôi khi lại nhanh hơn. Mỗi hàng đòi hỏi một quyết định nhanh."
+   },
+   {
+    "h": "Đá quý cho thêm khoảng trống.",
+    "p": "Nhặt đá quý sẽ đẩy lùi lớp đất đang đuổi theo, và càng xuống sâu các tầng đất càng thay đổi: ruộng, đất sét, tầng hóa thạch, hang động, dung nham và pha lê."
+   }
+  ],
+  "cons": [
+   {
+    "h": "Bạn tìm bản tải công khai?",
+    "p": "Bản iOS đang ở giai đoạn TestFlight nội bộ, và chưa có bản tải công khai hay bản chơi trên web."
+   },
+   {
+    "h": "Bạn tìm thứ để sưu tầm giữa các lượt?",
+    "p": "Hiện tại mỗi lượt chỉ lưu lại độ sâu tốt nhất của bạn. Chưa có mở khóa, nhiệm vụ hay thử thách hằng ngày."
+   }
+  ],
+  "compare": {
+   "oneline": "Đào xuống và luôn đi trước lớp đất",
+   "style": "Đào đất một tay ba nút với hình hoạt hình 2D",
+   "length": "Sẽ thông báo sau",
+   "difficulty": "Sẽ thông báo sau",
+   "players": "Một người",
+   "platform": "iOS · Android",
+   "offline": "Sẽ thông báo sau",
+   "pricing": "Kế hoạch phát hành sẽ thông báo sau",
+   "languages": "Sẽ thông báo sau",
    "status": "Sắp ra mắt"
   }
  }
