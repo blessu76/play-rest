@@ -501,10 +501,15 @@ class Built(unittest.TestCase):
         blob = json.dumps(src, ensure_ascii=False)
         for word in ("Two buttons", "버튼 두 개", "hearts", "하트"):
             self.assertNotIn(word, blob)
-        for row in ("offline", "pricing", "languages"):
+        for row in ("offline", "pricing"):
             self.assertEqual(g["compare"][row]["en"], "Updates to come", row)
+        # the public site ships in 12 languages (checked by review), same wording as the other 12-language games
+        self.assertEqual(
+            {lang: g["compare"]["languages"].get(lang) for lang in bs.LANGS},
+            {lang: "12개" if lang == "ko" else "12" for lang in bs.LANGS},
+        )
 
-    def test_deepaw_card_is_a_testflight_card_with_versioned_icon_and_localized_policies(self):
+    def test_deepaw_card_is_a_coming_soon_card_without_testflight_wording_with_versioned_icon_and_localized_policies(self):
         icon = "assets/games/deepaw.png"
         digest = hashlib.sha256((REPO / icon).read_bytes()).hexdigest()[:8]
         g = {x["id"]: x for x in self.ctx.games}["deepaw"]
@@ -521,7 +526,8 @@ class Built(unittest.TestCase):
                 self.assertTrue(card, lang)
                 self.assertIn(f'src="/{icon}?v={digest}"', card)
                 self.assertIn('<span class="badge">%s</span>' % bs.esc(self.ctx.t(lang, "g_live")), card)
-                self.assertIn("TestFlight", card)
+                # no internal-build wording on the card: only "no public download or web play yet"
+                self.assertNotIn("TestFlight", card)
                 self.assertNotIn("apps.apple.com", card)
                 for word in released:
                     self.assertNotIn(word, card)
@@ -537,9 +543,16 @@ class Built(unittest.TestCase):
                     for item in SOURCE["games"]["deepaw"]["pros"] + SOURCE["games"]["deepaw"]["cons"]:
                         self.assertNotIn(bs.esc(item["h"]["en"]), card)
                         self.assertNotIn(bs.esc(item["p"]["en"]), card)
-        # no invented facts: price, length, difficulty, offline and languages stay "to be announced"
-        for row in ("length", "difficulty", "offline", "languages"):
+        # no invented facts: price, length, difficulty and offline stay "to be announced"
+        for row in ("length", "difficulty", "offline"):
             self.assertEqual(g["compare"][row]["en"], "Updates to come", row)
+        # the public site ships in 12 languages (checked by review), same wording as the other 12-language games
+        self.assertEqual(
+            {lang: g["compare"]["languages"].get(lang) for lang in bs.LANGS},
+            {lang: "12개" if lang == "ko" else "12" for lang in bs.LANGS},
+        )
+        self.assertEqual(g["cons"][0]["p"]["en"], "There is no public download or web play yet.")
+        self.assertEqual(g["cons"][0]["p"]["ko"], "공개 다운로드와 웹 플레이는 아직 없습니다.")
         self.assertEqual(g["pricing"]["en"], "Launch plan to be announced")
 
     def test_gullseye_copy_no_longer_says_dot_or_pixel_art(self):

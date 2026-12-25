@@ -3266,8 +3266,8 @@
      "ko": "추후 안내"
     },
     "languages": {
-     "en": "Updates to come",
-     "ko": "추후 안내"
+     "en": "12",
+     "ko": "12개"
     },
     "status": {
      "en": "Coming soon",
@@ -3829,8 +3829,8 @@
       "ko": "공개 다운로드를 찾는 분"
      },
      "p": {
-      "en": "The iOS build is in internal TestFlight, and there is no public download or web play yet.",
-      "ko": "iOS 빌드는 내부 TestFlight 단계이고, 공개 다운로드와 웹 플레이는 아직 없습니다."
+      "en": "There is no public download or web play yet.",
+      "ko": "공개 다운로드와 웹 플레이는 아직 없습니다."
      }
     },
     {
@@ -3907,8 +3907,8 @@
      "ko": "출시 계획 추후 안내"
     },
     "languages": {
-     "en": "Updates to come",
-     "ko": "추후 안내"
+     "en": "12",
+     "ko": "12개"
     },
     "status": {
      "en": "Coming soon",

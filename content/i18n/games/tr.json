@@ -807,7 +807,7 @@
    "platform": "iOS · Android",
    "offline": "Daha sonra açıklanacak",
    "pricing": "Daha sonra açıklanacak",
-   "languages": "Daha sonra açıklanacak",
+   "languages": "12",
    "status": "Yakında"
   }
  },
@@ -960,7 +960,7 @@
   "cons": [
    {
     "h": "Herkese açık bir indirme mi arıyorsunuz?",
-    "p": "iOS sürümü dahili TestFlight aşamasında ve henüz herkese açık indirme veya web sürümü yok."
+    "p": "Henüz herkese açık indirme veya web sürümü yok."
    },
    {
     "h": "Oyunlar arasında toplanacak şeyler mi arıyorsunuz?",
@@ -976,7 +976,7 @@
    "platform": "iOS · Android",
    "offline": "Daha sonra açıklanacak",
    "pricing": "Çıkış planı duyurulacak",
-   "languages": "Daha sonra açıklanacak",
+   "languages": "12",
    "status": "Yakında"
   }
  }

@@ -807,7 +807,7 @@
    "platform": "iOS · Android",
    "offline": "Akan diumumkan",
    "pricing": "Akan diumumkan",
-   "languages": "Akan diumumkan",
+   "languages": "12",
    "status": "Segera hadir"
   }
  },
@@ -960,7 +960,7 @@
   "cons": [
    {
     "h": "Mencari unduhan publik?",
-    "p": "Versi iOS masih di TestFlight internal, dan belum ada unduhan publik atau versi web."
+    "p": "Belum ada unduhan publik atau versi web."
    },
    {
     "h": "Mencari sesuatu untuk dikumpulkan di antara permainan?",
@@ -976,7 +976,7 @@
    "platform": "iOS · Android",
    "offline": "Akan diumumkan",
    "pricing": "Rencana peluncuran akan diumumkan",
-   "languages": "Akan diumumkan",
+   "languages": "12",
    "status": "Segera hadir"
   }
  }

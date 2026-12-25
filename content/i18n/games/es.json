@@ -807,7 +807,7 @@
    "platform": "iOS · Android",
    "offline": "Por anunciar",
    "pricing": "Por anunciar",
-   "languages": "Por anunciar",
+   "languages": "12",
    "status": "Próximamente"
   }
  },
@@ -960,7 +960,7 @@
   "cons": [
    {
     "h": "¿Buscas una descarga pública?",
-    "p": "La versión de iOS está en TestFlight interno, y todavía no hay descarga pública ni juego en la web."
+    "p": "Todavía no hay descarga pública ni juego en la web."
    },
    {
     "h": "¿Buscas algo que coleccionar entre partidas?",
@@ -976,7 +976,7 @@
    "platform": "iOS · Android",
    "offline": "Por anunciar",
    "pricing": "Plan de lanzamiento por anunciar",
-   "languages": "Por anunciar",
+   "languages": "12",
    "status": "Próximamente"
   }
  }

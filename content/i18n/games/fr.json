@@ -807,7 +807,7 @@
    "platform": "iOS · Android",
    "offline": "À confirmer",
    "pricing": "À confirmer",
-   "languages": "À confirmer",
+   "languages": "12",
    "status": "Prochainement"
   }
  },
@@ -960,7 +960,7 @@
   "cons": [
    {
     "h": "Vous cherchez un téléchargement public ?",
-    "p": "La version iOS est en TestFlight interne, et il n'y a pas encore de téléchargement public ni de jeu sur le web."
+    "p": "Il n'y a pas encore de téléchargement public ni de jeu sur le web."
    },
    {
     "h": "Vous cherchez de quoi collectionner entre les parties ?",
@@ -976,7 +976,7 @@
    "platform": "iOS · Android",
    "offline": "À confirmer",
    "pricing": "Plan de lancement à confirmer",
-   "languages": "À confirmer",
+   "languages": "12",
    "status": "Prochainement"
   }
  }

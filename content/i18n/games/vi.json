@@ -807,7 +807,7 @@
    "platform": "iOS · Android",
    "offline": "Sẽ thông báo sau",
    "pricing": "Sẽ thông báo sau",
-   "languages": "Sẽ thông báo sau",
+   "languages": "12",
    "status": "Sắp ra mắt"
   }
  },
@@ -960,7 +960,7 @@
   "cons": [
    {
     "h": "Bạn tìm bản tải công khai?",
-    "p": "Bản iOS đang ở giai đoạn TestFlight nội bộ, và chưa có bản tải công khai hay bản chơi trên web."
+    "p": "Chưa có bản tải công khai hay bản chơi trên web."
    },
    {
     "h": "Bạn tìm thứ để sưu tầm giữa các lượt?",
@@ -976,7 +976,7 @@
    "platform": "iOS · Android",
    "offline": "Sẽ thông báo sau",
    "pricing": "Kế hoạch phát hành sẽ thông báo sau",
-   "languages": "Sẽ thông báo sau",
+   "languages": "12",
    "status": "Sắp ra mắt"
   }
  }

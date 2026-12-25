@@ -807,7 +807,7 @@
    "platform": "iOS · Android",
    "offline": "Wird noch bekannt gegeben",
    "pricing": "Wird noch bekannt gegeben",
-   "languages": "Wird noch bekannt gegeben",
+   "languages": "12",
    "status": "Demnächst"
   }
  },
@@ -942,7 +942,7 @@
   "status": "Demnächst",
   "platform": "iOS · Android",
   "pricing": "Startplan wird noch angekündigt",
-  "tagline": "Ein Grabe-Arcadespiel für eine Hand. Führe einen kleinen Maulwurf mit Schutzhelm mit drei Tasten durch fünf Erdspalten nach unten, entscheide, ob du einen Felsen zerschlägst oder umgehst, und sammle Edelsteine, um der von oben nachrutschenden Erde voraus zu bleiben.",
+  "tagline": "Ein Grabe-Arcadespiel für eine Hand. Führe einen kleinen Maulwurf mit Schutzhelm mit drei Tasten durch fünf Erdsäulen nach unten, entscheide, ob du einen Felsen zerschlägst oder umgehst, und sammle Edelsteine, um der von oben nachrutschenden Erde voraus zu bleiben.",
   "pros": [
    {
     "h": "Drei Tasten, eine Hand.",
@@ -960,7 +960,7 @@
   "cons": [
    {
     "h": "Suchst du einen öffentlichen Download?",
-    "p": "Die iOS-Version ist im internen TestFlight, und einen öffentlichen Download oder ein Webspiel gibt es noch nicht."
+    "p": "Einen öffentlichen Download oder ein Webspiel gibt es noch nicht."
    },
    {
     "h": "Suchst du etwas zum Sammeln zwischen den Runden?",
@@ -976,7 +976,7 @@
    "platform": "iOS · Android",
    "offline": "Wird noch bekannt gegeben",
    "pricing": "Startplan wird noch angekündigt",
-   "languages": "Wird noch bekannt gegeben",
+   "languages": "12",
    "status": "Demnächst"
   }
  }
