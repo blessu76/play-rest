@@ -16,7 +16,7 @@ Shoopa asks one question over and over: can this block leave yet? An arrow block
 
 ## Order is the whole game
 
-You do not move pieces around, only the sequence of taps. That keeps the puzzle pure. Nothing is hidden behind a rule you have to remember; the board is right in front of you, and the only thing to work out is what has to leave first so the rest can follow. It reads as thinking, not as reacting.
+You do not move pieces around; you only choose the order of your taps. That keeps the puzzle pure. Nothing is hidden behind a rule you have to remember; the board is right in front of you, and the only thing to work out is what has to leave first so the rest can follow. It reads as thinking, not as reacting.
 
 ## A little push to hurry
 
@@ -24,7 +24,7 @@ Two touches keep it from being only a slow ponder. Remove another block within 0
 
 ## Hearts, hints, and a free retry
 
-A blocked tap also costs a heart, and you start with three. Like the combo rule, it is a nudge toward care, not a wall: you can retry the same board for free, so a poor attempt is never wasted. There are two hints, and Shoopa is planned as free to play with no ads, with an optional in-app purchase that changes block skins.
+A blocked tap also costs a heart, and you start with three. Like the combo rule, it is a nudge toward care, not a wall: you can retry the same board for free, so a poor attempt is never wasted. There are two hints per stage, and Shoopa is planned as free to play with no ads, with an optional in-app purchase that changes block skins.
 
 ## Where it stands
 

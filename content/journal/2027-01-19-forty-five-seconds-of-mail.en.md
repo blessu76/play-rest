@@ -16,7 +16,7 @@ Stampost is a rush of sorting: letters arrive, and you match the stamp on the fr
 
 ## One match at a time
 
-The front envelope sets the stamp to look for, and you clear it and the ones behind it that carry the same stamp. Send consecutive matches in one batch and the points go up. It is a simple read repeated under a clock, which is what makes a short round work: nothing to learn each time, only to keep up.
+The front envelope sets the stamp to look for, and it goes out together with the matching envelopes lined up right behind it. Send consecutive matches in one batch and the points go up. It is a simple read repeated under a clock, which is what makes a short round work: nothing to learn each time, only to keep up.
 
 ## The round pushes back
 
@@ -24,7 +24,7 @@ Two rules give the rush its edge. If the queue would pass six letters, the post 
 
 ## Offline, and quiet on price
 
-The mobile game works offline and has no ads. Pricing has not been announced yet, so the card on the hub does not name one.
+The mobile game works offline and has no ads. Pricing has not been announced yet, so the hub card says it is still to be announced.
 
 ## Where it stands
 
